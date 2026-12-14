@@ -4,6 +4,8 @@ App de estudos para o ENEM: simulados com questões reais por matéria, correç�
 
 Nasceu como TCC e foi revisado para rodar **100% no plano gratuito do Firebase**, sem servidor próprio.
 
+🔗 **Acesse:** [upenem-769de.web.app](https://upenem-769de.web.app/)
+
 <p>
   <img src="docs/screenshots/inicio.jpg" width="200" alt="Tela inicial" />
   <img src="docs/screenshots/home.jpg" width="200" alt="Home" />
