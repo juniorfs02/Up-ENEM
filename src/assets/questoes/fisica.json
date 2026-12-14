@@ -1,0 +1,343 @@
+[
+  {
+    "question": "(Enem Digital 2020) No Autódromo de Interlagos, um carro de Fórmula 1 realiza a curva S do Senna numa trajetória curvilínea. Enquanto percorre esse trecho, o velocímetro do carro indica velocidade constante. Quais são a direção e o sentido da aceleração do carro?",
+    "options": [
+      "Radial, apontada para fora da curva.",
+      "Radial, apontada para dentro da curva.",
+      "Aceleração nula, portanto, sem direção nem sentido.",
+      "Tangencial, apontada no sentido da velocidade do carro.",
+      "Tangencial, apontada no sentido contrário à velocidade do carro."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem PPL 2020) Um motorista fez uma viagem de 100 km partindo da cidade A até a cidade B. Nos primeiros 30 km, a velocidade média na qual esse motorista viajou foi de 90 km/h. No segundo trecho, de 40 km, a velocidade média foi de 80 km/h. Suponha que a viagem foi realizada em 1 h 30 min. A velocidade média do motorista, em quilômetro por hora, no último trecho da viagem foi de",
+    "options": [
+      "45.",
+      "67.",
+      "77.",
+      "85.",
+      "113."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem PPL 2020) Os acidentes de trânsito são causados geralmente por excesso de velocidade. Em zonas urbanas no Brasil, o limite de velocidade normalmente adotado é de 60 km h−1. Uma alternativa para diminuir o número de acidentes seria reduzir esse limite de velocidade. Considere uma pista seca em bom estado, onde um carro é capaz de frear com uma desaceleração constante de 5 m s−1 e que o limite de velocidade reduza de 60 km h−1 para 50 km h−1. Nessas condições, a distância necessária para a frenagem desde a velocidade limite até a parada completa do veículo será reduzida em um valor mais próximo de",
+    "options": [
+      "1 m.",
+      "9 m.",
+      "15 m.",
+      "19 m.",
+      "38 m."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2018 PPL) Ao soltar um martelo e uma pena na Lua em 1973, o astronauta David Scott confirmou que ambos atingiram juntos a superfície. O cientista italiano Galileu Galilei (1564-1642), um dos maiores pensadores de todos os tempos, previu que, se minimizarmos a resistência do ar, os corpos chegariam juntos à superfície. Na demonstração, o astronauta deixou cair em um mesmo instante e de uma mesma altura um martelo de 1,32 kg e uma pena de 30 g. Durante a queda no vácuo, esses objetos apresentam iguais",
+    "options": [
+      "Inércias.",
+      "Impulsos.",
+      "Trabalhos.",
+      "Acelerações.",
+      "Energias potenciais."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2018 PPL) Em uma corrida de dez voltas disputada por dois carros antigos, A e B, o carro A completou as dez voltas antes que o carro B completasse a oitava volta. Sabe-se que durante toda a corrida os dois carros mantiveram velocidades constantes iguais a 18 m/s e 14 m/s. Sabe-se também que o carro B gastaria 288 segundos para completar oito voltas. A distância, em metro, que o carro B percorreu do início da corrida até o momento em que o carro A completou a décima volta foi mais próxima de",
+    "options": [
+      "6 480.",
+      "5 184.",
+      "5 040.",
+      "4 032.",
+      "3 920."
+    ],
+    "correctIndex": 4
+  },
+  {
+    "question": "(Enem 2020) Há muitos mitos em relação a como se proteger de raios, cobrir espelhos e não pegar em facas, garfos e outros objetos metálicos, por exemplo. Mas, de fato, se houver uma tempestade com raios, alguns cuidados são importantes, como evitar ambientes abertos. Um bom abrigo para proteção é o interior de um automóvel, desde que este não seja conversível. Qual o motivo físico da proteção fornecida pelos automóveis, conforme citado no texto?",
+    "options": [
+      "Isolamento elétrico dos pneus.",
+      "Efeito de para-raios da antena.",
+      "Blindagem pela carcaça metálica.",
+      "Escoamento da água pela lataria.",
+      "Aterramento pelo fio terra da bateria."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(ENEM PPL 2020) Um cordão de 200 pequenas lâmpadas é utilizado em árvores de Natal. Uma pessoa verifica que, ao retirar somente uma lâmpada de qualquer posição, outras nove não acendem mais, porém as demais 190 lâmpadas permanecem em pleno funcionamento. Com base nessa informação, ela tenta identificar a estrutura do circuito e a relação entre os valores das quantidades físicas envolvidas, entre as quais a razão entre as intensidades da corrente elétrica em uma das lâmpadas e da corrente elétrica total no cordão com as 200 lâmpadas ligadas. O valor dessa razão é igual a",
+    "options": [
+      "1/200.",
+      "1/100.",
+      "1/20.",
+      "1/10.",
+      "1"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2018 PPL) Em uma manhã ensolarada, uma jovem vai até um parque para acampar e ler. Ela monta sua barraca próxima de seu carro, de uma árvore e de um quiosque de madeira. Durante sua leitura, a jovem não percebe a aproximação de uma tempestade com muitos relâmpagos. A melhor maneira de essa jovem se proteger dos relâmpagos é",
+    "options": [
+      "A entrar no carro.",
+      "Entrar na barraca.",
+      "Entrar no quiosque.",
+      "Abrir um guarda-chuva.",
+      "Ficar embaixo da árvore."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(ENEM 2017) Fusível é um dispositivo de proteção contra sobrecorrente em circuitos. Quando a corrente que passa por esse componente elétrico é maior que sua máxima corrente nominal, o fusível queima. Dessa forma, evita que a corrente elevada danifique os aparelhos do circuito. Suponha que o circuito elétrico mostrado seja alimentado por uma fonte de tensão U e que o fusível suporte uma corrente nominal de 500 mA. Qual é o máximo valor da tensão U para que o fusível não queime?",
+    "options": [
+      "20 V",
+      "40 V",
+      "60 V",
+      "120 V",
+      "185 V"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2017 PPL) As lâmpadas econômicas transformam 80% da energia elétrica consumida em luz e dissipam os 20% restantes em forma de calor. Já as incandescentes transformam 20% da energia elétrica consumida em luz e dissipam o restante em forma de calor. Assim, quando duas dessas lâmpadas possuem luminosidades equivalentes, a econômica apresenta uma potência igual a um quarto da potência da incandescente. Quando uma lâmpada incandescente de 60W é substituída por uma econômica de mesma luminosidade, deixa-se de transferir para o ambiente, a cada segundo, uma quantidade de calor, em joule, igual a",
+    "options": [
+      "3.",
+      "12.",
+      "15.",
+      "45.",
+      "48."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(ENEM PPL 2016) Um eletricista deve instalar um chuveiro que tem as especificações 220 V — 4 400 W a 6 800 W. Para a instalação de chuveiros, recomenda-se uma rede própria, com fios de diâmetro adequado e um disjuntor dimensionado à potência e à corrente elétrica previstas, com uma margem de tolerância próxima de 10%. Os disjuntores são dispositivos de segurança utilizados para proteger as instalações elétricas de curtos-circuitos e sobrecargas elétricas e devem desarmar sempre que houver passagem de corrente elétrica superior à permitida no dispositivo. Para fazer uma instalação segura desse chuveiro, o valor da corrente máxima do disjuntor deve ser",
+    "options": [
+      "20 A.",
+      "25 A.",
+      "30 A.",
+      "35 A.",
+      "40 A."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(ENEM 2020) Os fones de ouvido tradicionais transmitem a música diretamente para os nossos ouvidos. Já os modelos dotados de tecnologia redutora de ruído – Cancelamento de Ruído (CR) – além de transmitirem música, também reduzem todo ruído inconsistente à nossa volta, como o barulho de turbinas de avião e aspiradores de pó. Os fones de ouvido CR não reduzem realmente barulhos irregulares como discursos e choros de bebês. Mesmo assim, a supressão do ronco das turbinas do avião contribui para reduzir a “fadiga de ruído”, um cansaço persistente provocado pela exposição a um barulho alto por horas a fio. Esses aparelhos também permitem que nós ouçamos músicas ou assistamos a vídeos no trem ou no avião a um volume muito menor (e mais seguro). A tecnologia redutora de ruído CR utilizada na produção de fones de ouvido baseia-se em qual fenômeno ondulatório?",
+    "options": [
+      "Absorção.",
+      "Interferência.",
+      "Polarização.",
+      "Reflexão.",
+      "Difração."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(ENEM 2020) Dois engenheiros estão verificando se uma cavidade perfurada no solo está de acordo com o planejamento de uma obra, cuja profundidade requerida é de 30 m. O teste é feito por um dispositivo denominado oscilador de áudio de frequência variável, que permite relacionar a profundidade com os valores da frequência de duas ressonâncias consecutivas, assim como em um tubo sonoro fechado. A menor frequência de ressonância que o aparelho mediu foi 135 Hz. Considere que a velocidade do som dentro da cavidade perfurada é de 360 m s-1. Se a profundidade estiver de acordo com o projeto, qual será o valor da próxima frequência de ressonância que será medida?",
+    "options": [
+      "137 Hz.",
+      "138 Hz.",
+      "141 Hz.",
+      "144 Hz.",
+      "159 Hz."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(ENEM Digital 2020) Para se deslocar e obter alimentos, alguns mamíferos, como morcegos e golfinhos, contam com a sofisticada capacidade biológica de detectar a posição de objetos e animais pela emissão e recepção de ondas ultrassônicas. O fenômeno ondulatório que permite o uso dessa capacidade biológica é a",
+    "options": [
+      "Reflexão.",
+      "Difração.",
+      "Refração.",
+      "Dispersão.",
+      "Polarização."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem 2018) O sonorizador é um dispositivo físico implantado sobre a superfície de uma rodovia de modo que provoque uma trepidação e ruído quando da passagem de um veículo sobre ele, alertando para uma situação atípica à frente, como obras, pedágios ou travessia de pedestres. Ao passar sobre os sonorizadores, a suspensão do veículo sofre vibrações que produzem ondas sonoras, resultando em um barulho peculiar. Considere um veículo que passe com velocidade constante igual a 108 km/h sobre um sonorizador cujas faixas são separadas por uma distância de 8 cm. A frequência da vibração do automóvel percebida pelo condutor durante a passagem nesse sonorizador é mais próxima de",
+    "options": [
+      "8,6 hertz.",
+      "13,5 hertz.",
+      "375 hertz.",
+      "1 350 hertz.",
+      "4 860 hertz."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2018 PPL) As notas musicais podem ser agrupadas de modo a formar um conjunto. Esse conjunto pode formar uma escala musical. Dentre as diversas escalas existentes, a mais difundida é a escala diatônica, que utiliza as notas denominadas dó, ré, mi, fá, sol, lá e si. Essas notas estão organizadas em ordem crescente de alturas, sendo a nota dó a mais baixa e a nota si a mais alta. Considerando uma mesma oitava, a nota si é a que tem menor",
+    "options": [
+      "Amplitude.",
+      "Frequência.",
+      "Velocidade.",
+      "Intensidade.",
+      "Comprimento de onda."
+    ],
+    "correctIndex": 4
+  },
+  {
+    "question": "(Enem 2019) A maioria das pessoas fica com a visão embaçada ao abrir os olhos debaixo dʼágua. Mas há uma exceção: o povo moken, que habita a costa da Tailândia. Essa característica se deve principalmente à adaptabilidade do olho e à plasticidade do cérebro, o que significa que você também, com algum treinamento, poderia enxergar relativamente bem debaixo dʼágua. Estudos mostraram que as pupilas de olhos de indivíduos moken sofrem redução significativa debaixo dʼágua, o que faz com que os raios luminosos incidam quase paralelamente ao eixo óptico da pupila. A acuidade visual associada à redução das pupilas é fisicamente explicada pela diminuição",
+    "options": [
+      "Da intensidade luminosa incidente na retina.",
+      "Da difração dos feixes luminosos que atravessam a pupila.",
+      "Da intensidade dos feixes luminosos em uma direção por polarização.",
+      "Do desvio dos feixes luminosos refratados no interior do olho.",
+      "Das reflexões dos feixes luminosos no interior do olho."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2019) Quando se considera a extrema velocidade com que a luz se espalha por todos os lados e que, quando vêm de diferentes lugares, mesmo totalmente opostos, [os raios luminosos] se atravessam uns aos outros sem se atrapalharem, compreende-se que, quando vemos um objeto luminoso, isso não poderia ocorrer pelo transporte de uma matéria que venha do objeto até nós, como uma flecha ou bala atravessa o ar; pois certamente isso repugna bastante a essas duas propriedades da luz, principalmente a última. O texto contesta que concepção acerca do comportamento da luz?",
+    "options": [
+      "O entendimento de que a luz precisa de um meio de propagação, difundido pelos defensores da existência do éter.",
+      "O modelo ondulatório para a luz, o qual considera a possibilidade de interferência entre feixes luminosos.",
+      "O modelo corpuscular defendido por Newton, que descreve a luz como um feixe de partículas.",
+      "A crença na velocidade infinita da luz, defendida pela maioria dos filósofos gregos.",
+      "A ideia defendida pelos gregos de que a luz era produzida pelos olhos."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2017 PPL) A aquisição de um telescópio deve levar em consideração diversos fatores, entre os quais estão o aumento angular, a resolução ou poder de separação e a magnitude limite. O aumento angular informa quantas vezes mais próximo de nós percebemos o objeto observado e é calculado como sendo a razão entre as distâncias focais da objetiva (F1) e da ocular (F2). A resolução do telescópio (P) informa o menor ângulo que deve existir entre dois pontos observados para que seja possível distingui-los. A magnitude limite (M) indica o menor brilho que um telescópio pode captar. Os valores numéricos de P e M são calculados pelas expressões: D é o valor numérico do diâmetro da objetiva do telescópio, expresso em centímetro. Ao realizar a observação de um planeta distante e de baixa luminosidade, não se obteve uma imagem nítida. Para melhorar a qualidade dessa observação, os valores de D, F1 e F2 devem ser, respectivamente,",
+    "options": [
+      "Aumentado, aumentado e diminuído.",
+      "Aumentado, diminuído e aumentado.",
+      "Aumentado, diminuído e diminuído.",
+      "Diminuído, aumentado e aumentado.",
+      "Diminuído, aumentado e diminuído."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem 2017) A retina é um tecido sensível à luz, localizado na parte posterior do olho, onde ocorre o processo de formação de imagem. Nesse tecido, encontram-se vários tipos celulares específicos. Um desses tipos celulares são cones, os quais convertem os diferentes comprimentos de onda da luz visível em sinais elétricos, que são transmitidos pelo nervo óptico até o cérebro. Em relação à visão, a degeneração desse tipo celular irá",
+    "options": [
+      "Comprometer a capacidade de visão em cores.",
+      "Impedir a projeção dos raios luminosos na retina.",
+      "Provocar a formação de imagens invertidas na retina.",
+      "Causar dificuldade de visualização de objetos próximos.",
+      "Acarretar a perda da capacidade de alterar o diâmetro da pupila."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem 2015) Será que uma miragem ajudou a afundar o Titanic? O fenômeno ótico conhecido como Fata Morgana pode fazer com que uma falsa parede de água apareça sobre o horizonte molhado. Quando as condições são favoráveis, a luz refletida pela água fria pode ser desviada por uma camada incomum de ar quente acima, chegando até o observador, vinda de muitos ângulos diferentes. De acordo com estudos de pesquisadores da Universidade de San Diego, uma Fata Morgana pode ter obscurecido os icebergs da visão da tripulação que estava a bordo do Titanic. Dessa forma, a certa distância, o horizonte verdadeiro fica encoberto por uma névoa escurecida, que se parece muito com águas calmas no escuro. O fenômeno ótico que, segundo os pesquisadores, provoca a Fata Morgana é a",
+    "options": [
+      "Ressonância.",
+      "Refração.",
+      "Difração.",
+      "Reflexão.",
+      "Difusão."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2012) Alguns povos indı́genas ainda preservam suas tradições realizando a pesca com lanças, demonstrando uma notável habilidade. Para figar um peixe em um lago com águas tranquilas o ı́ndio deve mirar abaixo da posição em que enxerga o peixe. Ele deve proceder dessa forma porque os raios de luz",
+    "options": [
+      "Refletidos pelo peixe não descrevem uma trajetória retilı́nea no interior da água.",
+      "Emitidos pelos olhos do ı́ndio desviam sua trajetória quando passam do ar para a água.",
+      "Espalhados pelo peixe são refletidos pela superfı́cie da água.",
+      "Emitidos pelos olhos do ı́ndio são espalhados pela superfı́cie da água.",
+      "Refletidos pelo peixe desviam sua trajetória quando passam da água para o ar."
+    ],
+    "correctIndex": 4
+  },
+  {
+    "question": "(Enem 2020) Os manuais de refrigerador apresentam a recomendação de que o equipamento não deve ser instalado próximo a fontes de calor, como fogão e aquecedores, ou em local onde incida diretamente a luz do sol. A instalação em local inadequado prejudica o funcionamento do refrigerador e aumenta o consumo de energia. O não atendimento dessa recomendação resulta em aumento do consumo de energia porque",
+    "options": [
+      "O fluxo de calor por condução no condensador sofre considerável redução.",
+      "A temperatura da substância refrigerante no condensador diminui mais rapidamente.",
+      "O fluxo de calor promove significativa elevação da temperatura no interior do refrigerador.",
+      "A liquefação da substância refrigerante no condensador exige mais trabalho do compressor.",
+      "As correntes de convecção nas proximidades do condensador ocorrem com maior dificuldade."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem Digital 2020) Um fabricante de termômetros orienta em seu manual de instruções que o instrumento deve ficar três minutos em contato com o corpo para aferir a temperatura. Esses termômetros são feitos com o bulbo preenchido com mercúrio conectado a um tubo capilar de vidro. De acordo com a termodinâmica, esse procedimento se justifica, pois é necessário que",
+    "options": [
+      "O termômetro e o corpo tenham a mesma energia interna.",
+      "A temperatura do corpo passe para o termômetro.",
+      "O equilíbrio térmico entre os corpos seja atingido.",
+      "A quantidade de calor dos corpos seja a mesma.",
+      "O calor do termômetro passe para o corpo."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2019) Em 1962, um jingle (vinheta musical) criado por Heitor Carillo fez tanto sucesso que extrapolou as fronteiras do rádio e chegou à televisão ilustrado por um desenho animado. Nele, uma pessoa respondia ao fantasma que batia em sua porta, personificando o “frio”, que não o deixaria entrar, pois não abriria a porta e compraria lãs e cobertores para aquecer sua casa. Apesar de memorável, tal comercial televisivo continha incorreções a respeito de conceitos físicos relativos à calorimetria.\n\nPara solucionar essas incorreções, deve-se associar à porta e aos cobertores, respectivamente, as funções de:",
+    "options": [
+      "Aquecer a casa e os corpos.",
+      "Evitar a entrada do frio na casa e nos corpos.",
+      "Minimizar a perda de calor pela casa e pelos corpos.",
+      "Diminuir a entrada do frio na casa e aquecer os corpos.",
+      "Aquecer a casa e reduzir a perda de calor pelos corpos."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2017) No manual fornecido pelo fabricante de uma ducha elétrica de 220V é apresentado um gráfico com a variação da temperatura da água em função da vazão para três condições (morno, quente e superquente). Na condição superquente, a potência dissipada é de 6500W. Considere o calor específico da água igual a 4200J/(kg ºC) e densidade da água igual a 1 kg/L.\n\nCom base nas informações dadas, a potência na condição morno corresponde a que fração da potência na condição superquente?",
+    "options": [
+      "1/3",
+      "1/5",
+      "3/5",
+      "3/8",
+      "5/8"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2017 PPL) O aproveitamento da luz solar como fonte de energia renovável tem aumentado significativamente nos últimos anos. Uma das aplicações é o aquecimento de água(ρ água = 1 kg/L) para uso residencial. Em um local, a intensidade da radiação solar efetivamente captada por um painel solar com área de 1m² é de 0,03 kW/m². O valor do calor específico da água é igual a 4,2 kJ/(kgºC).\n\nNessa situação, em quanto tempo é possível aquecer 1 litro de água de 20ºC até 70ºC?",
+    "options": [
+      "490 s",
+      "2800 s",
+      "6300 s",
+      "7000 s",
+      "9800 s"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem Digital 2020) Um fabricante de termômetros orienta em seu manual de instruções que o instrumento deve ficar três minutos em contato com o corpo para aferir a temperatura. Esses termômetros são feitos com o bulbo preenchido com mercúrio conectado a um tubo capilar de vidro.\n\nDe acordo com a termodinâmica, esse procedimento se justifica, pois é necessário que",
+    "options": [
+      "O termômetro e o corpo tenham a mesma energia interna.",
+      "A temperatura do corpo passe para o termômetro.",
+      "O equilíbrio térmico entre os corpos seja atingido.",
+      "A quantidade de calor dos corpos seja a mesma.",
+      "O calor do termômetro passe para o corpo."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2015 PPL) Num sistema de freio convencional, as rodas do carro travam e os pneus derrapam no solo, caso a força exercida sobre o pedal seja muito intensa. O sistema ABS evita o travamento das rodas, mantendo a força de atrito no seu valor estático máximo, sem derrapagem. O coeficiente de atrito estático da borracha em contato com o concreto vale ue=1,0 e o coeficiente de atrito cinético para o mesmo par de materiais é uc=0,75. Dois carros, com velocidades iniciais iguais a 108 km/h, iniciam a frenagem numa estrada perfeitamente horizontal de concreto no mesmo ponto. O carro 1 tem sistema ABS e utiliza a força de atrito estática máxima para a frenagem; já o carro 2 trava as rodas, de maneira que a força de atrito efetiva é a cinética. Considere g=10m/s².\n\nAs distâncias, medidas a partir do ponto em que iniciam a frenagem, que os carros 1 (d1) e 2 (d2) percorrem até parar são, respectivamente,",
+    "options": [
+      "D1 = 45 m e d2 = 60 m.",
+      "D1 = 60 m e d2 = 45 m.",
+      "D1 = 90 m e d2 = 120 m.",
+      "D1 = 5,8x10² m e d2 = 7,8x10² m.",
+      "D1 = 7,8x10² m e d2 = 5,8x10² m."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem 2016 PPL) Observou-se que todas as formigas de um formigueiro trabalham de maneira ordeira e organizada. Foi feito um experimento com duas formigas e os resultados obtidos foram esboçados em um plano cartesiano no qual os eixos estão graduados em quilômetros. As duas formigas partiram juntas do ponto O, origem do plano cartesiano xOy. Uma delas caminhou horizontalmente para o lado direito, a uma velocidade de 4 km/h. A outra caminhou verticalmente para cima, a uma velocidade de 3 km/h.\n\nApós 2 horas de movimento, quais as coordenadas cartesianas das posições de cada formiga?",
+    "options": [
+      "(8;0) e (0;6).",
+      "(4;0) e (0;6).",
+      "(4;0) e (0;3).",
+      "(0;8) e (6;0).",
+      "(0;4) e (3;0)."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem 2014 PPL) Na Antiguidade, algumas pessoas acreditavam que, no lançamento oblíquo de um objeto, a resultante das forças que atuavam sobre ele tinha o mesmo sentido da velocidade em todos os instantes do movimento. Isso não está de acordo com as interpretações científicas atualmente ultilizadas para explicas esse fenômeno.\n\nDesprezando a resistência do ar, qual é a direção e o sentido do vetor força resultante que atua sobre o objeto no ponto mais alto da trajetória?\n\nIndefinido, pois ele é nulo, assim como a velocidade vertical nesse ponto.\nVertical para baixo, pois somente o peso está presente durante o movimento.\nHorizontal no sentido do movimento, pois devido à inércia o objeto mantém seu movimento.\nInclinando na direção do lançamento, pois a força inicial que atua sobre o objeto é constante.\nInclinando para baixo e no sentido do movimento, pois aponta para o ponto onde o objeto cairá.",
+    "options": [
+      "Indefinido, pois ele é nulo, assim como a velocidade vertical nesse ponto.",
+      "Vertical para baixo, pois somente o peso está presente durante o movimento.",
+      "Horizontal no sentido do movimento, pois devido à inércia o objeto mantém seu movimento.",
+      "Inclinando na direção do lançamento, pois a força inicial que atua sobre o objeto é constante.",
+      "Inclinando para baixo e no sentido do movimento, pois aponta para o ponto onde o objeto cairá."
+    ],
+    "correctIndex": 1
+  }
+]

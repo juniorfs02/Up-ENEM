@@ -1,0 +1,55 @@
+# Build a cada push e pull request. No push para master, publica no Firebase Hosting.
+# Em pull requests, gera uma prévia temporária (canal de preview) e comenta o link no PR.
+#
+# Requer o secret FIREBASE_SERVICE_ACCOUNT_UPENEM_769DE (criado por `firebase init hosting:github`).
+name: Build e deploy
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  checks: write
+  pull-requests: write
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Build de produção
+        run: npx ng build --configuration production
+
+      - name: Prévia do pull request
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_UPENEM_769DE }}
+          projectId: upenem-769de
+          expires: 7d
+
+      - name: Publicar no Firebase Hosting
+        if: github.event_name == 'push'
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_UPENEM_769DE }}
+          projectId: upenem-769de
+          channelId: live

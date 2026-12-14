@@ -1,3 +1,4 @@
+import { MATERIAS } from '../quiz.service';
 import { Component } from '@angular/core';
 import { AlertController } from '@ionic/angular';
 import { Router } from '@angular/router';
@@ -8,6 +9,8 @@ import { Router } from '@angular/router';
   styleUrls: ['./select-materia.page.scss'],
 })
 export class SelectMateriaPage {
+  readonly materias = MATERIAS;
+
   constructor(private router: Router, private alertController: AlertController) {}
 
   async promptNumberOfQuestions(materia: string) {

@@ -2,7 +2,10 @@ import { Injectable } from '@angular/core';
 import { FirebaseApp } from '@angular/fire/app';
 import { Auth } from '@angular/fire/auth';
 import { getAI, getGenerativeModel, GenerativeModel, GoogleAIBackend, Schema } from 'firebase/ai';
-import { doc, Firestore, getFirestore, runTransaction, serverTimestamp, Timestamp } from 'firebase/firestore';
+import {
+  addDoc, collection, deleteDoc, doc, Firestore, getDocs, getFirestore, limit, orderBy, query, runTransaction,
+  serverTimestamp, Timestamp,
+} from 'firebase/firestore';
 import { environment } from 'src/environments/environment';
 
 export interface CompetenciaAvaliada {
@@ -18,6 +21,16 @@ export interface CorrecaoRedacao {
   resumo: string;
   pontosFortes: string[];
   sugestoes: string[];
+}
+
+/** Redação salva no histórico (redacoes/{uid}/itens/{id}). */
+export interface RedacaoSalva {
+  id: string;
+  texto: string;
+  notaFinal: number;
+  notas: number[];
+  resumo: string;
+  criadoEm: Date;
 }
 
 export const MIN_CARACTERES = 300;
@@ -124,7 +137,53 @@ export class RedacaoIaService {
 
     const prompt = `<redacao>\n${this.limpar(texto).replace(/<\/?redacao>/gi, '')}\n</redacao>`;
     const resultado = await this.model.generateContent(prompt);
-    return this.normalizar(JSON.parse(resultado.response.text()));
+    const correcao = this.normalizar(JSON.parse(resultado.response.text()));
+    await this.salvarNoHistorico(this.auth.currentUser.uid, this.limpar(texto), correcao);
+    return correcao;
+  }
+
+  /** Lista as redações do usuário logado, da mais recente para a mais antiga. */
+  async listarHistorico(max = 50): Promise<RedacaoSalva[]> {
+    await this.auth.authStateReady(); // ao recarregar a página, espera a sessão voltar
+    const uid = this.auth.currentUser?.uid;
+    if (!uid) {
+      return [];
+    }
+    const q = query(collection(this.db, 'redacoes', uid, 'itens'), orderBy('criadoEm', 'desc'), limit(max));
+    const snap = await getDocs(q);
+    return snap.docs.map((d) => {
+      const x = d.data();
+      return {
+        id: d.id,
+        texto: x['texto'],
+        notaFinal: x['notaFinal'],
+        notas: x['notas'],
+        resumo: x['resumo'],
+        criadoEm: (x['criadoEm'] as Timestamp)?.toDate() ?? new Date(),
+      };
+    });
+  }
+
+  async excluirDoHistorico(id: string): Promise<void> {
+    const uid = this.auth.currentUser?.uid;
+    if (uid) {
+      await deleteDoc(doc(this.db, 'redacoes', uid, 'itens', id));
+    }
+  }
+
+  /** Falha ao salvar não impede o aluno de ver a correção. */
+  private async salvarNoHistorico(uid: string, texto: string, c: CorrecaoRedacao): Promise<void> {
+    try {
+      await addDoc(collection(this.db, 'redacoes', uid, 'itens'), {
+        texto,
+        notaFinal: c.notaFinal,
+        notas: c.competencias.map((x) => x.nota),
+        resumo: c.resumo.slice(0, 3000),
+        criadoEm: serverTimestamp(),
+      });
+    } catch (e) {
+      console.error('Erro ao salvar redação no histórico:', (e as Error)?.message);
+    }
   }
 
   /**

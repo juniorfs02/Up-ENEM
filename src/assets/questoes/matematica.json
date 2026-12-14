@@ -1,0 +1,332 @@
+[
+  {
+    "question": "(Enem Digital 2020) Os tempos gastos por três alunos para resolver um mesmo exercício de matemática foram: 3,25 minutos; 3,4 minutos e 191 segundos. O tempo gasto a mais, em segundo, pelo aluno que concluiu por último a resolução do exercício, em relação ao primeiro que o finalizou, foi igual a",
+    "options": [
+      "13.",
+      "14.",
+      "15.",
+      "21.",
+      "29."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem 2014) Durante a Segunda Guerra Mundial, para decifrarem as mensagens secretas, foi utilizada a técnica de decomposição em fatores primos. Um número N é dado pela expressão 2x.5y.7z, na qual x, y e z são números inteiros não negativos. Sabe-se que N é múltiplo de 10 e não é múltiplo de 7. O número de divisores de N, diferentes de N, é",
+    "options": [
+      "X . y . z",
+      "(X+ 1 ) . (y + 1 )",
+      "X . y . z - 1",
+      "(X + 1 ) • ( y + 1 ) • z",
+      "( x + 1 ) ( y + 1 ) • ( z + 1 ) - 1"
+    ],
+    "correctIndex": 4
+  },
+  {
+    "question": "(Enem PPL 2020) Provedores de conteúdos postam anúncios de empresas em seus websites. O provedor A cobra R$ 0,10 por clique feito no anúncio, além do pagamento de uma taxa de contratação de R$ 50,00. O provedor B cobra uma taxa de contratação por anúncio mais atrativa, no valor de R$ 20,00, mais um valor por clique feito no anúncio. Para um anúncio que receberá 100 cliques, o provedor B fixará uma proposta com um valor a ser cobrado por clique, de modo que venha a receber, pelo menos, o mesmo total que receberia o provedor A. O gerente do provedor B deve avaliar os valores por clique a serem fixados. O valor mínimo que o gerente do provedor B deverá escolher é",
+    "options": [
+      "R$ 0,11",
+      "R$ 0,14",
+      "R$ 0,30",
+      "R$ 0,40",
+      "R$ 0,41"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2016) Nas construções prediais são utilizados tubos de diferentes medidas para a instalação da rede de água. Essas medidas são conhecidas pelo seu diâmetro, muitas vezes medido em polegada. Alguns desses tubos, com medidas em polegada, são os tubos de 1/2, 3/8 e 5/4. Colocando os valores dessas medidas em ordem crescente, encontramos",
+    "options": [
+      "1/2, 3/8, 5/4",
+      "1/2, 5/4, 3/8",
+      "3/8, 1/2, 5/4",
+      "3/8, 5/4, 1/2",
+      "5/4, 1/2, 3/8"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2015) Um casal realiza um financiamento imobiliário de R$ 180 000,00, a ser pago em 360 prestações mensais, com taxa de juros efetiva de 1% ao mês. A primeira prestação é paga um mês após a liberação dos recursos e o valor da prestação mensal é de R$ 500,00 mais juro de 1% sobre o saldo devedor (valor devido antes do pagamento). Observe que, a cada pagamento, o saldo devedor se reduz em R$ 500,00 e considere que não há prestação em atraso. Efetuando o pagamento dessa forma, o valor, em reais, a ser pago ao banco na décima prestação é de",
+    "options": [
+      "2 075,00.",
+      "2 093,00.",
+      "2 138,00.",
+      "2 255,00.",
+      "2 300,00."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2012) Jogar baralho é uma atividade que estimula o raciocínio. Um jogo tradicional é a Paciência, que utiliza 52 cartas. Inicialmente são formadas sete colunas com as cartas. A primeira coluna tem uma carta, a segunda tem duas cartas, a terceira tem três cartas, a quarta tem quatro cartas, e assim sucessivamente até a sétima coluna, a qual tem sete cartas, e o que sobra forma o monte, que são as cartas não utilizadas nas colunas. A quantidade de cartas que forma o monte é",
+    "options": [
+      "21.",
+      "24.",
+      "26.",
+      "28.",
+      "31."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2016) Uma pessoa comercializa picolés. No segundo dia de certo evento ela comprou 4 caixas de picolés, pagando R$ 16,00 a caixa com 20 picolés para revendê-los no evento. No dia anterior, ela havia comprado a mesma quantidade de picolés, pagando a mesma quantia, e obtendo um lucro de R$ 40,00 (obtido exclusivamente pela diferença entre o valor de venda e o de compra dos picolés) com a venda de todos os picolés que possuía. Pesquisando o perfil do público que estará presente no evento, a pessoa avalia que será possível obter um lucro 20% maior do que o obtido com a venda no primeiro dia do evento. Para atingir seu objetivo, e supondo que todos os picolés disponíveis foram vendidos no segundo dia, o valor de venda de cada picolé, no segundo dia, deve ser",
+    "options": [
+      "R$ 0,96.",
+      "R$ 1,00.",
+      "R$ 1,40.",
+      "R$ 1,50.",
+      "R$ 1,56."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2012) Há, em virtude da demanda crescente de economia de água, equipamentos e utensílios como, por exemplo, as bacias sanitárias ecológicas, que utilizam 6 litros de água por descarga em vez dos 15 litros utilizados por bacias sanitárias não ecológicas, conforme dados da Associação Brasileira de Normas Técnicas (ABNT). Qual será a economia diária de água obtida por meio da substituição de uma bacia sanitária não ecológica, que gasta cerca de 60 litros por dia com a descarga, por uma bacia sanitária ecológica?",
+    "options": [
+      "24 litros",
+      "36 litros",
+      "40 litros",
+      "42 litros",
+      "50 litros"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2020) O técnico de um time de basquete pretende aumentar a estatura média de sua equipe de 1,93 m para, no mínimo, 1,99 m. Para tanto, dentre os 15 jogadores que fazem parte de sua equipe, irá substituir os quatro mais baixos, de estaturas: 1,78 m, 1,82 m, 1,84 m e 1,86 m. Para isso, o técnico contratou um novo jogador de 2,02 m. Os outros três jogadores que ele ainda precisa contratar devem satisfazer à sua necessidade de aumentar a média das estaturas da equipe. Ele fixará a média das estaturas para os três jogadores que ainda precisa contratar dentro do critério inicialmente estabelecido. Qual deverá ser a média mínima das estaturas, em metro, que ele deverá fixar para o grupo de três novos jogadores que ainda irá contratar?",
+    "options": [
+      "1,96",
+      "1,98",
+      "2,05",
+      "2,06",
+      "2,08"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem PPL 2020) Um laboratório realizou um teste para calcular a velocidade de reprodução de um tipo de bactéria. Para tanto, realizou um experimento para observar a reprodução de uma quantidade x dessas bactérias por um período de duas horas. Após esse período, constava no habitáculo do experimento uma população de 189 440 da citada bactéria. Constatou-se, assim, que a população de bactérias dobrava a cada 0,25 hora. A quantidade inicial de bactérias era de",
+    "options": [
+      "370.",
+      "740.",
+      "1 480.",
+      "11 840.",
+      "23 680."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2019) Em um determinado ano, os computadores da receita federal de um país identificaram como inconsistentes 20% das declarações de imposto de renda que lhe foram encaminhadas. Uma declaração é classificada como inconsistente quando apresenta algum tipo de erro ou conflito nas informações prestadas. Essas declarações consideradas inconsistentes foram analisadas pelos auditores, que constataram que 25% delas eram fraudulentas. Constatou-se ainda que, dentre as declarações que não apresentaram inconsistências, 6,25% eram fraudulentas. Qual é a probabilidade de, nesse ano, a declaração de um contribuinte ser considerada inconsistente, dado que ela era fraudulenta?",
+    "options": [
+      "0,0500",
+      "0,1000",
+      "0,1125",
+      "0,3125",
+      "0,5000"
+    ],
+    "correctIndex": 4
+  },
+  {
+    "question": "(Enem 2015) Um granjeiro detectou uma infecção bacteriológica em sua criação de 100 coelhos. A massa de cada coelho era de, aproximadamente, 4 kg. Um veterinário prescreveu a aplicação de um antibiótico, vendido em frascos contendo 16 mL, 25 mL, 100 mL, 400 mL ou 1 600 mL. A bula do antibiótico recomenda que, em aves e coelhos, seja administrada uma dose única de 0,25 mL para cada quilograma de massa do animal. Para que todos os coelhos recebessem a dosagem do antibiótico recomendada pela bula, de tal maneira que não sobrasse produto na embalagem, o criador deveria comprar um único frasco com a quantidade, em mililitros, igual a",
+    "options": [
+      "16.",
+      "25.",
+      "100.",
+      "400.",
+      "1 600"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem PPL 2010) Nosso calendário atual é embasado no antigo calendário romano, que, por sua vez, tinha como base as fases da lua. Os meses de janeiro, março, maio, julho, agosto, outubro e dezembro possuem 31 dias, e os demais, com exceção de fevereiro, possuem 30 dias. O dia 31 de março de certo ano ocorreu em uma terça-feira. Nesse mesmo ano, qual dia da semana será o dia 12 de outubro?",
+    "options": [
+      "Domingo.",
+      "Segunda-feira.",
+      "Terça-feira.",
+      "Quinta-feira.",
+      "Sexta-feira."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2015) Um arquiteto está reformando uma casa. De modo a contribuir com o meio ambiente, decide reaproveitar tábuas de madeira retiradas da casa. Ele dispõe de 40 tábuas de 540 cm, 30 de 810 cm e 10 de 1 080 cm, todas de mesma largura e espessura. Ele pediu a um carpinteiro que cortasse as tábuas em pedaços de mesmo comprimento, sem deixar sobras, e de modo que as novas peças ficassem com o maior tamanho possível, mas de comprimento menor que 2 m. Atendendo o pedido do arquiteto, o carpinteiro deverá produzir",
+    "options": [
+      "105 peças.",
+      "120 peças.",
+      "210 peças.",
+      "243 peças.",
+      "420 peças."
+    ],
+    "correctIndex": 4
+  },
+  {
+    "question": "(Enem 2020) Um hotel de 3 andares está sendo construído. Cada andar terá 100 quartos. Os quartos serão numerados de 100 a 399 e cada um terá seu número afixado à porta. Cada número será composto por peças individuais, cada uma simbolizando um único algarismo. Qual a quantidade mínima de peças, simbolizando o algarismo 2, necessárias para identificar o número de todos os quartos?",
+    "options": [
+      "160",
+      "157",
+      "130",
+      "120",
+      "60"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem PPL 2020) Um determinado campeonato de futebol, composto por 20 times, é disputado no sistema de pontos corridos. Nesse sistema, cada time joga contra todos os demais times em dois turnos, isto é, cada time joga duas partidas com cada um dos outros times, sendo que cada jogo pode terminar empatado ou haver um vencedor. Sabendo-se que, nesse campeonato, ocorreram 126 empates, o número de jogos em que houve ganhador é igual a",
+    "options": [
+      "64.",
+      "74.",
+      "254.",
+      "274.",
+      "634."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2018) O gerente do setor de recursos humanos de uma empresa está organizando uma avaliação em que uma das etapas é um jogo de perguntas e respostas. Para essa etapa, ele classificou as perguntas, pelo nível de dificuldade, em fácil, médio e difícil, e escreveu cada pergunta em cartões para colocação em uma urna. Contudo, após depositar vinte perguntas de diferentes níveis na urna, ele observou que 25% delas eram de nível fácil. Querendo que as perguntas de nível fácil sejam a maioria, o gerente decidiu acrescentar mais perguntas de nível fácil à urna, de modo que a probabilidade de o primeiro participante retirar, aleatoriamente, uma pergunta de nível fácil seja de 75%. Com essas informações, a quantidade de perguntas de nível fácil que o gerente deve acrescentar à urna é igual a:",
+    "options": [
+      "10.",
+      "15.",
+      "35.",
+      "40.",
+      "45."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2014) Uma ponte precisa ser dimensionada de forma que possa ter três pontos de sustentação. Sabe-se que a carga máxima suportada pela ponte será de 12 t. O ponto de sustentação central receberá 60% da carga da ponte, e o restante da carga será distribuído igualmente entre os outros dois pontos de sustentação. No caso de carga máxima, as cargas recebidas pelos três pontos de sustentação serão, respectivamente,",
+    "options": [
+      "1,8 t; 8,4 t; 1,8 t.",
+      "3,0 t; 6,0 t; 3,0 t.",
+      "2,4 t; 7,2 t; 2,4 t.",
+      "3,6 t; 4,8 t; 3,6 t.",
+      "4,2 t; 3,6 t; 4,2 t."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2017) Às 17 h 15 min começa uma forte chuva, que cai com intensidade constante. Uma piscina em forma de um paralelepípedo retângulo, que se encontrava inicialmente vazia, começa a acumular a água da chuva e, às 18 horas, o nível da água em seu interior alcança 20 cm de altura. Nesse instante, é aberto o registro que libera o escoamento da água por um ralo localizado no fundo dessa piscina, cuja vazão é constante. Às 18 h 40 min a chuva cessa e, nesse exato instante, o nível da água na piscina baixou para 15 cm. O instante em que a água dessa piscina terminar de escoar completamente está compreendido entre",
+    "options": [
+      "19 h 30 min e 20 h 10 min.",
+      "19 h 20 min e 19 h 30 min.",
+      "19 h 10 min e 19 h 20 min.",
+      "19 h e 19 h 10 min.",
+      "18 h 40 min e 19 h."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2013) Uma indústria tem um reservatório de água com capacidade para 900 m³. Quando há necessidade de limpeza do reservatório, toda a água precisa ser escoada. O escoamento da água é feito por seis ralos, e dura 6 horas quando o reservatório está cheio. Esta indústria construirá um novo reservatório, com capacidade de 500 m³, cujo escoamento da água deverá ser realizado em 4 horas, quando o reservatório estiver cheio. Os ralos utilizados no novo reservatório deverão ser idênticos aos do já existente. A quantidade de ralos do novo reservatório deverá ser igual a",
+    "options": [
+      "2.",
+      "4.",
+      "5.",
+      "8.",
+      "9."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2012) Nos shopping centers costumam existir parques com vários brinquedos e jogos. Os usuários colocam créditos em um cartão, que são descontados por cada período de tempo de uso dos jogos. Dependendo da pontuação da criança no jogo, ela recebe um certo número de tíquetes para trocar por produtos nas lojas dos parques. Suponha que o período de uso de um brinquedo em certo shopping custa R$ 3,00 e que uma bicicleta custa 9 200 tíquetes. Para uma criança que recebe 20 tíquetes por período de tempo que joga, o valor, em reais, gasto com créditos para obter a quantidade de tíquetes para trocar pela bicicleta é",
+    "options": [
+      "153.",
+      "460.",
+      "1 218.",
+      "1 380.",
+      "3 066."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(ENEM 2016) Para comemorar o aniversário de uma cidade, a prefeitura organiza quatro dias consecutivos de atrações culturais. A experiência de anos anteriores mostra que, de um dia para o outro, o número de visitantes no evento é triplicado. É esperada a presença de 345 visitantes para o primeiro dia do evento. Uma representação possível do número esperado de participantes para o último dia é",
+    "options": [
+      "3 x 345",
+      "(3 + 3 + 3) x 345",
+      "33 x 345",
+      "3 x 4 x 345",
+      "34 x 345"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem PPL 2015) Um granjeiro detectou uma infecção bacteriológica em sua criação de 100 coelhos. A massa de cada coelho era de, aproximadamente, 4 kg. Um veterinário prescreveu a aplicação de um antibiótico, vendido em frascos contendo 16 mL, 25 mL, 100 mL, 400 mL ou 1 600 mL. A bula do antibiótico recomenda que, em aves e coelhos, seja administrada uma dose única de 0,25 mL para cada quilograma de massa do animal. Para que todos os coelhos recebessem a dosagem do antibiótico recomendada pela bula, de tal maneira que não sobrasse produto na embalagem, o criador deveria comprar um único frasco com a quantidade, em mililitros, igual a",
+    "options": [
+      "16.",
+      "25.",
+      "100.",
+      "400.",
+      "1 600."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(ENEM 2015) Deseja-se comprar lentes para óculos. As lentes devem ter espessuras mais próximas possíveis da medida 3 mm. No estoque de uma loja, há lentes de espessuras: 3,10 mm; 3,021 mm; 2,96 mm; 2,099 mm e 3,07 mm. Se as lentes forem adquiridas nessa loja, a espessura escolhida será, em milímetros, de",
+    "options": [
+      "2,099.",
+      "2,96.",
+      "3,021.",
+      "3,07.",
+      "3,10."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem Digital 2020) Uma associação desportiva contratou uma empresa especializada para construir um campo de futebol, em formato retangular, com 250 metros de perímetro. Foi elaborada uma planta para esse campo na escala 1 : 2 000. Na planta, a medida do perímetro do campo de futebol, em metro, é",
+    "options": [
+      "0,0005.",
+      "0,125.",
+      "8.",
+      "250.",
+      "500 000."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2018) A prefeitura de um pequeno município do interior decide colocar postes para iluminação ao longo de uma estrada retilínea, que inicia em uma praça central e termina numa fazenda na zona rural. Como a praça já possui iluminação, o primeiro poste será colocado a 80 metros da praça, o segundo, a 100 metros, o terceiro, a 120 metros, e a assim sucessivamente, mantendo-se sempre uma distância de vinte metros entre os postes, até que o último poste seja colocado a uma distância de 1 380 metros da praça. Se a prefeitura pode pagar, no máximo, R$ 8 000,00 por poste colocado, o maior valor que poderá gastar com a colocação desses postes é",
+    "options": [
+      "R$ 512 000,00",
+      "R$ 520 000,00",
+      "R$ 528 000,00",
+      "R$ 552 000,00",
+      "R$ 584 000,00"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2012) Um maquinista de trem ganha R$ 100,00 por viagem e só pode viajar a cada 4 dias. Ele ganha somente se fizer a viagem e sabe que estará de férias de 1º a 10 de junho, quando não poderá viajar. Sua primeira viagem ocorreu no dia primeiro de janeiro. Considere que o ano tem 365 dias. Se o maquinista quiser ganhar o máximo possível, quantas viagens precisará fazer?",
+    "options": [
+      "37",
+      "51",
+      "88",
+      "89",
+      "91"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2017) Um morador de uma região metropolitana tem 50% de probabilidade de atrasar-se para o trabalho quando chove na região; caso não chova, sua probabilidade de atraso é de 25%. Para um determinado dia, o serviço de meteorologia estima em 30% a probabilidade da ocorrência de chuva nessa região. Qual é a probabilidade de esse morador se atrasar para o serviço no dia para o qual foi dada a estimativa de chuva?",
+    "options": [
+      "0,075",
+      "0,150",
+      "0,325",
+      "0,600",
+      "0,800"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2014) O psicólogo de uma empresa aplica um teste para analisar a aptidão de um candidato a determinado cargo. O teste consiste em uma série de perguntas cujas respostas devem ser verdadeiro ou falso e termina quando o psicólogo fizer a décima pergunta ou quando o candidato der a segunda resposta errada. Com base em testes anteriores, o psicólogo sabe que a probabilidade de o candidato errar uma resposta é 0,20. A probabilidade de o teste terminar na quinta pergunta é",
+    "options": [
+      "0,02048.",
+      "0,08192.",
+      "0,24000.",
+      "0,40960.",
+      "0,49152."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2019) Uma pessoa, que perdeu um objeto pessoal quando visitou uma cidade, pretende divulgar nos meios de comunicação informações a respeito da perda desse objeto e de seu contato para eventual devolução. No entanto, ela lembra que, de acordo com o Art. 1 234 do Código Civil, poderá ter que pagar pelas despesas do transporte desse objeto até sua cidade e poderá ter que recompensar a pessoa que lhe restituir o objeto em, pelo menos, 5% do valor do objeto. Ela sabe que o custo com transporte será de um quinto do valor atual do objeto e, como ela tem muito interesse em reavê-lo, pretende ofertar o maior percentual possível de recompensa, desde que o gasto total com as despesas não ultrapasse o valor atual do objeto. Nessas condições, o percentual sobre o valor do objeto, dado como recompensa, que ela deverá ofertar é igual a",
+    "options": [
+      "20%",
+      "25%",
+      "40%",
+      "60%",
+      "80%"
+    ],
+    "correctIndex": 4
+  }
+]

@@ -1,0 +1,84 @@
+<ion-content [fullscreen]="true">
+  <up-header voltar="/home"></up-header>
+
+  <main class="up-page">
+    <h1 class="up-title">Minhas redações</h1>
+    <p class="up-lead">Acompanhe sua evolução e veja em qual competência focar.</p>
+
+    <div class="up-card up-empty" *ngIf="carregando"><ion-spinner name="crescent"></ion-spinner></div>
+    <div class="up-card up-empty" *ngIf="!carregando && erro">Não foi possível carregar seu histórico. Tente de novo.</div>
+
+    <ng-container *ngIf="!carregando && !erro">
+      <div class="up-card up-empty" *ngIf="!redacoes.length">
+        Você ainda não corrigiu nenhuma redação.
+        <ion-button class="up-btn vazio__btn" [routerLink]="['/loja']">Corrigir minha primeira redação</ion-button>
+      </div>
+
+      <ng-container *ngIf="redacoes.length">
+        <section class="resumo">
+          <div class="up-card"><span>Redações</span><strong>{{ redacoes.length }}</strong></div>
+          <div class="up-card"><span>Média</span><strong>{{ mediaGeral }}</strong></div>
+          <div class="up-card"><span>Melhor</span><strong>{{ melhorNota }}</strong></div>
+        </section>
+
+        <span class="up-section-label">Evolução da nota</span>
+        <section class="up-card grafico">
+          <svg [attr.viewBox]="'0 0 ' + larguraGrafico + ' ' + alturaGrafico" role="img"
+               [attr.aria-label]="'Notas das últimas ' + pontos.length + ' redações'">
+            <line *ngFor="let n of [0, 500, 1000]" class="grafico__guia"
+                  x1="16" [attr.x2]="larguraGrafico - 16"
+                  [attr.y1]="16 + (alturaGrafico - 32) - (n / 1000) * (alturaGrafico - 32)"
+                  [attr.y2]="16 + (alturaGrafico - 32) - (n / 1000) * (alturaGrafico - 32)" />
+            <polyline *ngIf="pontos.length > 1" class="grafico__linha" [attr.points]="linha" />
+            <g *ngFor="let p of pontos; let ultimo = last">
+              <circle class="grafico__ponto" [class.grafico__ponto--ultimo]="ultimo" [attr.cx]="p.x" [attr.cy]="p.y" r="4" />
+              <text class="grafico__valor" [attr.x]="p.x" [attr.y]="p.y - 9">{{ p.nota }}</text>
+            </g>
+          </svg>
+          <p class="grafico__legenda">Últimas {{ pontos.length }} redações, da mais antiga para a mais recente.</p>
+        </section>
+
+        <span class="up-section-label">Média por competência</span>
+        <section class="up-card competencias">
+          <div class="competencia" *ngFor="let nome of competencias; let i = index" [class.competencia--fraca]="i === pontoFraco">
+            <div class="competencia__topo">
+              <span>C{{ i + 1 }} · {{ nome }}</span>
+              <strong>{{ medias[i] }}</strong>
+            </div>
+            <div class="up-progress"><div class="up-progress__fill" [style.width.%]="medias[i] / 2"></div></div>
+          </div>
+          <p class="competencias__dica">
+            <ion-icon name="bulb-outline" aria-hidden="true"></ion-icon>
+            Foco sugerido: <strong>Competência {{ pontoFraco + 1 }}</strong>, sua menor média.
+          </p>
+        </section>
+
+        <span class="up-section-label">Histórico</span>
+        <article class="up-card item" *ngFor="let r of redacoes">
+          <button class="item__head" type="button" (click)="alternar(r.id)" [attr.aria-expanded]="abertaId === r.id">
+            <span class="item__nota">{{ r.notaFinal }}</span>
+            <span class="up-row__body">
+              <span class="up-row__title">{{ r.texto | slice: 0 : 38 }}…</span>
+              <span class="up-row__meta">{{ r.criadoEm | date: "dd/MM/yyyy 'às' HH:mm" }}</span>
+            </span>
+            <ion-icon class="up-row__chevron" [name]="abertaId === r.id ? 'chevron-up' : 'chevron-down'" aria-hidden="true"></ion-icon>
+          </button>
+
+          <div class="item__corpo" *ngIf="abertaId === r.id">
+            <div class="item__notas">
+              <span *ngFor="let n of r.notas; let i = index">C{{ i + 1 }} <strong>{{ n }}</strong></span>
+            </div>
+            <p class="item__resumo" *ngIf="r.resumo">{{ r.resumo }}</p>
+            <details>
+              <summary>Ver texto enviado</summary>
+              <p class="item__texto">{{ r.texto }}</p>
+            </details>
+            <ion-button class="item__excluir" fill="clear" size="small" (click)="excluir(r)">
+              <ion-icon name="trash-outline" slot="start" aria-hidden="true"></ion-icon> Excluir
+            </ion-button>
+          </div>
+        </article>
+      </ng-container>
+    </ng-container>
+  </main>
+</ion-content>

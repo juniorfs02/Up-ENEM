@@ -108,6 +108,32 @@ service cloud.firestore {
       allow delete: if false;
     }
 
+    // Histórico de redações corrigidas: cada usuário só vê, cria e apaga as próprias.
+    match /redacoes/{userId}/itens/{redacaoId} {
+      function notaValida(n) {
+        return n is int && n >= 0 && n <= 200 && n % 40 == 0;
+      }
+
+      allow read, delete: if signedIn() && request.auth.uid == userId;
+      allow create: if signedIn() && request.auth.uid == userId
+        && request.resource.data.keys().hasOnly(['texto', 'notaFinal', 'notas', 'resumo', 'criadoEm'])
+        && request.resource.data.texto is string
+        && request.resource.data.texto.size() <= 5000
+        && request.resource.data.resumo is string
+        && request.resource.data.resumo.size() <= 3000
+        && request.resource.data.notas is list
+        && request.resource.data.notas.size() == 5
+        && notaValida(request.resource.data.notas[0])
+        && notaValida(request.resource.data.notas[1])
+        && notaValida(request.resource.data.notas[2])
+        && notaValida(request.resource.data.notas[3])
+        && notaValida(request.resource.data.notas[4])
+        && request.resource.data.notaFinal == request.resource.data.notas[0] + request.resource.data.notas[1]
+             + request.resource.data.notas[2] + request.resource.data.notas[3] + request.resource.data.notas[4]
+        && request.resource.data.criadoEm == request.time;
+      allow update: if false;
+    }
+
     // Configuração das missões: somente leitura.
     match /missoes/{materia} {
       allow read: if signedIn();

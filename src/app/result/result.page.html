@@ -18,5 +18,20 @@
 
     <ion-button class="up-btn up-btn--accent" expand="block" (click)="restartQuiz()">Fazer novo simulado</ion-button>
     <ion-button class="up-btn resultado__home" expand="block" fill="clear" [routerLink]="['/home']">Voltar ao início</ion-button>
+
+    <ng-container *ngIf="temRevisao">
+      <span class="up-section-label">Revisão</span>
+      <div class="up-card up-empty" *ngIf="!erradas.length">Você acertou todas as questões. Mandou bem!</div>
+
+      <app-expandable-div *ngFor="let q of erradas; let i = index" [titulo]="(i + 1) + '. ' + (q.question.length > 70 ? q.question.slice(0, 70) + '…' : q.question)">
+        <p class="revisao__enunciado">{{ q.question }}</p>
+        <p class="revisao__alt revisao__alt--sua" *ngIf="q.selectedOption !== null">
+          <span>Sua resposta</span>{{ letras[q.selectedOption] }}) {{ q.options[q.selectedOption] }}
+        </p>
+        <p class="revisao__alt revisao__alt--certa">
+          <span>Resposta certa</span>{{ letras[q.correctIndex] }}) {{ q.options[q.correctIndex] }}
+        </p>
+      </app-expandable-div>
+    </ng-container>
   </main>
 </ion-content>

@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { AngularFirestore } from '@angular/fire/compat/firestore';
-import { QuizService } from '../quiz.service';
+import { QuestaoRespondida, QuizService } from '../quiz.service';
 import { AuthenticationService } from '../authentication.service';
 
 @Component({
@@ -10,11 +10,13 @@ import { AuthenticationService } from '../authentication.service';
   styleUrls: ['./quiz.page.scss'],
 })
 export class QuizPage {
-  questions: any[] = [];
+  questions: QuestaoRespondida[] = [];
   materiaSelecionada: string;
-  currentQuestionIndex: number = 0;
-  currentQuestion: any;
-  userHasSelectedOption: boolean = false;
+  currentQuestionIndex = 0;
+  currentQuestion: QuestaoRespondida | null = null;
+  carregando = true;
+  erroCarregamento = false;
+  private avancando = false;
 
   constructor(
     private route: ActivatedRoute,
@@ -22,103 +24,82 @@ export class QuizPage {
     private firestore: AngularFirestore,
     private quizService: QuizService,
     private authService: AuthenticationService
-  ) {
-    this.questions = this.quizService.getQuestions();
-    this.shuffleArray(this.questions);
-    this.currentQuestion = this.questions[this.currentQuestionIndex];
-  }
+  ) {}
 
   ionViewWillEnter() {
-    // Quando a página for carregada, inicie um novo quiz
-    this.startNewQuiz();
-    this.route.queryParams.subscribe((params) => {
-      this.materiaSelecionada = params['materia'];
-      const numQuestions = parseInt(params['numQuestions'], 10) || 1; // Valor padrão de 1 questão se não for especificado
-      // Carregue as questões da matéria selecionada e limite a 'numQuestions'
-      this.loadQuestionsByMateria(this.materiaSelecionada, numQuestions);
-    });
+    const params = this.route.snapshot.queryParamMap;
+    this.materiaSelecionada = params.get('materia');
+    const quantidade = Math.min(Math.max(parseInt(params.get('numQuestions'), 10) || 1, 1), 30);
+    this.carregar(quantidade);
   }
-  
-  loadQuestionsByMateria(materia: string, numQuestions: number) {
-    // Carregue as questões da matéria selecionada e limite a 'numQuestions'
-    this.questions = this.quizService.getQuestionsByMateria(materia).slice(0, numQuestions);
-    this.shuffleArray(this.questions);
-    this.currentQuestionIndex = 0; // Reinicialize o índice da questão para a primeira
-    this.currentQuestion = this.questions[this.currentQuestionIndex];
+
+  async carregar(quantidade: number) {
+    this.carregando = true;
+    this.erroCarregamento = false;
+    this.currentQuestionIndex = 0;
+    this.currentQuestion = null;
+    try {
+      this.questions = await this.quizService.sortear(this.materiaSelecionada, quantidade);
+      this.currentQuestion = this.questions[0] ?? null;
+    } catch {
+      this.erroCarregamento = true;
+    } finally {
+      this.carregando = false;
+    }
   }
-  
-  shuffleArray(array: any[]) {
-    let currentIndex = array.length;
-    let randomIndex, temporaryValue;
-  
-    while (currentIndex !== 0) {
-      randomIndex = Math.floor(Math.random() * currentIndex);
-      currentIndex--;
-  
-      temporaryValue = array[currentIndex];
-      array[currentIndex] = array[randomIndex];
-      array[randomIndex] = temporaryValue;
+
+  get respondida(): boolean {
+    return this.currentQuestion?.selectedOption !== null && this.currentQuestion?.selectedOption !== undefined;
+  }
+
+  responder(indice: number) {
+    if (this.currentQuestion && !this.respondida) {
+      this.currentQuestion.selectedOption = indice;
     }
   }
 
   submitAnswer() {
     // O acerto/erro já aparece nas alternativas; aqui só avança.
-    if (this.userHasSelectedOption) {
+    if (!this.respondida || this.avancando) {
       return;
     }
-    this.userHasSelectedOption = true;
     if (this.currentQuestionIndex < this.questions.length - 1) {
       this.currentQuestionIndex++;
       this.currentQuestion = this.questions[this.currentQuestionIndex];
-      this.userHasSelectedOption = false;
     } else {
+      this.avancando = true;
       this.submitQuiz();
     }
   }
 
   submitQuiz() {
-    const correctAnswers = this.questions.filter(
-      (q) => q.selectedOption === q.correctIndex
-    ).length;
+    const correctAnswers = this.questions.filter((q) => q.selectedOption === q.correctIndex).length;
     const incorrectAnswers = this.questions.length - correctAnswers;
-  
-    // Registre as estatísticas no Firestore
+
+    this.quizService.ultimoResultado = { materia: this.materiaSelecionada, questoes: this.questions };
     this.recordStatistics(correctAnswers, incorrectAnswers);
-  
-    this.router.navigate(['/result'], {
-      queryParams: {
-        correctAnswers: correctAnswers,
-        incorrectAnswers: incorrectAnswers,
-      },
-    });
+
+    this.router
+      .navigate(['/result'], { queryParams: { correctAnswers, incorrectAnswers } })
+      .finally(() => (this.avancando = false));
   }
 
   async recordStatistics(correctAnswers: number, incorrectAnswers: number) {
-    const user = await this.authService.sessaoUsuario(); // Obtenha o usuário atual usando o serviço de autenticação
-  
-    if (user) {
-      const materia = this.materiaSelecionada;
-      const displayName = user.displayName; // Obtenha o nome do usuário
-  
-      // Registre as estatísticas no Firestore
-      await this.firestore.collection('results').add({
-        userId: user.uid, // Use o ID do usuário obtido do serviço de autenticação
-        materia: materia,
-        correctAnswers: correctAnswers,
-        incorrectAnswers: incorrectAnswers,
-        timestamp: new Date(),
-        displayName: displayName, // Inclua o nome do usuário
-      });
+    const user = await this.authService.sessaoUsuario();
+    if (!user) {
+      return;
     }
-  }
-
-  startNewQuiz() {
-    this.currentQuestionIndex = 0;
-    this.userHasSelectedOption = false;
-    this.shuffleArray(this.questions);
-    this.currentQuestion = this.questions[this.currentQuestionIndex];
-    this.questions.forEach((question) => {
-      question.selectedOption = null;
-    });
+    try {
+      await this.firestore.collection('results').add({
+        userId: user.uid,
+        materia: this.materiaSelecionada,
+        correctAnswers,
+        incorrectAnswers,
+        timestamp: new Date(),
+        displayName: user.displayName,
+      });
+    } catch (e) {
+      console.error('Erro ao salvar resultado:', (e as Error)?.message);
+    }
   }
 }

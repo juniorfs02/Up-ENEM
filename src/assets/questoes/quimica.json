@@ -1,0 +1,343 @@
+[
+  {
+    "question": "(Enem PPL 2017) No Brasil, os postos de combustíveis comercializavam uma gasolina com cerca de 22% de álcool anidro. Na queima de 1 litro desse combustível são liberados cerca de 2 kg de CO2 na atmosfera. O plantio de árvores pode atenuar os efeitos dessa emissão de CO2. A quantidade de carbono fixada por uma árvore corresponde a aproximadamente 50% de sua biomassa seca, e para cada 12g de carbono fixados, 44g de CO2 são retirados da atmosfera. No Brasil, o plantio de eucalipto (Eucalyptus grandis) é bem difundido, sendo que após 11 anos essa árvore pode ter a massa de 106 KG, dos quais 29 kg são água. Uma única árvore de Eucalyptus grandis, com as características descritas, é capaz de fixar a quantidade de Co2 liberada na queima de um volume dessa gasolina mais próximo de",
+    "options": [
+      "19 L.",
+      "39 L",
+      "71 L.",
+      "97 L.",
+      "141 L."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2016) Para cada litro de etanol produzido em uma indústria de cana-de-açúcar são gerados cerca de 18 L de vinhaça que é utilizada na irrigação das plantações de cana-de-açúcar, já que contém teores médios de nutrientes N, P e K iguais a 357 mg/L, 60mg/L e 2 034 mg/L, respectivamente. Uso de vinhaça e impactos nas propriedades do solo e lençol freático.\nNa produção de 27 000 L de etanol, a quantidade total de fósforo, em kg, disponível na vinhaça será mais próxima de",
+    "options": [
+      "1.",
+      "29.",
+      "60.",
+      "170.",
+      "1 000."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2014) A capacidade de limpeza e a eficiência de um sabão dependem de sua propriedade de formar micelas estáveis, que arrastam com facilidade as moléculas impregnadas no material a ser limpo. Tais micelas têm em sua estrutura partes capazes de interagir com substâncias polares, como a água, e partes que podem interagir com substâncias apolares, como as gorduras e os óleos.\n A substância capaz de formar as estruturas mencionadas é",
+    "options": [
+      "C₁₈H₃₆.",
+      "C₁₇H₃₃ COONa.",
+      "CH₃CH₂COONa.",
+      "CH₃ CH₂ CH₂ COOH.",
+      "CH₃CH₂CH₂CH₂OCH₂CH₂CH₂CH₃."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2012) Em uma planície, ocorreu um acidente ambiental em decorrência do derramamento de grande quantidade de um hidrocarboneto que se apresenta na forma pastosa à temperatura ambiente. Um químico ambiental utilizou uma quantidade apropriada de uma solução de para-dodecil-benzenossulfonato de sódio, um agente tensoativo sintético, para diminuir os impactos desse acidente. Essa intervenção produz resultados positivos para o ambiente porque a",
+    "options": [
+      "Reduzir a quantidade de resíduos tóxicos nos efluentes da lavagem.",
+      "Eliminar a necessidade de tratamento da água consumida.",
+      "Elevar a capacidade de clareamento dos jeans.",
+      "Aumentar a resistência do jeans a peróxidos.",
+      "Associar ação bactericida ao clareamento."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem 2018) Companhias que fabricam jeans usam cloro para o clareamento, seguido de lavagem. Algumas estão substituindo o cloro por substâncias ambientalmente mais seguras como peróxidos, que podem ser degradados por enzimas chamadas peroxidases. Pensando nisso, pesquisadores inseriram genes codificadores de peroxidases em leveduras cultivadas nas condições de clareamento e lavagem dos jeans e selecionaram as sobreviventes para produção dessas enzimas.\n Nesse caso, o uso dessas leveduras modificadas objetiva",
+    "options": [
+      "Reduzir a quantidade de resíduos tóxicos nos efluentes da lavagem.",
+      "Eliminar a necessidade de tratamento da água consumida.",
+      "Elevar a capacidade de clareamento dos jeans.",
+      "Aumentar a resistência do jeans a peróxidos.",
+      "Associar ação bactericida ao clareamento."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem PPL 2018) Sobre a diluição do ácido sulfúrico em água, o químico e escritor Primo Levi afirma que, “está escrito em todos os tratados, é preciso operar às avessas, quer dizer, verter o ácido na água e não o contrário, senão aquele líquido oleoso de aspecto tão inócuo está sujeito a iras furibundas: sabem-no até os meninos do ginásio”. O alerta dado por Levi justifica-se porque a",
+    "options": [
+      "Diluição do ácido libera muito calor.",
+      "Mistura de água e ácido é explosiva.",
+      "Água provoca a neutralização do ácido.",
+      "Mistura final de água e ácido separa-se em fases.",
+      "Água inibe a liberação dos vapores provenientes do ácido."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem PPL 2017) Muitas indústrias e fábricas lançam para o ar, através de suas chaminés, poluentes prejudiciais às plantas e aos animais. Um desses poluentes reage quando em contato com o gás oxigênio e a água da atmosfera, conforme as equações químicas:\n\nEquação 1: 2 SO2 + O2 → 2 SO3\n\nEquação 2: SO3 + H2O → H2SO4\n\nDe acordo com as equações, a alteração ambiental decorrente da presença desse poluente intensifica o(a)",
+    "options": [
+      "Formação de chuva ácida.",
+      "Surgimento de ilha de calor.",
+      "Redução da camada de ozônio.",
+      "Ocorrência de inversão térmica.",
+      "Emissão de gases de efeito estufa."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem PPL 2017) Alguns profissionais burlam a fiscalização quando adicionam quantidades controladas de solução aquosa de hidróxido de sódio a tambores de leite de validade vencida. Assim que o teor de acidez, em termos de ácido lático, encontra-se na faixa permitida pela legislação, o leite adulterado passa a ser comercializado. A reação entre o hidróxido de sódio e o ácido lático pode ser representada pela equação química:\n\nCH3CH(OH)COOH (aq) + NaOH (aq) → CH3CH(OH)COONa (aq) + H2O (l)\n\nA consequência dessa adulteração e o(a)",
+    "options": [
+      "Aumento do pH do leite.",
+      "Diluição significativa do leite.",
+      "Precipitação do lactato de sódio.",
+      "Diminuição da concentração de sais.",
+      "Aumento da concentração dos íons H+."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem 2012) Os tubos de PVC, material organoclorado sintético, são normalmente utilizados como encanamento na construção civil. Ao final da sua vida útil, uma das formas de descarte desses tubos pode ser a incineração. Nesse processo libera-se HCℓ(g), cloreto de hidrogênio, dentre outras substâncias. Assim, é necessário um tratamento para evitar o problema da emissão desse poluente. Entre as alternativas possíveis para o tratamento, é apropriado canalizar e borbulhar os gases provenientes da incineração em",
+    "options": [
+      "Água dura.",
+      "Água de cal.",
+      "Água salobra.",
+      "Água destilada.",
+      "Água desmineralizada"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2017) As centrífugas são equipamentos utilizados em laboratórios, clínicas e indústrias. Seu funcionamento faz uso da aceleração centrífuga obtida pela rotação de um recipiente e que serve para a separação de sólidos em suspensão em líquidos ou de líquidos misturados entre si \nNesse aparelho, a separação das substâncias ocorre em função",
+    "options": [
+      "Das diferentes densidades.",
+      "Dos diferentes raios de rotação.",
+      "Das diferentes velocidades angulares.",
+      "Das diferentes quantidades de cada substância.",
+      "Da diferente coesão molecular de cada substância."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem 2016) Em Bangladesh, mais da metade dos poços artesianos cuja água serve à população local está contaminada com arsênio proveniente de minerais naturais e de pesticidas. O arsênio apresenta efeitos tóxicos cumulativos. A ONU desenvolveu um kit para tratamento dessa água a fim de torná-la segura para o consumo humano. O princípio desse kit é a remoção do arsênio por meio de uma reação de precipitação com sais de ferro(III) que origina um sólido volumoso de textura gelatinosa.\n\nCom o uso desse kit, a população local pode remover o elemento tóxico por meio de",
+    "options": [
+      "Fervura.",
+      "Filtração.",
+      "Destilação.",
+      "Calcinação.",
+      "Evaporação."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2015) Um grupo de pesquisadores desenvolveu um método simples, barato e eficaz de remoção de petróleo contaminante na água, que utiliza um plástico produzido a partir do líquido da castanha-de-caju (LCC). A composição química do LCC é muito parecida com a do petróleo e suas moléculas, por suas características, interagem formando agregados com o petróleo. Para retirar os agregados da água, os pesquisadores misturam ao LCC nanopartículas magnéticas.\n\nEssa técnica considera dois processos de separação de misturas, sendo eles, respectivamente,",
+    "options": [
+      "Flotação de decantação.",
+      "Decomposição e centrifugação.",
+      "Floculação e separação magnética.",
+      "Destilação fracionada e peneiração.",
+      "Dissolução fracionada e magnetização."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2013) Entre as substâncias usadas para o tratamento de água está o sulfato de alumínio que, em meio alcalino, forma partículas em suspensão na água, às quais as impurezas presentes no meio se aderem.\n\nO método de separação comumente usado para retirar o sulfato de alumínio com as impurezas aderidas é a",
+    "options": [
+      "Flotação.",
+      "Levigação.",
+      "Ventilação.",
+      "Peneiração.",
+      "Centrifugação."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem 2013) O brasileiro consome em média 500 miligramas de cálcio por dia, quando a quantidade recomendada é o dobro. Uma alimentação balanceada é a melhor decisão para evitar problemas no futuro, como a osteoporose, uma doença que atinge os ossos. Ela se caracteriza pela diminuição substancial de massa óssea, tornando os ossos frágeis e mais suscetíveis a fraturas.\n\nConsiderando-se o valor de 6 × 10^23 mol–1 para a constante de Avogadro e a massa molar do cálcio igual a 40 g/mol, qual a quantidade mínima diária de átomos de cálcio a ser ingerida para que uma pessoa supra suas necessidades?",
+    "options": [
+      "7,5 × 10²¹",
+      "1,5 × 10²²",
+      "7,5 × 10²³",
+      "1,5 × 10²⁵",
+      "4,8 × 10²⁵"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2013) A produção de aço envolve o aquecimento do minério de ferro, junto com carvão (carbono) e ar atmosférico em uma série de reações de oxirredução. O produto é chamado de ferro-gusa e contém cerca de 3,3% de carbono. Uma forma de eliminar o excesso de carbono é a oxidação a partir do aquecimento do ferro-gusa com gás oxigênio puro. Os dois principais produtos formados são aço doce (liga de ferro com teor de 0,3% de carbono restante) e gás carbônico. As massas molares aproximadas dos elementos carbono e oxigênio são, respectivamente, 12 g/mol e 16 g/mol.\n\nConsiderando que um forno foi alimentado com 2,5 toneladas de ferro-gusa, a massa de gás carbônico formada, em quilogramas, na produção de aço doce, é mais próxima de",
+    "options": [
+      "28.",
+      "75.",
+      "175.",
+      "275.",
+      "303."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2013) A varfarina é um fármaco que diminui a agregação plaquetária, e por isso é utilizada como anticoagulante, desde que esteja presente no plasma, com uma concentração superior a 1,0 mg/L. Entretanto, concentrações plasmáticas superiores a 4,0 mg/L podem desencadear hemorragias. As moléculas desse fármaco ficam retidas no espaço intravascular e dissolvidas exclusivamente no plasma, que representa aproximadamente 60% do sangue em volume. Em um medicamento, a varfarina é administrada por via intravenosa na forma de solução aquosa, com concentração de 3,0 mg/mL. Um indivı́duo adulto, com volume sanguı́neo total de 5,0 L, será submetido a um tratamento com solução injetável desse medicamento.\n\nQual é o máximo volume da solução do medicamento que pode ser administrado a esse indivı́duo, pela via intravenosa, de maneira que não ocorram hemorragias causadas pelo anticoagulante?",
+    "options": [
+      "1,0 mL",
+      "1,7 mL",
+      "2,7 mL",
+      "4,0 mL",
+      "6,7 mL"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2018) Alguns materiais sólidos são compostos por átomos que interagem entre si formando ligações que podem ser covalentes, iônicas ou metálicas. A figura apresenta a energia potencial interatômica em um sólido cristalino. Analisando essa figura, observa-se que, na temperatura de zero kelvin, a distância de equilíbrio da ligação entre os átomos (R0) corresponde ao valor mínimo de energia potencial. Acima dessa temperatura, a energia térmica fornecida aos átomos aumenta sua energia cinética e faz com que eles oscilem em torno de uma posição de equilíbrio média (círculos cheios), que é diferente para cada temperatura. A distância de ligação pode variar sobre toda a extensão das linhas horizontais, identificadas com o valor da temperatura de T1 a T4 (temperaturas crescentes).\n\nO deslocamento observado na distância média revela o fenômeno da",
+    "options": [
+      "Ionização.",
+      "Dilatação.",
+      "Dissociação.",
+      "Quebra de ligações covalentes.",
+      "Formação de ligações metálicas."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2017) Partículas microscópicas existentes na atmosfera funcionam como núcleos de condensação de vapor de água que, sob condições adequadas de temperatura e pressão, propiciam a formação das nuvens e consequentemente das chuvas. No ar atmosférico, tais partículas são formadas pela reação de ácidos (HX) com a base NH3, de forma natural ou antropogênica, dando origem a sais de amônio (NH4X), de acordo com a equação genérica:\n\nHX (g) + NH3 (g) → NH4X (s)\n\nA fixação de moléculas de vapor de água pelos núcleos de condensação ocorre por",
+    "options": [
+      "Ligações iônicas.",
+      "Interações dipolo-dipolo.",
+      "Interações dipolo-dipolo induzido.",
+      "Interações íon-dipolo.",
+      "Ligações covalentes."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2016) O carvão ativado é um material que possui elevado teor de carbono, sendo muito utilizado para a remoção de compostos orgânicos voláteis do meio, como o benzeno. Para a remoção desses compostos, utiliza-se a adsorção. Esse fenômeno ocorre por meio de interações do tipo intermoleculares entre a superfície do carvão (adsorvente) e o benzeno (adsorvato, substância adsorvida).\n\nNo caso apresentado, entre o adsorvente e a substância adsorvida ocorre a formação de:",
+    "options": [
+      "Ligações dissulfeto.",
+      "Ligações covalentes.",
+      "Ligações de hidrogênio.",
+      "Interações dipolo induzido – dipolo induzido.",
+      "Interações dipolo permanente – dipolo permanente."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2015) A hidroponia pode ser definida como uma técnica de produção de vegetais sem necessariamente a presença de solo. Uma das formas de implementação é manter as plantas com suas raízes suspensas em meio líquido, de onde retiram os nutrientes essenciais. Suponha que um produtor de rúcula hidropônica precise ajustar a concentração do íon nitrato (NO-3) para 0,009 mol/L em um tanque de 5 000 litros e, para tanto, tem em mãos uma solução comercial nutritiva de nitrato de cálcio 90 g/L. As massas molares dos elementos N, O e Ca são iguais a 14 g/mol, 16 g/mol e 40 g/mol, respectivamente.\n\nQual o valor mais próximo do volume da solução nutritiva, em litros, que o produtor deve adicionar ao tanque?",
+    "options": [
+      "26",
+      "41",
+      "45",
+      "51",
+      "82"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2013) A produção de aço envolve o aquecimento do minério de ferro, junto com carvão (carbono) e ar atmosférico em uma série de reações de oxirredução. O produto é chamado de ferro-gusa e contém cerca de 3,3% de carbono. Uma forma de eliminar o excesso de carbono é a oxidação a partir do aquecimento do ferro-gusa com gás oxigênio puro. Os dois principais produtos formados são aço doce (liga de ferro com teor de 0,3% de carbono restante) e gás carbônico. As massas molares aproximadas dos elementos carbono e oxigênio são, respectivamente, 12 g/mol e 16 g/mol.\n\nConsiderando que um forno foi alimentado com 2,5 toneladas de ferro-gusa, a massa de gás carbônico formada, em quilogramas, na produção de aço doce, é mais próxima de",
+    "options": [
+      "28",
+      "75",
+      "175",
+      "275",
+      "303"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2012) Aspartame é um edulcorante artificial (adoçante dietético) que apresenta potencial adoçante 200 vezes maior que o açúcar comum, permitindo seu uso em pequenas quantidades. Muito usado pela indústria alimentícia, principalmente nos refrigerantes diet, tem valor energético que corresponde a 4 calorias/grama. É contraindicado a portadores de fenilcetonúria, uma doença genética rara que provoca o acúmulo da fenilalanina no organismo, causando retardo mental. O IDA (índice diário aceitável) desse adoçante é 40 mg/kg de massa corpórea.\n\nCom base nas informações do texto, a quantidade máxima recomendada de aspartame, em mol, que uma pessoa de 70 kg de massa corporal pode ingerir por dia é mais próxima de\n\nDado: massa molar do aspartame = 294 g/mol",
+    "options": [
+      "1,3 × 10–4",
+      "9,5 × 10–3",
+      "4 × 10–2",
+      "2,6",
+      "823"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2018) Na mitologia grega, Nóbia era a filha de Tântalo, dois personagens conhecidos pelo sofrimento. O elemento químico de número atômico (Z) igual a 41 tem propriedades químicas e físicas tão parecidas com as do elemento de número atômico 73 que chegaram a ser confundidos. Por isso, em homenagem a esses dois personagens da mitologia grega, foi conferido a esses elementos os nomes de nióbio (Z = 41) e tântalo (Z = 73). Esses dois elementos químicos adquiriram grande importância econômica na metalurgia, na produção de supercondutores e em outras aplicações na indústria de ponta, exatamente pelas propriedades químicas e físicas comuns aos dois.\n\nA importância econômica e tecnológica desses elementos, pela similaridade de suas propriedades químicas e físicas, deve-se a",
+    "options": [
+      "Terem elétrons no subnível f.",
+      "Serem elementos de transição interna.",
+      "Pertencerem ao mesmo grupo na tabela periódica.",
+      "Terem seus elétrons mais externos dos níveis 4 e 5, respectivamente.",
+      "Estarem localizados na família dos alcalinos terrosos e alcalinos, respectivamente."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2017) No ar que respiramos existem os chamados “gases Inertes”. Trazem curiosos nomes gregos, que significam “o Novo”, “o Oculto”, “o Inativo”. E de fato são de tal modo inertes, tão satisfeitos em sua condição, que não interferem em nenhuma reação química, não se combinam com nenhum outro elemento e justamente por esse motivo ficaram sem ser observados durante séculos: só em 1962 um químico, depois de longos e engenhosos esforços, conseguiu forçar “o Estrangeiro” (o xenônio) a combinar-se fugazmente com o flúor ávido e vivaz, e a façanha pareceu tão extraordinária que lhe foi conferido o Prêmio Nobel.\n\nQual propriedade do flúor justifica sua escolha como reagente para o processo mencionado?",
+    "options": [
+      "Densidade.",
+      "Condutância.",
+      "Eletronegatividade.",
+      "Estabilidade nuclear.",
+      "Temperatura de ebulição."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(ENEM 2016) Para lavar e refrescar o ambiente, que estava a 40 °C, uma pessoa resolveu jogar água sobre um piso de granito. Ela observou que o líquido se concentrou em algumas regiões, molhando parcialmente a superfície. Ao adicionar detergente sobre essa água, a pessoa verificou que o líquido se espalhou e deixou o piso totalmente molhado.\n\nA molhabilidade da superfície foi melhorada em função da",
+    "options": [
+      "Solubilidade do detergente em água ser alta.",
+      "Tensão superficial da água ter sido reduzida.",
+      "Pressão de vapor da água ter sido diminuída.",
+      "Densidade da solução ser maior que a da água.",
+      "Viscosidade da solução ser menor que a da água."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(ENEM PPL 2016) O principal componente do sal de cozinha é o cloreto de sódio, mas o produto pode ter aluminossilicato de sódio em pequenas concentrações. Esse sal, que é insolúvel em água, age como antiumectante, evitando que o sal de cozinha tenha um aspecto empedrado.\n\nO procedimento de laboratório adequado para verificar a presença do antiumectante em uma amostra de sal de cozinha é o(a)",
+    "options": [
+      "Realização do teste de chama.",
+      "Medida do pH de uma solução aquosa.",
+      "Medida da turbidez de uma solução aquosa.",
+      "Ensaio da presença de substâncias orgânicas.",
+      "Verificação da presença de cátions monovalentes."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(ENEM 2016) Primeiro, em relação àquilo a que chamamos água, quando congela, parece-nos estar a olhar para algo que se tornou pedra ou terra, mas quando derrete e se dispersa, esta torna-se bafo e ar; o ar, quando é queimado, torna-se fogo; e, inversamente, o fogo, quando se contrai e se extingue, regressa à forma do ar; o ar, novamente concentrado e contraído, torna-se nuvem e nevoeiro, mas, a partir destes estados, se for ainda mais comprimido, torna-se água corrente, e de água torna-se novamente terra e pedras; e deste modo, como nos parece, dão geração uns aos outros de forma cíclica.\n\nDo ponto de vista da ciência moderna, os “quatro elementos” descritos por Platão correspondem, na verdade, às fases sólida, líquida, gasosa e plasma da matéria. As transições entre elas são hoje entendidas como consequências macroscópicas de transformações sofridas pela matéria em escala microscópica.\n\nExcetuando-se a fase de plasma, essas transformações sofridas pela matéria, em nível microscópico, estão associadas a uma",
+    "options": [
+      "Troca de átomos entre as diferentes moléculas do material.",
+      "Transmutação nuclear dos elementos químicos do material.",
+      "Redistribuição de prótons entre os diferentes átomos do material.",
+      "Mudança na estrutura espacial formada pelos diferentes constituintes do material.",
+      "Alteração nas proporções dos diferentes isótopos de cada elemento presente no material."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2014) Com o objetivo de substituir as sacolas de polietileno, alguns supermercados têm utilizado um novo tipo de plástico ecológico, que apresenta em sua composição amido de milho e uma resina polimérica termoplástica, obtida a partir de uma fonte petroquímica. ERENO, D. “Plásticos de vegetais”.\n\nNesses plásticos, a fragmentação da resina polimérica é facilitada porque os carboidratos presentes:",
+    "options": [
+      "Dissolvem-se na água.",
+      "Absorvem água com facilidade.",
+      "Caramelizam por aquecimento e quebram.",
+      "São digeridos por organismos decompositores.",
+      "Decompõem-se espontaneamente em contato com água e gás carbônico."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem PPL 2014) No Brasil e no mundo têm surgido movimentos e leis para banir o uso de sacolas plásticas, em supermercados, feitas de polietileno. Obtida a partir do petróleo, a matéria-prima do polietileno é o gás etileno, que depois de polimerizado dá origem ao plástico, composto essencialmente formado pela repetição de grupos —CH2—. O principal motivo do banimento é a poluição, pois se estima que as sacolas levam cerca de 300 anos para se degradarem no meio ambiente, sendo resistentes a ataques químicos, à radiação e a microrganismos.\n\nO motivo pelo qual essas sacolas demoram muito tempo para se degradarem é que suas moléculas",
+    "options": [
+      "Apresentam muitas insaturações.",
+      "Contêm carbono em sua composição.",
+      "São formadas por elementos de alta massa atômica.",
+      "São muito longas e formadas por ligações químicas fortes.",
+      "Têm origem no petróleo, que é uma matéria-prima não renovável."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2011) Segundo dados do Balanço Energético Nacional de 2008, do Ministério das Minas e Energia, a matriz energética brasileira é composta por hidrelétrica (80%), termelétrica (19,9%) e eólica (0,1%). Nas termelétricas, esse percentual é dividido conforme o combustı́vel usado, sendo: gás natural (6,6%), biomassa (5,3%), derivados de petróleo (3,3%), energia nuclear (3,1%) e carvão mineral (1,6%). Com a geração de eletricidade da biomassa, pode-se considerar que ocorre uma compensação do carbono liberado na queima do material vegetal pela absorção desse elemento no crescimento das plantas. Entretanto, estudos indicam que as emissões de metano (CH4) das hidrelétricas podem ser comparáveis às emissões de CO2 das termelétricas.\n\nNo Brasil, em termos do impacto das fontes de energia no crescimento do efeito estufa, quanto à emissão de gases, as hidrelétricas seriam consideradas como uma fonte",
+    "options": [
+      "Limpa de energia, contribuindo para minimizar os efeitos deste fenômeno.",
+      "Eficaz de energia, tornando-se o percentual de oferta e os benefı́cios verificados.",
+      "Limpa de energia, não afetando ou alterando os nı́veis dos gases do efeito estufa.",
+      "Poluidora, colaborando com nı́veis altos de gases de efeito estufa em função de seu potencial de oferta.",
+      "Alternativa, tomando-se por referência a grande emissão de gases de efeito estufa das demais fontes geradoras."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2020) Na indústria farmacêutica, é muito comum o emprego de substâncias de revestimento em medicamentos de uso oral, pois trazem uma série de benefícios como alteração de sabor em medicamentos que tenham gosto ruim, melhoria da assimilação do composto, entre outras ações. Alguns compostos poliméricos à base do polissacarídeo celulose são utilizados para garantir que o fármaco somente seja liberado quando em contato com soluções aquosas cujo pH se encontre próximo da faixa da neutralidade.\n\nQual é a finalidade do uso desse revestimento à base de celulose?",
+    "options": [
+      "Diminuir a absorção do princípio ativo no intestino.",
+      "Impedir que o fármaco seja solubilizado no intestino.",
+      "Garantir que o fármaco não seja afetado pelas secreções gástricas.",
+      "Permitir a liberação do princípio ativo pela ação das amilases salivares.",
+      "Facilitar a liberação do fármaco pela ação dos sais biliares sobre o revestimento."
+    ],
+    "correctIndex": 2
+  }
+]

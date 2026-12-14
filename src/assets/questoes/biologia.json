@@ -1,0 +1,332 @@
+[
+  {
+    "question": "(Enem 2021) O plantio por estaquia é um método de propagação de plantas no qual partes de um espécime são colocadas no solo para produzir novas gerações. Na floricultura, é comum utilizar o caule das roseiras para estaquia, pois a propagação da planta é positiva em razão da aplicação de auxinas na porção inferior do caule.\n\nA utilização de auxinas no método de estaquia das roseiras contribui para",
+    "options": [
+      "Floração da planta.",
+      "Produção de gemas laterais.",
+      "Formação de folhas maiores.",
+      "Formação de raízes adventícias.",
+      "Produção de compostos energéticos."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem Digital 2020) A ampla diversidade genética é uma característica presente nas plantas fanerógamas, que ocorreu em razão da presença de estruturas reprodutivas que lhes garantiram o sucesso adaptativo. Os insetos contribuem para a manutenção e o aumento da variabilidade genética, ao transportarem diretamente para o órgão reprodutivo da flor uma importante estrutura desse grupo vegetal.\n\nQual estrutura vegetal carregada pelos insetos está diretamente relacionada ao incremento do referido processo nesse grupo vegetal?",
+    "options": [
+      "Arquegônio, que protege o embrião multicelular",
+      "Broto, que propaga vegetativamente as plantas",
+      "Fruto, que garante uma maior eficiência na dispersão",
+      "Grão de pólen, que favorece a fecundação cruzada",
+      "Semente alada, que favorece a dispersão aérea"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem PPL 2020) As plantas, em sua fase de crescimento, necessitam de grande quantidade de carbono, sequestrado pela fotossíntese, para a produção de biomassa.\n\nO sequestro de carbono pelas plantas é aumentado",
+    "options": [
+      "Reciclando papel.",
+      "Mantendo intactas as florestas nativas.",
+      "Fazendo o replantio das áreas degradadas.",
+      "Evitando a queima de madeira e de áreas de floresta.",
+      "Substituindo a madeira de bens duráveis por materiais alternativos."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2020) Plantas pioneiras são as que iniciam o processo natural de cicatrização de uma área desprovida de vegetação. Em geral, têm pequeno porte e crescem muito rápido. Desenvolvem-se à pleno sol e são pouco exigentes quanto às condições do solo. Produzem grande quantidade de sementes e possuem ciclo de vida curto.\n\nEssas plantas são importantes em um projeto de restauração ambiental, pois promovem, no solo",
+    "options": [
+      "Aumento da incidência de luz solar.",
+      "Diminuição da absorção de água.",
+      "Estabilização da umidade.",
+      "Elevação de temperatura.",
+      "Liberação de oxigênio."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem Digital 2020) Um produtor de morangos notou, no início da manhã, que em alguns pontos das extremidades das folhas dos morangueiros ocorriam gotículas de água. Procurando informação a respeito do fenômeno, o agricultor descobre que isso é também observado em outras plantas herbáceas de pequeno porte.\n\nEsse fenômeno fisiológico ocorre em condições de elevada umidade do ar e",
+    "options": [
+      "Escassez de sais minerais.",
+      "Abundante suprimento hídrico.",
+      "Abundante período de transpiração.",
+      "Ausência de resistência estomática.",
+      "Ausência de substâncias impermeabilizantes."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2020 PPL) A irradiação e o sucesso evolutivo das angiospermas estão associados à ação de animais que atuam na polinização de suas flores, principalmente os insetos. Nessa relação, os insetos foram e ainda são beneficiados com alimento.\n\nPara as angiospermas, essa coevolução foi vantajosa por",
+    "options": [
+      "Reduzir a ação dos herbívoros.",
+      "Reduzir a competição interespecífica.",
+      "Aumentar sua variabilidade genética.",
+      "Aumentar a produção de grãos de pólen.",
+      "Aumentar a independência da água para reprodução."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2020 PPL) Um anatomista vegetal, examinando os tecidos de uma espécie de angiosperma, evidenciou a presença de:\n\nI. epiderme com cutícula fina;\nII. aerênquima bem desenvolvido;\nIII. feixes vasculares pouco desenvolvidos;\nIV. estômatos na face superior das folhas.\n\nEm que local pode ser encontrado esse vegetal?",
+    "options": [
+      "Em uma restinga, ambiente com solo arenoso e alta luminosidade.",
+      "Em um ambiente aquático, onde há grande disponibilidade hídrica.",
+      "No cerrado, ambiente com solo pobre em nutrientes e sujeito a queimadas.",
+      "Em uma floresta, ambiente com boa disponibilidade hídrica e rica diversidade.",
+      "Em um afloramento rochoso, ambiente com pouco solo e muita luminosidade."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2018) O deserto é um bioma que se localiza em regiões de pouca umidade. A fauna é, predominantemente, composta por animais roedores, aves, répteis e artrópodes. Uma adaptação, associada a esse bioma, presente nos seres vivos dos grupos citados é o(a)",
+    "options": [
+      "Existência de numerosas glândulas sudoríparas na epiderme.",
+      "Eliminação de excretas nitrogenadas de forma concentrada.",
+      "Desenvolvimento do embrião no interior de ovo com casca.",
+      "Capacidade de controlar a temperatura corporal.",
+      "Respiração realizada por pulmões foliáceos."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2018) O cruzamento de duas espécies da família das Anonáceas, a cherimoia (Annona cherimola) com a fruta-pinha (Annona squamosa), resultou em uma planta híbrida denominada de atemoia. Recomenda-se que o seu plantio seja por meio de enxertia.\n\nUm dos benefícios dessa forma de plantio é a",
+    "options": [
+      "Ampliação da variabilidade genética.",
+      "Produção de frutos das duas espécies.",
+      "Manutenção do genótipo da planta híbrida.",
+      "Reprodução de clones das plantas parentais.",
+      "Modificação do genoma decorrente da transgenia."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2016 PPL) Em uma aula de biologia sobre formação vegetal brasileira, a professora destacou que, em uma região, a flora convive com condições ambientais curiosas. As características dessas plantas não estão relacionadas com a falta de água, mas com as condições do solo, que é pobre em sais minerais, ácido e rico em alumínio. Além disso, essas plantas possuem adaptações ao fogo.\n\nAs características adaptativas das plantas que correspondem à região destacada pela professora são:",
+    "options": [
+      "Raízes escoras e respiratórias.",
+      "Raízes tabulares e folhas largas.",
+      "Casca grossa e galhos retorcidos.",
+      "Raízes aéreas e perpendiculares ao solo.",
+      "Folhas reduzidas ou modificadas em espinhos."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2021) O rompimento da barragem de rejeitos de mineração no município mineiro de Mariana e o derramamento de produtos tóxicos nas águas do Rio Doce, ocorridos em 2015, ainda têm consequências para os organismos que habitam o Parque Nacional Marinho de Abrolhos, localizado a mais de 1 000 quilômetros de distância. Esse desastre ambiental afetou o fitoplâncton, as esponjas, as algas macroscópicas, os peixes herbívoros e os golfinhos.\n\nConcentrações mais elevadas dos compostos citados são encontradas em",
+    "options": [
+      "Esponjas.",
+      "Golfinhos.",
+      "Fitoplâncton.",
+      "Peixes herbívoros.",
+      "Algas macroscópicas."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2021) Uma escola iniciou o processo educativo para implantação da coleta seletiva e destino de materiais recicláveis. Para atingir seus objetivos, a instituição planejou:\n\n1) Sensibilizar a comunidade escolar, desenvolvendo atividades em sala e extraclasse de maneira contínua;\n\n2) capacitar o pessoal responsável pela limpeza da escola quanto aos novos procedimentos adotados com a coleta seletiva; e\n\n3) distribuir coletores de materiais recicláveis específicos nas salas, pátio e outros ambientes para acondicionamento dos resíduos.\n\nPara completar a ação proposta no ambiente escolar, o que falta ser inserido no planejamento?",
+    "options": [
+      "Realizar campanhas educativas de sensibilização em bairros vizinhos para fortalecer a coleta seletiva.",
+      "Firmar parceria com a prefeitura ou cooperativa de catadores para recolhimento dos materiais recicláveis e destinação apropriada.",
+      "Organizar visitas ao lixão ou aterro local para identificar aspectos importantes sobre a disposição final do lixo.",
+      "Divulgar na rádio local, no local impresso e nas redes sociais que a escola está realizando a coleta seletiva.",
+      "Colocar recipientes coletores de lixo reciclável fora da escola para entrega voluntária pela população."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "(Enem 2021) A curcumina, uma das substâncias que confere a cor alaranjada ao açafrão, pode auxiliar no combate à dengue quando adicionada à água de criadouros do mosquito transmissor. Essa substância acumula-se no intestino do inseto após ser ingerida com a água do criadouro e, quando ativada pela luz, induz a produção de espécies reativas de oxigênio que danificam de forma fatal o tecido do tubo digestório.\n\nA forma de combate relatada tem como atividade o(a)",
+    "options": [
+      "Morte do indivíduo adulto.",
+      "Redução da eclosão dos ovos.",
+      "Comprometimento da metamorfose.",
+      "Impedimento do desenvolvimento da larva.",
+      "Repelência da forma transmissora da doença."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2021) Estudo aponta que a extinção de preguiças-gigantes, cuja base da dieta eram frutos e sementes, provocou impactos consideráveis na vegetação do Pantanal brasileiro. A flora, embora não tenha desaparecido, tornou-se menos abundante que no passado, além de ocupar áreas mais restritas.\n\nO evento descrito com a flora ocorreu em razão da redução",
+    "options": [
+      "Da produção de flores.",
+      "Do tamanho das plantas.",
+      "De fatores de disseminação das sementes.",
+      "Da quantidade de semente por fruto.",
+      "Dos hábitats disponíveis para as plantas."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem Digital 2020) A rotação de culturas, juntamente com a cobertura permanente e o mínimo revolvimento do solo, compõem os princípios básicos do sistema de plantio direto. O aumento da diversidade biológica do solo contribui para a estabilidade da produção agrícola por causa de diversos fatores, entre eles o processo de fixação biológica de nitrogênio, realizado por bactérias.\n\nNesse processo biológico, ocorre a transformação de",
+    "options": [
+      "N2 em NH3.",
+      "NO3− em N2.",
+      "NH3 em NH4+.",
+      "NO2− em NO3−.",
+      "NH4+ em NO2−."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem Digital 2020) Gralha-do-cerrado (Cyanocorax cristatellus) é uma espécie de ave que tem um característico topete frontal alongado, plumagem azul-escura, parte posterior do pescoço e garganta pretos, barriga e ponta da cauda brancas. Alcança até 35 centímetros de comprimento. A espécie é onívora e sua ampla dieta inclui frutos, insetos, sementes, pequenos répteis e ovos de outras espécies de aves.\n\nAlém das características morfológicas do animal, a descrição da gralha-do-cerrado diz respeito a seu",
+    "options": [
+      "Hábitat.",
+      "Ecótopo.",
+      "Nível trófico.",
+      "Nicho ecológico.",
+      "Ecossistema."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem Digital 2020) A perfuração de poços para a extração de petróleo causa soterramento do leito submarino, contaminação química e aumento da turbidez da água. Além disso, o vazamento desses hidrocarbonetos gera efeitos adversos, em especial no metabolismo de organismos aquáticos, influenciando as cadeias alimentares de ecossistemas marinhos. Essas consequências negativas advêm das propriedades do petróleo, uma mistura oleosa de substâncias orgânicas, de coloração escura e menos densa que a água.\n\nA consequência do vazamento dessa mistura na produtividade primária do ecossistema é o(a)",
+    "options": [
+      "Redução da atividade do fitoplâncton, em decorrência da alteração na zona fótica.",
+      "Intoxicação dos animais filtradores, em decorrência da absorção de óleo.",
+      "Bioacumulação do óleo no zooplâncton, por causa da sua agregação.",
+      "Mortandade dos peixes, causada pela obstrução das suas brânquias.",
+      "Dizimação da população de bentônicos, pelo seu soterramento."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem PPL 2020) O Protocolo de Montreal é um tratado internacional que diz respeito à defesa do meio ambiente. Uma de suas recomendações é a redução da utilização de substâncias propelentes, como os CFCs (Cloro-Flúor-Carbono), em aerossóis e aparelhos de refrigeração.\n\nEssa recomendação visa",
+    "options": [
+      "Evitar a chuva ácida.",
+      "Prevenir a inversão térmica.",
+      "Preservar a camada de ozônio.",
+      "Controlar o aquecimento global.",
+      "Impedir a formação de ilhas de calor."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem PPL 2020) Uma atividade que vem crescendo e tem se tornado uma fonte de renda para muitas pessoas é o recolhimento das embalagens feitas com alumínio. No Brasil, atualmente, mais de 95% dessas embalagens são recicladas para fabricação de outras novas.\n\nO interesse das fábricas de embalagens no uso desse material reciclável ocorre porque o(a)",
+    "options": [
+      "Reciclagem resolve o problema de desemprego da população local.",
+      "Produção de embalagens a partir de outras já usadas é mais fácil e rápida.",
+      "Alumínio das embalagens feitas de material reciclado é de melhor qualidade.",
+      "Compra de matéria-prima para confecção de embalagens de alumínio não será mais necessária.",
+      "Custo com a compra de matéria-prima para a produção de embalagens de alumínio é reduzido."
+    ],
+    "correctIndex": 4
+  },
+  {
+    "question": "(Enem 2020) Megaespectáculos com queima de grande quantidade de fogos de artifício em festas de final de ano são muito comuns no Brasil. Após a queima, grande quantidade de material particulado permanece suspensa no ar. Entre os resíduos, encontram-se compostos de sódio, potássio, bário, cálcio, chumbo, antimônio, cromo, além de percloratos e gases, como os dióxidos de nitrogênio e enxofre.\n\nAs substâncias resultantes da queima de fogos de artifício",
+    "options": [
+      "são inflamáveis.",
+      "ainda são explosivos.",
+      "Sódio e o potássio são os principais responsáveis pela toxicidade do produto da queima.",
+      "contêm metais pesados e tóxicos que resultam em poluição atmosférica.",
+      "o material particulado gerado se deposita na superfície das folhas das plantas impedindo os processos de respiração celular."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2020) Grandes reservatórios de óleo leve de melhor qualidade e que produz petróleo mais fino foram descobertos no litoral brasileiro numa camada denominada pré-sal, formada há 150 milhões de anos.\n\nA utilização desse recurso energético acarreta para o ambiente um desequilíbrio no ciclo do",
+    "options": [
+      "Nitrogênio, devido à nitrificação ambiental transformando amônia em nitrito.",
+      "Nitrogênio, devido ao aumento dos compostos nitrogenados no ambiente terrestre.",
+      "Carbono, devido ao aumento dos carbonatos dissolvidos no ambiente marinho.",
+      "Carbono, devido à liberação das cadeias carbônicas aprisionadas abaixo dos sedimentos.",
+      "Fósforo, devido à liberação dos fosfatos acumulados no ambiente marinho."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem 2020) O dióxido de carbono passa para o estado sólido (gelo seco) a -78 °C e retorna ao estado gasoso à temperatura ambiente. O gás é facilmente solubilizado em água, capaz de absorver radiação infravermelha da superfície da terra e não conduz eletricidade. Ele é utilizado como matéria-prima para a fotossíntese até o limite de saturação. Após a fixação pelos organismos autotróficos, o gás retoma ao meio ambiente pela respiração aeróbica, fermentação, decomposição ou por resíduos industriais, queima de combustíveis fósseis e queimadas. Apesar da sua importância ecológica, seu excesso causa perturbações no equilíbrio ambiental.\n\nConsiderando as propriedades descritas, o aumento atmosférico da substância afetará os organismos aquáticos em razão da",
+    "options": [
+      "Redução do potencial hidrogeniônico da água.",
+      "Restrição da aerobiose pelo excesso de poluentes.",
+      "Diminuição da emissão de oxigênio pelos autótrofos.",
+      "Limitação de transferência de energia entre os seres vivos.",
+      "Retração dos oceanos pelo congelamento do gás nos polos."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem 2021) A deficiência de lipase ácida lisossômica é uma doença hereditária associada a um gene do cromossomo 10. Os pais dos pacientes podem não saber que são portadores dos genes da doença até o nascimento do primeiro filho afetado. Quando ambos os progenitores são portadores, existe uma chance, em quatro, de que seu bebê possa nascer com essa doença.\n\nEssa é uma doença hereditária de caráter",
+    "options": [
+      "Recessivo.",
+      "Dominante.",
+      "Codominante.",
+      "Poligênico.",
+      "Polialélico."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem Digital 2020) Alterações no genoma podem ser ocasionadas por falhas nos mecanismos de cópia e manutenção do DNA, que ocorrem aleatoriamente. Assim, a cada ciclo de replicação do DNA, existe uma taxa de erro mais ou menos constante de troca de nucleotídeos, independente da espécie. Partindo-se desses pressupostos, foi construída uma árvore filogenética de alguns mamíferos, conforme a figura, na qual o comprimento da linha horizontal é proporcional ao tempo de surgimento da espécie a partir de seu ancestral mais próximo.\n\nQual espécie é geneticamente mais semelhante ao seu ancestral mais próximo?",
+    "options": [
+      "Cavalo",
+      "Ovelha",
+      "Veado",
+      "Porco",
+      "Vaca"
+    ],
+    "correctIndex": 4
+  },
+  {
+    "question": "(Enem Digital 2020) Fenômenos epigenéticos levam a modificações do DNA e das histonas, que influenciam o remodelamento da cromatina e, consequentemente, a disponibilização ou não de genes para a transcrição.\n\nEsses fenômenos atuam na",
+    "options": [
+      "Regulação da expressão gênica.",
+      "Alteração nas sequências de bases.",
+      "Correção de mutações em determinados genes.",
+      "Associação dos ribossomos ao RNA mensageiro.",
+      "Alteração nas sequências dos aminoácidos das histonas"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem Digital 2020) Os frutos da pupunha têm cerca de 1g em populações silvestres no Acre, mas chegam a 70 g em plantas domesticadas por populações indígenas. No princípio, porém, a domesticação não era intencional. Os grupos humanos apenas identificavam vegetais mais saborosos ou úteis, e sua propagação se dava pelo descarte de sementes para perto dos sítios habitados.\n\nA mudança de fenótipo (tamanho dos frutos) nas populações domesticadas de pupunha deu-se porque houve",
+    "options": [
+      "Introdução de novos genes.",
+      "Redução da pressão de mutação.",
+      "Diminuição da uniformidade genética.",
+      "Aumento da frequência de alelos de interesse.",
+      "Expressão de genes de resistência a patógenos."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2019) Com base nos experimentos de plantas de Mendel, foram estabelecidos três princípios básicos, que são conhecidos como leis da uniformidade, segregação e distribuição independente. A lei da distribuição independente refere-se ao fato de que os membros de pares diferentes de genes segregam-se independentemente, uns dos outros, para a prole.\n\nHoje, sabe-se que isso nem sempre é verdade. Por quê?",
+    "options": [
+      "Distribuição depende do caráter de dominância ou recessividade do gene.",
+      "Os organismos nem sempre herdam cada um dos genes de cada um dos genitores.",
+      "As alterações cromossômicas podem levar a falhas na segregação durante a meiose.",
+      "Os genes localizados fisicamente próximos no mesmo cromossomo tendem a ser herdados juntos.",
+      "O cromossomo que contém dois determinados genes pode não sofrer a disjunção na primeira fase da meiose."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "(Enem 2018) Um estudante relatou que o mapeamento do DNA da cevada foi quase todo concluído e seu código genético desvendado. Chamou atenção para o número de genes que compõem esse código genético e que a semente da cevada, apesar de pequena, possui um genoma mais complexo que o humano, sendo boa parte desse código constituída de sequências repetidas. Nesse contexto, o conceito de código genético está abordado de forma equivocada.\n\nCientificamente esse conceito é definido como",
+    "options": [
+      "Trincas de nucleotídeos que codificam os aminoácidos.",
+      "Localização de todos os genes encontrados em um genoma.",
+      "Codificação de sequências repetidas presentes em um genoma.",
+      "Conjunto de todos os RNAS mensageiros transcritos em um organismo.",
+      "Todas as sequências de pares de bases presentes em um organismo."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "(Enem 2018) O cruzamento de duas espécies da família das Anonáceas, a cherimoia (Annona cherimola) com a fruta-pinha (Annona squamosa), resultou em uma planta híbrida denominada de atemoia. Recomenda-se que o seu plantio seja por meio de enxertia.\n\nUm dos benefícios dessa forma de plantio é a",
+    "options": [
+      "Ampliação da variabilidade genética.",
+      "Produção de frutos das duas espécies.",
+      "Manutenção do genótipo da planta híbrida.",
+      "Reprodução de clones das plantas parentais.",
+      "Modificação do genoma decorrente da transgenia."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "(Enem 2017) A distrofia muscular Duchenne (DMD) é uma doença causada por uma mutação em um gene localizado no cromossomo X. Pesquisadores estudaram uma família na qual gêmeas monozigóticas eram portadoras de um alelo mutante recessivo para esse gene (heterozigóticas). O interessante é que uma das gêmeas apresentava o fenótipo relacionado ao alelo mutante, isto é, DMD, enquanto a sua irmã apresentava fenótipo normal.\n\nA diferença na manifestação da DMD entre as gêmeas pode ser explicada pela",
+    "options": [
+      "Dominância incompleta do alelo mutante em relação ao alelo normal.",
+      "Falha na separação dos cromossomos X no momento da separação dos dois embriões.",
+      "Recombinação cromossômica em uma divisão celular embrionária anterior à separação dos dois embriões.",
+      "Inativação aleatória de um dos cromossomos X em fase posterior à divisão que resulta nos dois embriões.",
+      "Origem paterna do cromossomo portador do alelo mutante em uma das gêmeas e origem materna na outra."
+    ],
+    "correctIndex": 3
+  }
+]

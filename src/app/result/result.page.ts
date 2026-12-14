@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { Router } from '@angular/router';
 import { ActivatedRoute } from '@angular/router';
+import { QuestaoRespondida, QuizService } from '../quiz.service';
 
 @Component({
   selector: 'app-result',
@@ -12,7 +13,8 @@ export class ResultPage {
 
   constructor(
     private router: Router,
-    private route: ActivatedRoute
+    private route: ActivatedRoute,
+    private quizService: QuizService
   ) {
     this.route.queryParams.subscribe((params) => {
       this.routeParams = params;
@@ -25,6 +27,17 @@ export class ResultPage {
 
   get incorrectAnswers(): number {
     return this.routeParams['incorrectAnswers'] || 0;
+  }
+
+  readonly letras = 'ABCDE';
+
+  /** Questões erradas do último simulado (vazio se a página foi recarregada). */
+  get erradas(): QuestaoRespondida[] {
+    return (this.quizService.ultimoResultado?.questoes ?? []).filter((q) => q.selectedOption !== q.correctIndex);
+  }
+
+  get temRevisao(): boolean {
+    return !!this.quizService.ultimoResultado;
   }
 
   get total(): number {

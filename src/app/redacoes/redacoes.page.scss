@@ -1,0 +1,177 @@
+.vazio__btn {
+  display: block;
+  margin: 16px auto 0;
+  max-width: 300px;
+}
+
+.resumo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+
+  .up-card {
+    padding: 12px;
+    text-align: center;
+  }
+
+  span {
+    display: block;
+    font-size: 12px;
+    color: var(--up-ink-3);
+  }
+
+  strong {
+    font-size: 22px;
+    color: var(--up-navy);
+  }
+}
+
+.grafico svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.grafico__guia {
+  stroke: var(--up-line);
+  stroke-dasharray: 3 4;
+}
+
+.grafico__linha {
+  fill: none;
+  stroke: var(--up-blue);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+
+.grafico__ponto {
+  fill: #fff;
+  stroke: var(--up-navy);
+  stroke-width: 2;
+}
+
+.grafico__ponto--ultimo {
+  fill: var(--up-yellow);
+}
+
+.grafico__valor {
+  font-size: 10px;
+  font-weight: 600;
+  text-anchor: middle;
+  fill: var(--up-ink-2);
+}
+
+.grafico__legenda {
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: var(--up-ink-3);
+}
+
+.competencia + .competencia {
+  margin-top: 12px;
+}
+
+.competencia__topo {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 13px;
+  color: var(--up-ink-2);
+
+  strong {
+    color: var(--up-ink);
+  }
+}
+
+.competencia--fraca .up-progress__fill {
+  background: #e59a2f;
+}
+
+.competencias__dica {
+  margin-top: 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--up-ink-2);
+
+  ion-icon {
+    margin-right: 4px;
+    vertical-align: -3px;
+    font-size: 16px;
+    color: #e59a2f;
+  }
+}
+
+.item {
+  margin-bottom: 10px;
+  padding: 0;
+}
+
+.item__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 14px 16px;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: left;
+  color: var(--up-ink);
+  cursor: pointer;
+}
+
+.item__nota {
+  flex: none;
+  min-width: 52px;
+  padding: 6px 0;
+  border-radius: 10px;
+  background: var(--up-blue-50);
+  color: var(--up-navy);
+  font-weight: 700;
+  text-align: center;
+}
+
+.item__corpo {
+  padding: 0 16px 12px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--up-ink-2);
+}
+
+.item__notas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+
+  span {
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--up-sky);
+    font-size: 12px;
+  }
+}
+
+.item__resumo {
+  margin: 12px 0 0;
+}
+
+details {
+  margin-top: 10px;
+
+  summary {
+    font-weight: 600;
+    color: var(--up-navy);
+    cursor: pointer;
+  }
+}
+
+.item__texto {
+  margin: 8px 0 0;
+  white-space: pre-line;
+}
+
+.item__excluir {
+  margin-top: 6px;
+  --color: var(--up-red);
+}

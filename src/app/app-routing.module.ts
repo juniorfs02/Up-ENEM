@@ -133,6 +133,11 @@ const routes: Routes = [
     ...canActivate(redirectUnauthorizedToLogin)
   },
   {
+    path: 'redacoes',
+    loadChildren: () => import('./redacoes/redacoes.module').then( m => m.RedacoesPageModule),
+    ...canActivate(redirectUnauthorizedToLogin)
+  },
+  {
     path: '**',
     redirectTo: '/home'
   }

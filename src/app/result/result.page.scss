@@ -56,3 +56,35 @@
   --background-hover: var(--up-blue-50);
   margin-top: 8px;
 }
+
+.revisao__enunciado {
+  margin-bottom: 12px !important;
+  color: var(--up-ink);
+  white-space: pre-line;
+}
+
+.revisao__alt {
+  margin-top: 8px !important;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 14px;
+
+  span {
+    display: block;
+    margin-bottom: 2px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+}
+
+.revisao__alt--sua {
+  background: var(--up-red-50);
+  color: var(--up-red);
+}
+
+.revisao__alt--certa {
+  background: var(--up-green-50);
+  color: var(--up-green);
+}

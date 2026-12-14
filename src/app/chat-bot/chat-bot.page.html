@@ -29,7 +29,9 @@
         <ion-spinner *ngIf="isProcessing" name="crescent" slot="start"></ion-spinner>
         {{ isProcessing ? 'Corrigindo sua redação...' : 'Corrigir redação' }}
       </ion-button>
-      <p class="redacao-nota">Até 5 correções por dia, com intervalo de 1 minuto entre elas.</p>
+      <p class="redacao-nota">
+        Até 5 correções por dia, com intervalo de 1 minuto entre elas. <a [routerLink]="['/redacoes']">Ver minhas redações</a>
+      </p>
     </div>
 
     <div class="correcao" *ngIf="correcao">
@@ -51,6 +53,7 @@
         <ul><li *ngFor="let s of correcao.sugestoes">{{ s }}</li></ul>
       </div>
       <ion-button class="up-btn up-btn--accent" expand="block" (click)="novaCorrecao()">Corrigir outra redação</ion-button>
+      <ion-button class="up-btn link-historico" expand="block" fill="clear" [routerLink]="['/redacoes']">Ver minhas redações</ion-button>
     </div>
   </main>
 </ion-content>

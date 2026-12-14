@@ -19,10 +19,10 @@
         class="quiz-option"
         *ngFor="let option of currentQuestion.options; let j = index"
         [attr.aria-checked]="currentQuestion.selectedOption === j"
-        [disabled]="currentQuestion.selectedOption !== null && currentQuestion.selectedOption !== undefined"
-        [class.quiz-option--correct]="currentQuestion.selectedOption !== null && currentQuestion.selectedOption !== undefined && j === currentQuestion.correctIndex"
+        [disabled]="respondida"
+        [class.quiz-option--correct]="respondida && j === currentQuestion.correctIndex"
         [class.quiz-option--wrong]="currentQuestion.selectedOption === j && j !== currentQuestion.correctIndex"
-        (click)="currentQuestion.selectedOption = j"
+        (click)="responder(j)"
       >
         <span class="quiz-option__letter">{{ 'ABCDE'[j] }}</span>
         <span class="quiz-option__text">{{ option }}</span>
@@ -33,7 +33,7 @@
       class="up-btn quiz-next"
       expand="block"
       (click)="submitAnswer()"
-      *ngIf="currentQuestion.selectedOption !== null && currentQuestion.selectedOption !== undefined"
+      *ngIf="respondida"
     >
       {{ currentQuestionIndex < questions.length - 1 ? 'Próxima questão' : 'Ver resultado' }}
     </ion-button>
@@ -41,7 +41,11 @@
 
   <ng-template #semQuestoes>
     <main class="up-page">
-      <div class="up-card up-empty">Não encontramos questões para essa matéria.</div>
+      <div class="up-card up-empty" *ngIf="carregando"><ion-spinner name="crescent"></ion-spinner></div>
+      <div class="up-card up-empty" *ngIf="!carregando && erroCarregamento">
+        Não foi possível carregar as questões. Verifique sua conexão.
+      </div>
+      <div class="up-card up-empty" *ngIf="!carregando && !erroCarregamento">Não encontramos questões para essa matéria.</div>
     </main>
   </ng-template>
 </ion-content>

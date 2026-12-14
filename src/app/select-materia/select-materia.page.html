@@ -6,59 +6,9 @@
     <p class="up-lead">Escolha a matéria. As questões são de provas anteriores do ENEM.</p>
 
     <nav class="up-list">
-      <button class="up-row" type="button" (click)="promptNumberOfQuestions('Matemática')">
-        <img class="up-row__icon" src="assets/icon/matematica.svg" alt="" />
-        <span class="up-row__body"><span class="up-row__title">Matemática</span></span>
-        <ion-icon class="up-row__chevron" name="chevron-forward" aria-hidden="true"></ion-icon>
-      </button>
-      <button class="up-row" type="button" (click)="promptNumberOfQuestions('Português')">
-        <img class="up-row__icon" src="assets/icon/portugues.svg" alt="" />
-        <span class="up-row__body"><span class="up-row__title">Português</span></span>
-        <ion-icon class="up-row__chevron" name="chevron-forward" aria-hidden="true"></ion-icon>
-      </button>
-      <button class="up-row" type="button" (click)="promptNumberOfQuestions('Biologia')">
-        <img class="up-row__icon" src="assets/icon/biologia.svg" alt="" />
-        <span class="up-row__body"><span class="up-row__title">Biologia</span></span>
-        <ion-icon class="up-row__chevron" name="chevron-forward" aria-hidden="true"></ion-icon>
-      </button>
-      <button class="up-row" type="button" (click)="promptNumberOfQuestions('Química')">
-        <img class="up-row__icon" src="assets/icon/quimica.svg" alt="" />
-        <span class="up-row__body"><span class="up-row__title">Química</span></span>
-        <ion-icon class="up-row__chevron" name="chevron-forward" aria-hidden="true"></ion-icon>
-      </button>
-      <button class="up-row" type="button" (click)="promptNumberOfQuestions('Física')">
-        <img class="up-row__icon" src="assets/icon/fisica.svg" alt="" />
-        <span class="up-row__body"><span class="up-row__title">Física</span></span>
-        <ion-icon class="up-row__chevron" name="chevron-forward" aria-hidden="true"></ion-icon>
-      </button>
-      <button class="up-row" type="button" (click)="promptNumberOfQuestions('História')">
-        <img class="up-row__icon" src="assets/icon/historia.svg" alt="" />
-        <span class="up-row__body"><span class="up-row__title">História</span></span>
-        <ion-icon class="up-row__chevron" name="chevron-forward" aria-hidden="true"></ion-icon>
-      </button>
-      <button class="up-row" type="button" (click)="promptNumberOfQuestions('Geografia')">
-        <img class="up-row__icon" src="assets/icon/geografia.svg" alt="" />
-        <span class="up-row__body"><span class="up-row__title">Geografia</span></span>
-        <ion-icon class="up-row__chevron" name="chevron-forward" aria-hidden="true"></ion-icon>
-      </button>
-      <button class="up-row" type="button" (click)="promptNumberOfQuestions('Filosofia')">
-        <img class="up-row__icon" src="assets/icon/filosofia.svg" alt="" />
-        <span class="up-row__body"><span class="up-row__title">Filosofia</span></span>
-        <ion-icon class="up-row__chevron" name="chevron-forward" aria-hidden="true"></ion-icon>
-      </button>
-      <button class="up-row" type="button" (click)="promptNumberOfQuestions('Sociologia')">
-        <img class="up-row__icon" src="assets/icon/sociologia.svg" alt="" />
-        <span class="up-row__body"><span class="up-row__title">Sociologia</span></span>
-        <ion-icon class="up-row__chevron" name="chevron-forward" aria-hidden="true"></ion-icon>
-      </button>
-      <button class="up-row" type="button" (click)="promptNumberOfQuestions('Inglês')">
-        <img class="up-row__icon" src="assets/icon/ingles.svg" alt="" />
-        <span class="up-row__body"><span class="up-row__title">Inglês</span></span>
-        <ion-icon class="up-row__chevron" name="chevron-forward" aria-hidden="true"></ion-icon>
-      </button>
-      <button class="up-row" type="button" (click)="promptNumberOfQuestions('Espanhol')">
-        <img class="up-row__icon" src="assets/icon/espanhol.svg" alt="" />
-        <span class="up-row__body"><span class="up-row__title">Espanhol</span></span>
+      <button class="up-row" type="button" *ngFor="let m of materias" (click)="promptNumberOfQuestions(m.nome)">
+        <img class="up-row__icon" [src]="'assets/icon/' + m.arquivo + '.svg'" alt="" />
+        <span class="up-row__body"><span class="up-row__title">{{ m.nome }}</span></span>
         <ion-icon class="up-row__chevron" name="chevron-forward" aria-hidden="true"></ion-icon>
       </button>
     </nav>
