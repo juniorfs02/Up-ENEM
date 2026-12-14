@@ -27,6 +27,14 @@ export class ResultPage {
     return this.routeParams['incorrectAnswers'] || 0;
   }
 
+  get total(): number {
+    return Number(this.correctAnswers) + Number(this.incorrectAnswers);
+  }
+
+  get percentual(): number {
+    return this.total ? Math.round((Number(this.correctAnswers) / this.total) * 100) : 0;
+  }
+
   restartQuiz() {
     // Redirecione para a página de seleção de matéria e inclua a matéria selecionada como um parâmetro de consulta
     this.router.navigate(['/select-materia'], {

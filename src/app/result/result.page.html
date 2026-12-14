@@ -1,32 +1,22 @@
-<head>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;700&display=swap" rel="stylesheet" />
-</head>
-
 <ion-content [fullscreen]="true">
-  <div class="body">
-    <div id="header">
-      <div class="center">
-        <a [routerLink]="['/login']" class="back-link">
-          <img id="back" src="../../assets/icon/back.svg" alt="Botão de voltar" />
-        </a>
-      </div>
-      <div class="center">
-        <img id="logo" src="../../assets/img/logoi.png" alt="Logo do app UP Enem" />
+  <up-header voltar="/home"></up-header>
+
+  <main class="up-page">
+    <section class="up-card resultado">
+      <span class="up-section-label resultado__label">Resultado do simulado</span>
+      <div class="resultado__score">
+        <strong>{{ percentual }}%</strong>
+        <span>de acertos</span>
       </div>
 
-      <div class="center"></div>
-    </div>
-    <div class="ion-padding">
-      <div class="content">
-        <span id="title-form">RESULTADO DO SIMULADO</span>
+      <dl class="resultado__nums">
+        <div><dt>Acertos</dt><dd class="ok">{{ correctAnswers }}</dd></div>
+        <div><dt>Erros</dt><dd class="err">{{ incorrectAnswers }}</dd></div>
+        <div><dt>Total</dt><dd>{{ total }}</dd></div>
+      </dl>
+    </section>
 
-        <p>Acertos: {{ correctAnswers }}</p>
-        <p>Erros: {{ incorrectAnswers }}</p>
-
-        <ion-button (click)="restartQuiz()">NOVO SIMULADO</ion-button>
-      </div>
-    </div>
-  </div>
+    <ion-button class="up-btn up-btn--accent" expand="block" (click)="restartQuiz()">Fazer novo simulado</ion-button>
+    <ion-button class="up-btn resultado__home" expand="block" fill="clear" [routerLink]="['/home']">Voltar ao início</ion-button>
+  </main>
 </ion-content>

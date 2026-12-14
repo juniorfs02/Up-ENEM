@@ -17,6 +17,15 @@ export class ChatBotPage implements OnInit {
 
   constructor(private redacaoIa: RedacaoIaService) {}
 
+  /** Última mensagem de aviso (validação ou erro) para mostrar acima do botão. */
+  get aviso(): string | null {
+    const ultima = this.messages[this.messages.length - 1];
+    if (this.messages.length <= 1 || !ultima?.isBot || this.correcao || ultima.text === 'Processando resposta...') {
+      return null;
+    }
+    return ultima.text;
+  }
+
   ngOnInit() {
     this.messages.push({ text: 'Olá aluno! Digite sua redação ENEM completa que irei avaliar', isBot: true });
   }

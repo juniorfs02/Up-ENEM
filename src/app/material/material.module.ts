@@ -2,18 +2,18 @@ import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { IonicModule } from '@ionic/angular';
+import { SharedModule } from '../shared/shared.module';
 import { MaterialPageRoutingModule } from './material-routing.module';
 import { MaterialPage } from './material.page';
-import { ExpandableDivComponent } from '../expandable-div/expandable-div.component';
 
 @NgModule({
   imports: [
     CommonModule,
     FormsModule,
     IonicModule,
+    SharedModule,
     MaterialPageRoutingModule
   ],
-  declarations: [MaterialPage, ExpandableDivComponent],
-  exports: [MaterialPage, ExpandableDivComponent]
+  declarations: [MaterialPage],
 })
 export class MaterialPageModule {}

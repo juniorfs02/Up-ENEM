@@ -1,81 +1,83 @@
-.expandable-container {
-  border: 2px solid #3C4359;
-  margin-bottom: 5px;
-  background-color: #CEECF2; /* Cor de fundo da div expansível */
-  text-align: center;
+// Sem encapsulamento: estilos também valem para o conteúdo projetado (textos, vídeos, sanfonas aninhadas).
+.up-accordion {
+  margin-bottom: 10px;
+  border-radius: var(--up-radius-sm);
+  background: var(--up-surface);
+  box-shadow: var(--up-shadow);
+  overflow: hidden;
+
+  // Sanfona dentro de sanfona: visual mais leve.
+  .up-accordion {
+    margin-bottom: 6px;
+    box-shadow: none;
+    border: 1px solid var(--up-line);
+  }
 }
 
-.header {
-  cursor: pointer;
-  padding: 7px;
-  background-color: #558ED9;
+.up-accordion__head {
   display: flex;
-  text-align: center;
   align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 56px;
+  padding: 12px 16px;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: left;
+  color: var(--up-ink);
+  cursor: pointer;
 }
 
-.expanded .header {
-  background-color: #558ED9;
+.up-accordion__img {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
 }
 
-.icon-left img {
-  max-width: 35px; /* Ajuste o tamanho da imagem conforme necessário */
-  max-height: 35px; /* Ajuste o tamanho da imagem conforme necessário */
-  margin-right: 10px;
+.up-accordion__title {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.35;
 }
 
-.title {
-  flex-grow: 1; /* Ocupa o espaço disponível restante */
-  color: #3C4359; /* Cor do texto do título */
+.up-accordion__chevron {
+  flex: none;
   font-size: 18px;
-  text-align: center;
-  font-weight: bold;
+  color: var(--up-ink-3);
+  transition: transform 0.2s;
 }
 
-.icon-right {
-  margin-left: auto; /* Empurra o ícone para a direita */
-  font-size: 30px;
+.up-accordion--open > .up-accordion__head .up-accordion__chevron {
+  transform: rotate(180deg);
 }
 
-.conteudo {
-  display: none;
-  padding: 2%;
-  margin: 0;
+.up-accordion__body {
+  padding: 0 16px 16px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--up-ink-2);
+  animation: up-accordion-in 0.2s ease;
+
+  p {
+    margin: 0;
+  }
+
+  iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: 0;
+    border-radius: 10px;
+  }
 }
 
-.expanded .conteudo {
-  display: block;
-}
-
-.video-container {
-  position: relative;
-  width: 100%;
-  height: 0;
-  padding-bottom: 56.25%; /* Proporção de aspecto 16:9 para o vídeo */
-}
-
-.video-container iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-}
-
-
-
-@keyframes dropDown {
-  0% {
+@keyframes up-accordion-in {
+  from {
     opacity: 0;
-    transform: translateY(-20px);
+    transform: translateY(-4px);
   }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.collapsed .conteudo,
-.expanded .conteudo {
-  animation: dropDown 1.2s;
 }

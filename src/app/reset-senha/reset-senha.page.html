@@ -1,41 +1,22 @@
-<head>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;700&display=swap" rel="stylesheet">
-</head>
+<ion-content class="up-auth" [fullscreen]="true">
+  <main class="up-auth__wrap">
+    <img class="up-auth__logo" src="assets/img/logoi.png" alt="UpENEM" />
 
-<ion-content [fullscreen]="true" scroll-y="false">
-    <div class="body">
-      <div id="logo">
-        <a [routerLink]="['/login']" class="back-link">
-          <ion-icon name="arrow-back"></ion-icon>
-        </a>
-        <img src="../../assets/img/logoi.png" alt="Logo do app UP Enem">
-      </div> 
+    <form class="up-auth__card" (ngSubmit)="resetSenha()">
+      <h1 class="up-auth__title">Recuperar senha</h1>
+      <p class="up-auth__subtitle">Informe seu e-mail e enviaremos um link para criar uma nova senha.</p>
 
-      <div class="ion-padding">
-        <div class="container ion-text-center">
-          <span id="info">INSIRA SEU E-MAIL</span>
-        </div>
-        <div class="content">
-          <div>
-            <ion-item>
-              <ion-input [(ngModel)]="email" class="input" placeholder="exemplo@exemplo.com"></ion-input>
-                <ion-icon name="at-outline"></ion-icon>
-            </ion-item>
+      <label class="up-field">
+        <span class="up-field__label">E-mail</span>
+        <ion-item class="up-input" lines="none">
+          <ion-input [(ngModel)]="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="voce@email.com"></ion-input>
+          <ion-icon name="at-outline" slot="end" aria-hidden="true"></ion-icon>
+        </ion-item>
+      </label>
 
-            <div class="form-button">
-              <ion-fab>
-                <ion-button (click)="resetSenha()">
-                  <ion-icon name="play-outline" color="#fff"></ion-icon><ion-text>Enviar</ion-text>
-                </ion-button>
-              </ion-fab>
-            </div>
-          </div>
-          <div class="container ion-text-center">
-            <span><p>Você receberá um link para alteração de senha</p></span>
-          </div>
-        </div>
-      </div>
-  </div>
+      <ion-button class="up-btn" type="submit" expand="block">Enviar link</ion-button>
+    </form>
+
+    <p class="up-auth__footer"><a [routerLink]="['/login']">Voltar para o login</a></p>
+  </main>
 </ion-content>

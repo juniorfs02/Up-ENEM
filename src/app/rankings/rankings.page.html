@@ -1,37 +1,19 @@
-<head>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;500;700&display=swap" rel="stylesheet" />
-</head>
-
 <ion-content [fullscreen]="true">
-  <div class="body">
-    <div id="header">
-      <div class="center">
-        <a [routerLink]="['/login']" class="back-link">
-          <img id="back" src="../../assets/icon/back.svg" alt="Botão de voltar" />
-        </a>
-      </div>
-      <div class="center">
-        <img id="logo" src="../../assets/img/logoi.png" alt="Logo do app UP Enem" />
-      </div>
-      <div class="center"></div>
-    </div>
+  <up-header voltar="/home"></up-header>
 
-    <div class="ion-padding">
-      <img src="../../assets/img/podio.png" alt="">
-      <div class="content">
-        <span id="title-form">RANKING</span>
-        <p>Confira o TOP 10 dos estudantes que mais acertaram questões!</p>
-        <div class="stats">
-          <ion-list>
-            <ion-item *ngFor="let user of usersData; let i = index" [class.rank-gold]="i === 0" [class.rank-silver]="i === 1" [class.rank-bronze]="i === 2" lines="none">
-              <ion-label>{{ i + 1 }} - {{ user.name }} - {{ user.totalCorrectAnswers }} acertos</ion-label>
-            </ion-item>
-          </ion-list>
-        </div>
-      </div>
+  <main class="up-page">
+    <h1 class="up-title">Ranking</h1>
+    <p class="up-lead">Os 10 estudantes com mais acertos nos simulados.</p>
 
-    </div>
-  </div>
+    <ol class="up-list ranking" *ngIf="usersData.length; else vazio">
+      <li class="up-row" *ngFor="let user of usersData; let i = index">
+        <span class="ranking__pos" [class.ranking__pos--1]="i === 0" [class.ranking__pos--2]="i === 1" [class.ranking__pos--3]="i === 2">{{ i + 1 }}</span>
+        <span class="up-row__body"><span class="up-row__title">{{ user.name || 'Estudante' }}</span></span>
+        <span class="ranking__pts">{{ user.totalCorrectAnswers }} <small>acertos</small></span>
+      </li>
+    </ol>
+    <ng-template #vazio>
+      <div class="up-card up-empty">O ranking aparece assim que alguém fizer um simulado.</div>
+    </ng-template>
+  </main>
 </ion-content>

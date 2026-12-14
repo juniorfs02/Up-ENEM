@@ -1,102 +1,58 @@
-ion-content{
-    --background: #1F438C;
+.resultado {
+  margin-bottom: 20px;
+  padding: 24px 20px;
+  text-align: center;
 }
 
-.body {
-
-    height: 100%;
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    font-family: 'Rubik', sans-serif;
+.resultado__label {
+  margin: 0 0 12px;
 }
 
-.back-link{
-    width: 40px;
-}
-
-#header{
-    padding-top: 4%;
-    width: 90%;
-    align-items: center;
-    position: absolute;
-    margin: 0 auto;
-    left: 0;
-    right: 0;
-    display: flex;
-    flex-shrink: 0;
-}
-
-#logo{
-    width: 100px;
-    text-align: center;
-    margin: 0 auto;
+.resultado__score {
+  strong {
     display: block;
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--up-navy);
+  }
+
+  span {
+    font-size: 14px;
+    color: var(--up-ink-2);
+  }
 }
 
-#back{
-    width: 40px;
+.resultado__nums {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 24px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--up-line);
+
+  dt {
+    font-size: 12px;
+    color: var(--up-ink-3);
+  }
+
+  dd {
+    margin: 4px 0 0;
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  .ok {
+    color: var(--up-green);
+  }
+
+  .err {
+    color: var(--up-red);
+  }
 }
 
-.ion-padding {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh; /* Define a altura da div para 100% da altura da viewport */
-  }
-  
-  .content {
-    text-align: center;
-    background-color: #558ED9; /* Adicione uma cor de fundo se desejar */
-    -webkit-box-shadow: 5px 5px 0px 0px rgba(85,142,217,0.5);
-    -moz-box-shadow: 5px 5px 0px 0px rgba(85,142,217,0.5);
-    box-shadow: 5px 5px 0px 0px rgba(85,142,217,0.5);
-    padding: 20px;
-    
-  }
-  
-  #title-form {
-    font-size: 24px; /* Tamanho do texto do título */
-    font-weight: bold; /* Estilo de fonte em negrito */
-    margin-bottom: 20px; /* Espaço entre o título e os parágrafos */
-  }
-  
-  p {
-    font-size: 18px; /* Tamanho do texto dos parágrafos */
-    margin: 10px 0; /* Espaçamento vertical entre os parágrafos */
-  }
-  
-  ion-button{
-    --background:#3C4359;
-    --color: #F2E63D;
-    --border-radius: 0;
-    min-height: 0.4px !important; 
-    --padding-top: 5px !important;
-    --padding-bottom: 5px !important;
-    --padding-start: 6px !important;
-    --padding-end: 6px !important;
- }
-  
-
-.center{
-    width: 33%;
+.resultado__home {
+  --color: var(--up-navy);
+  --background: transparent;
+  --background-hover: var(--up-blue-50);
+  margin-top: 8px;
 }
-
-/*  */
-
-p{
-    margin: 10px 0;
-    padding-left: 5px;
-    width: 100%;
-    font-weight: 400;
-    color: #3C4359;
-  }
-
-  span{
-    padding-top: 10px;
-    color: #3C4359;
-    font-size: 18px;
-    font-weight: bold;
-    letter-spacing: 1px;
-  }

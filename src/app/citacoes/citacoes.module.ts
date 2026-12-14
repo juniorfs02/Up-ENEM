@@ -3,6 +3,7 @@ import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 
 import { IonicModule } from '@ionic/angular';
+import { SharedModule } from '../shared/shared.module';
 
 import { CitacoesPageRoutingModule } from './citacoes-routing.module';
 
@@ -13,6 +14,7 @@ import { CitacoesPage } from './citacoes.page';
     CommonModule,
     FormsModule,
     IonicModule,
+    SharedModule,
     CitacoesPageRoutingModule
   ],
   declarations: [CitacoesPage]

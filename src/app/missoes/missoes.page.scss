@@ -1,139 +1,59 @@
-ion-content{
-    --background: #CEECF2;
-  }
-  
-  .body {
-    height: 100%;
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    font-family: 'Rubik', sans-serif;
-  }
-  
-  .back-link{
-    width: 40px;
-  }
-  
-  #header{
-    padding-top: 4%;
-    width: 90%;
-    align-items: center;
-    position: absolute;
-    margin: 0 auto;
-    left: 0;
-    right: 0;
-    display: flex;
-    flex-shrink: 0;
-  }
-  
-  #logo{
-    width: 100px;
-    text-align: center;
-    margin: 0 auto;
-    display: block;
-  }
-  
-  #back{
-    width: 40px;
-  }
-  
-  .ion-padding{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    flex-grow: 1;
-    margin-top: 120px;
-  
-  }
-  
-  .center{
-    width: 33%;
-  }
+.page-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
 
-  /*  */
-
-.resgatado-button {
-    --background: green;
+  .up-coin {
+    margin-top: 6px;
   }
-  
-  .resgatado-button.disabled {
-    --background: green;
-    pointer-events: none;
-  }
-  
-/*  */
-
-.missoes{
-  margin-top: 20px;
 }
 
-.content{
-  width: 100%;
+.missoes {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.title-mission{
-    font-weight: bold;
-    font-family: 'Rubik', sans-serif;
-    white-space: normal;
-  }
+.missao {
+  margin-bottom: 12px;
+}
 
-  .desc-mission{
-    font-size: 14px;
-    font-family: 'Rubik', sans-serif;
-  }
+.missao__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
 
-  #title-form{
-    padding-top: 10px;
-    color: #3C4359;
-    font-size: 22px;
-    font-weight: bold;
-    letter-spacing: 1px;
-  }
+.missao__title {
+  display: block;
+  font-size: 15px;
+  line-height: 1.35;
+}
 
-  ion-label {
-    width: 100%;    
-    
-  }
+.missao__reward {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--up-ink-2);
 
-  ion-item ion-label span {
-    display: block;
+  img {
+    width: 16px;
+    height: 16px;
   }
+}
 
-  ion-list{
-    background: transparent;
-  }
-  
-  .missoes ion-item {
-    margin-bottom: 10px; /* Espaçamento entre os itens */
-  }
+.missao__count {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--up-ink-3);
+}
 
-  .saldo{
-    --background: transparent;
-    width: 25%;
-  }
-
-  .title-saldo{
-    color: #db930c;
-    font-weight: bold;
-    font-family: 'Rubik', sans-serif;
-    white-space: normal;
-    padding-right: 5px;
-  }
-
-  ion-item #upcoin{
-    width: 23px;
-  }
-  
-  .saldo-upcoin{
-    
-    width: 100%;
-    height: 40px;
-    margin-bottom: 10px;
-    display: flex;
-  }
-
-  .saldo-upcoin #title-form{
-    width: 75%;
-  }
-
+.missao--feita {
+  opacity: 0.7;
+}

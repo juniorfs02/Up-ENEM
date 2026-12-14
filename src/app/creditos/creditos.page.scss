@@ -1,67 +1,14 @@
-ion-content{
-  --background: #CEECF2;
+.creditos {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  .up-row {
+    cursor: default;
+  }
 }
 
-.body {
-  height: 100%;
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  font-family: 'Rubik', sans-serif;
-}
-
-.back-link{
-  width: 40px;
-}
-
-#header{
-  padding-top: 4%;
-  width: 90%;
-  align-items: center;
-  position: absolute;
-  margin: 0 auto;
-  left: 0;
-  right: 0;
-  display: flex;
-  flex-shrink: 0;
-}
-
-#logo{
-  width: 100px;
-  text-align: center;
-  margin: 0 auto;
-  display: block;
-}
-
-#back{
-  width: 40px;
-}
-
-.ion-padding{
-  display: flex;
-  flex-direction: column;
-  
-  flex-grow: 1;
-  margin-top: 120px;
-
-}
-
-.center{
-  width: 33%;
-}
-
-/*  */
-
-.content{
-  text-align: center;
-  margin-top: 120px;
-}
-
-#title-form{
-  padding-top: 10px;
-  color: #3C4359;
-  font-size: 22px;
-  font-weight: bold;
-  letter-spacing: 1px;
+.creditos__icon {
+  font-size: 20px;
+  color: var(--up-navy);
 }

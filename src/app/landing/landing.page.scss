@@ -1,122 +1,48 @@
-@keyframes heartbeat {
-    from {
-      transform: scale(1);
-      transform-origin: center center;
-      animation-timing-function: ease-out;
-    }
-    10% {
-      transform: scale(0.91);
-      animation-timing-function: ease-in;
-    }
-    17% {
-      transform: scale(0.98);
-      animation-timing-function: ease-out;
-    }
-    33% {
-      transform: scale(0.87);
-      animation-timing-function: ease-in;
-    }
-    45% {
-      transform: scale(1);
-      animation-timing-function: ease-out;
-    }
-  }
+.landing {
+  color: #fff;
+}
 
-  @keyframes tracking-in-contract {
-    0% {
-      letter-spacing: 1em;
-      opacity: 0;
-    }
-    40% {
-      opacity: 0.6;
-    }
-    100% {
-      letter-spacing: normal;
-      opacity: 1;
-    }
-  }
-  
+.landing__logo {
+  width: 150px;
+  margin-bottom: 40px;
+}
 
-ion-content{
-    --background: rgb(31,67,140);
-    --background: linear-gradient(180deg, rgba(31,67,140,1) 0%, rgba(31,67,140,1) 50%, rgba(0,0,0,1) 100%);
-  }
+.landing__title {
+  margin: 0 0 12px;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
 
-  .body {
-    height: 100%;
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    font-family: 'Rubik', sans-serif;
-  }
-  
-  #header{
-    padding-top: 4%;
-    width: 90%;
+.landing__text {
+  margin: 0 0 28px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.landing__features {
+  margin: 0 0 40px;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: flex;
     align-items: center;
-    position: absolute;
-    margin: 0 auto;
-    left: 0;
-    right: 0;
-    display: flex;
-    flex-shrink: 0;
-  }
-  
-
-  #logo{
-    width: 170px;
-    text-align: center;
-    margin: 0 auto;
-    display: block;
-    animation: heartbeat 18.5s ease-in-out infinite both;
-  }
-  
- 
-  .ion-padding{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    flex-grow: 1;
-    margin-top: 60px;
-    margin-right: 1%;
-    margin-left: 1%;
-  }
-  
-
-
-  /*  */
-
-  .content{
-    padding-top: 30%;
-    width: 90%;
-    text-align: center;
-    margin: 0 auto;
-  }
-
-  span{
-    padding-top: 10px;
-  color: #F2E63D;
-  font-size: 22px;
-  font-weight: bold;
-  letter-spacing: 1px;
-  text-align: center;
-  font-family: 'Rubik', sans-serif;
-  animation: tracking-in-contract 1.8s cubic-bezier(0.215, 0.610, 0.355, 1.000) both;
-  }
-
-  ion-button{
-    --background:#F2E63D;
-    --color: #1F438C;
-    --border-radius: 0;
-    width: 90%;
-    min-height: 45px !important; 
-    margin-top: 50%;
-    font-family: 'Rubik', sans-serif;
+    gap: 12px;
+    padding: 10px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 15px;
     font-weight: 500;
-    font-size: 22px;
-    --padding-top: 5px !important;
-    --padding-bottom: 5px !important;
-    --padding-start: 6px !important;
-    --padding-end: 6px !important;
- }
+  }
+
+  ion-icon {
+    font-size: 20px;
+    color: var(--up-yellow);
+  }
+}
+
+.landing__actions ion-button + ion-button {
+  margin-top: 10px;
+}

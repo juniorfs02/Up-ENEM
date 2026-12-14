@@ -2,8 +2,8 @@ import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { IonicModule } from '@ionic/angular';
+import { SharedModule } from '../shared/shared.module';
 import { FaqPageRoutingModule } from './faq-routing.module';
-import { MaterialPageModule } from './../material/material.module';
 import { FaqPage } from './faq.page';
 
 @NgModule({
@@ -11,8 +11,8 @@ import { FaqPage } from './faq.page';
     CommonModule,
     FormsModule,
     IonicModule,
-    FaqPageRoutingModule,
-    MaterialPageModule
+    SharedModule,
+    FaqPageRoutingModule
   ],
   declarations: [FaqPage]
 })

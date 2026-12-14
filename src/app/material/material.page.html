@@ -1,468 +1,375 @@
-<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;500;700&display=swap" rel="stylesheet">
-
 <ion-content [fullscreen]="true">
-  <body>
-  <header>
-    <div class="center">
-      <a [routerLink]="['/home']" class="back-link">
-        <img id="back" src="../../assets/icon/back.svg" alt="Botão de voltar" />
-      </a>
-    </div>
+  <up-header voltar="/home"></up-header>
 
-    <div class="center">
-      <img id="logo" src="../../assets/img/logoi.png" alt="Logo do app UP Enem">
-    </div>
+  <main class="up-page">
+    <h1 class="up-title">Conteúdos ENEM</h1>
+    <p class="up-lead">Os assuntos que mais caem em cada disciplina, com videoaulas para revisar.</p>
 
-    <div class="center">
-    </div>
-  </header>
-
-  <div class="ion-padding">
-    <h1>CONTEÚDOS ENEM</h1>
-    <p>Confira os assuntos mais abordados no ENEM por disciplina e assista video-aulas sobre os temas!</p>
-
-    <app-expandable-div [titulo]="'MATEMÁTICA'" [imagemSrc]="'../../assets/icon/matematica.svg'">
-      <h4>
-        <app-expandable-div [titulo]="'1 - Geometria'">
-          <iframe src="https://www.youtube.com/embed/0CnUdzmpO8E?si=Vf0vcWP0N_l0sxTM" title="YouTube video player"
+    <app-expandable-div [titulo]="'Matemática'" [imagemSrc]="'assets/icon/matematica.svg'">
+<app-expandable-div [titulo]="'1 - Geometria'">
+          <iframe loading="lazy" src="https://www.youtube.com/embed/0CnUdzmpO8E?si=Vf0vcWP0N_l0sxTM" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'2 - Álgebra'">
-          <iframe src="https://www.youtube.com/embed/TP2o31y5_GU?si=bXddltaYz9Owukjh" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/TP2o31y5_GU?si=bXddltaYz9Owukjh" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'3 - Análise de dados'">
-          <iframe src="https://www.youtube.com/embed/-CcuQIwMNQk?si=jlTApTZRFo-PUxEN" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/-CcuQIwMNQk?si=jlTApTZRFo-PUxEN" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'4 - Trigonometria'">
-          <iframe src="https://www.youtube.com/embed/37aNeeKMVLE?si=zEW04UgCTWer5vju" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/37aNeeKMVLE?si=zEW04UgCTWer5vju" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'5 - Porcentagem e Razão'">
-          <iframe src="https://www.youtube.com/embed/OjOyNmTt7Mw?si=c09OUIQ9Y62N5WsQ" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/OjOyNmTt7Mw?si=c09OUIQ9Y62N5WsQ" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-      </h4>
-    </app-expandable-div>
-
-    <app-expandable-div [titulo]="'PORTUGUÊS'" [imagemSrc]="'../../assets/icon/portugues.svg'">
+</app-expandable-div>
+    <app-expandable-div [titulo]="'Português'" [imagemSrc]="'assets/icon/portugues.svg'">
       <!-- Conteúdo da div expansível -->
-      <h4>
-        <app-expandable-div [titulo]="'1 - Interpretação de texto'">
-          <iframe src="https://www.youtube.com/embed/XsN0e_xPyNI?si=vUdYkrbjfSGx_2_0" title="YouTube video player"
+<app-expandable-div [titulo]="'1 - Interpretação de texto'">
+          <iframe loading="lazy" src="https://www.youtube.com/embed/XsN0e_xPyNI?si=vUdYkrbjfSGx_2_0" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'2 - Gramática'">
-          <iframe src="https://www.youtube.com/embed/zqj4HHkr57Y?si=BFxfIGkbzO3m6t4Q" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/zqj4HHkr57Y?si=BFxfIGkbzO3m6t4Q" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'3 - Figuras de linguagem'">
-          <iframe src="https://www.youtube.com/embed/n0e75nRstcU?si=jKMFS0qmOQpV5w7Z" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/n0e75nRstcU?si=jKMFS0qmOQpV5w7Z" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'4 - Gêneros textuais'">
-          <iframe src="https://www.youtube.com/embed/51Vj6uzsdaA?si=MUcj_K9rUys6KPgh" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/51Vj6uzsdaA?si=MUcj_K9rUys6KPgh" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'5 - Coerência e coesão textual'">
-          <iframe src="https://www.youtube.com/embed/IIU6i3UXyi0?si=XCjUujSWz0wZ2LAw" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/IIU6i3UXyi0?si=XCjUujSWz0wZ2LAw" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-      </h4>
-    </app-expandable-div>
-
-    <app-expandable-div [titulo]="'BIOLOGIA'" [imagemSrc]="'../../assets/icon/biologia.svg'">
+</app-expandable-div>
+    <app-expandable-div [titulo]="'Biologia'" [imagemSrc]="'assets/icon/biologia.svg'">
       <!-- Conteúdo da div expansível -->
-      <h4>
-        <app-expandable-div [titulo]="'1 - Ecologia'">
-          <iframe src="https://www.youtube.com/embed/OCeQiOxqabo?si=F2hDN4SIwDZs-uTH" title="YouTube video player"
+<app-expandable-div [titulo]="'1 - Ecologia'">
+          <iframe loading="lazy" src="https://www.youtube.com/embed/OCeQiOxqabo?si=F2hDN4SIwDZs-uTH" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'2 - Genética'">
-          <iframe src="https://www.youtube.com/embed/LVrX8vYrODU?si=DFG31XlNo_JsnQyZ" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/LVrX8vYrODU?si=DFG31XlNo_JsnQyZ" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'3 - Fisiologia'">
-          <iframe src="https://www.youtube.com/embed/HuX4YySqRmg?si=P1v1oKD8J-BHTGWE" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/HuX4YySqRmg?si=P1v1oKD8J-BHTGWE" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'4 - Evolução e Seleção Natural'">
-          <iframe src="https://www.youtube.com/embed/wrPcm5FseGo?si=eAMF-4D4vuZjIh9d" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/wrPcm5FseGo?si=eAMF-4D4vuZjIh9d" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'5 - Biotecnologia e Genética Molecular'">
-          <iframe src="https://www.youtube.com/embed/VYC9v9E9-xQ?si=NGU-0224D6Sgh_F9" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/VYC9v9E9-xQ?si=NGU-0224D6Sgh_F9" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-      </h4>
-    </app-expandable-div>
-
-    <app-expandable-div [titulo]="'QUÍMICA'" [imagemSrc]="'../../assets/icon/quimica.svg'">
+</app-expandable-div>
+    <app-expandable-div [titulo]="'Química'" [imagemSrc]="'assets/icon/quimica.svg'">
       <!-- Conteúdo da div expansível -->
-      <h4>
-        <app-expandable-div [titulo]="'1 - Estequiometria'">
-          <iframe src="https://www.youtube.com/embed/1B_Nl5_QDU0?si=BDPIbJA6674wvNba" title="YouTube video player"
+<app-expandable-div [titulo]="'1 - Estequiometria'">
+          <iframe loading="lazy" src="https://www.youtube.com/embed/1B_Nl5_QDU0?si=BDPIbJA6674wvNba" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'2 - Propriedades da Matéria'">
-          <iframe src="https://www.youtube.com/embed/DtO_UvPHQpI?si=YErZnzBghliEDxIi" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/DtO_UvPHQpI?si=YErZnzBghliEDxIi" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'3 - Transformações Químicas'">
-          <iframe src="https://www.youtube.com/embed/YbE9nRP9IGs?si=TvkFif0T66fIIJzU" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/YbE9nRP9IGs?si=TvkFif0T66fIIJzU" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'4 - Química Orgânica'">
-          <iframe src="https://www.youtube.com/embed/h5uSHi7BnFo?si=8r6nzp09UFeQ2Irc" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/h5uSHi7BnFo?si=8r6nzp09UFeQ2Irc" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'5 - Química Ambiental'">
-          <iframe src="https://www.youtube.com/embed/CzUXxEwGUPY?si=cMUd3XjwfWimdIz6" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/CzUXxEwGUPY?si=cMUd3XjwfWimdIz6" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-      </h4>
-    </app-expandable-div>
-
-    <app-expandable-div [titulo]="'FÍSICA'" [imagemSrc]="'../../assets/icon/fisica.svg'">
+</app-expandable-div>
+    <app-expandable-div [titulo]="'Física'" [imagemSrc]="'assets/icon/fisica.svg'">
       <!-- Conteúdo da div expansível -->
-      <h4>
-        <app-expandable-div [titulo]="'1 - Mecânica'">
-          <iframe src="https://www.youtube.com/embed/Ndx1ZHG9PlA?si=0cxBWO9n1Z8DK-Ox" title="YouTube video player"
+<app-expandable-div [titulo]="'1 - Mecânica'">
+          <iframe loading="lazy" src="https://www.youtube.com/embed/Ndx1ZHG9PlA?si=0cxBWO9n1Z8DK-Ox" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'2 - Termologia'">
-          <iframe src="https://www.youtube.com/embed/nLn5BxL4Cn4?si=ZqjZqp3a1a5MxWB9" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/nLn5BxL4Cn4?si=ZqjZqp3a1a5MxWB9" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'3 - Óptica'">
-          <iframe src="https://www.youtube.com/embed/dlSvAoZu98k?si=4usDWdf1MA7osTe4" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/dlSvAoZu98k?si=4usDWdf1MA7osTe4" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'4 - Eletromagnetismo'">
-          <iframe src="https://www.youtube.com/embed/FwW92oooreI?si=d_SOhKM01BHm_SYR" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/FwW92oooreI?si=d_SOhKM01BHm_SYR" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'5 - Ondulatória'">
-          <iframe src="https://www.youtube.com/embed/DycQqhlB68g?si=MTkUV0Amn2zuXHP3" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/DycQqhlB68g?si=MTkUV0Amn2zuXHP3" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-      </h4>
-    </app-expandable-div>
-
-    <app-expandable-div [titulo]="'HISTÓRIA'" [imagemSrc]="'../../assets/icon/historia.svg'">
+</app-expandable-div>
+    <app-expandable-div [titulo]="'História'" [imagemSrc]="'assets/icon/historia.svg'">
       <!-- Conteúdo da div expansível -->
-      <h4>
-        <app-expandable-div [titulo]="'1 - Brasil Colônia e Império'">
-          <iframe src="https://www.youtube.com/embed/sP2kl0irjBQ?si=0RuANfSdLURQ3L2T" title="YouTube video player"
+<app-expandable-div [titulo]="'1 - Brasil Colônia e Império'">
+          <iframe loading="lazy" src="https://www.youtube.com/embed/sP2kl0irjBQ?si=0RuANfSdLURQ3L2T" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'2 - República no Brasil'">
-          <iframe src="https://www.youtube.com/embed/9FQQmWBJdUg?si=Tx8930PfOZbgBh2j" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/9FQQmWBJdUg?si=Tx8930PfOZbgBh2j" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'3 - Primeira e Segunda Guerra Mundial'">
-          <iframe src="https://www.youtube.com/embed/x5m6RAajIdM?si=rxk6-TI3x6yruDkc" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/x5m6RAajIdM?si=rxk6-TI3x6yruDkc" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
-          <iframe src="https://www.youtube.com/embed/H873fcBtxfA?si=79Mlm3kmEVlpvqW2" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/H873fcBtxfA?si=79Mlm3kmEVlpvqW2" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'4 - Ditadura Militar no Brasil'">
-          <iframe src="https://www.youtube.com/embed/HGrq8Eit31E?si=RrcOzHgh_qRWyBze" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/HGrq8Eit31E?si=RrcOzHgh_qRWyBze" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'5 - Movimentos Sociais'">
-          <iframe src="https://www.youtube.com/embed/nu505BvywsU?si=B7chaywX1bBtcHW5" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/nu505BvywsU?si=B7chaywX1bBtcHW5" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-      </h4>
-    </app-expandable-div>
-
-    <app-expandable-div [titulo]="'GEOGRAFIA'" [imagemSrc]="'../../assets/icon/geografia.svg'">
+</app-expandable-div>
+    <app-expandable-div [titulo]="'Geografia'" [imagemSrc]="'assets/icon/geografia.svg'">
       <!-- Conteúdo da div expansível -->
-      <h4>
-        <app-expandable-div [titulo]="'1 - Globalização e suas implicações'">
-          <iframe src="https://www.youtube.com/embed/5STtrQ7M4Xc?si=Cgq5P5f0qMuuRLKr" title="YouTube video player"
+<app-expandable-div [titulo]="'1 - Globalização e suas implicações'">
+          <iframe loading="lazy" src="https://www.youtube.com/embed/5STtrQ7M4Xc?si=Cgq5P5f0qMuuRLKr" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'2 - Meio Ambiente e Sustentabilidade'">
-          <iframe src="https://www.youtube.com/embed/k5oTxQdV_Y0?si=fJQouTMuwXQke0e8" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/k5oTxQdV_Y0?si=fJQouTMuwXQke0e8" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'3 - Urbanização e Problemas Urbanos'">
-          <iframe src="https://www.youtube.com/embed/7svcoojhegM?si=frdfwRNCUfvVCEhX" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/7svcoojhegM?si=frdfwRNCUfvVCEhX" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'4 - Geopolítica Mundial'">
-          <iframe src="https://www.youtube.com/embed/Uhgh6cAOhCg?si=Qd7euTb8jsPVKTd1" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/Uhgh6cAOhCg?si=Qd7euTb8jsPVKTd1" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'5 - Regionalização do Espaço Mundial'">
-          <iframe src="https://www.youtube.com/embed/ER1Zq6sItQs?si=h0idnxHX-v-Zg53R" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/ER1Zq6sItQs?si=h0idnxHX-v-Zg53R" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-      </h4>
-    </app-expandable-div>
-
-    <app-expandable-div [titulo]="'FILOSOFIA'" [imagemSrc]="'../../assets/icon/filosofia.svg'">
+</app-expandable-div>
+    <app-expandable-div [titulo]="'Filosofia'" [imagemSrc]="'assets/icon/filosofia.svg'">
       <!-- Conteúdo da div expansível -->
-      <h4>
-        <app-expandable-div [titulo]="'1 - Ética e Moral'">
-          <iframe src="https://www.youtube.com/embed/T0ZdMP3DVos?si=qQ6KrjCX1bw6kQk2" title="YouTube video player"
+<app-expandable-div [titulo]="'1 - Ética e Moral'">
+          <iframe loading="lazy" src="https://www.youtube.com/embed/T0ZdMP3DVos?si=qQ6KrjCX1bw6kQk2" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'2 - Filósofos e suas Teorias'">
-          <iframe src="https://www.youtube.com/embed/yO3ZsIDPjnE?si=t50ZIYFWmTUpN3_V" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/yO3ZsIDPjnE?si=t50ZIYFWmTUpN3_V" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'3 - Política e Estado'">
-          <iframe src="https://www.youtube.com/embed/0W3nfZhq-C4?si=u2z1G3cNJaB17Cc4" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/0W3nfZhq-C4?si=u2z1G3cNJaB17Cc4" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'4 - Concepções de Liberdade'">
-          <iframe src="https://www.youtube.com/embed/0ySzA3UNoZU?si=yPtm8EjqcWT6rRhj" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/0ySzA3UNoZU?si=yPtm8EjqcWT6rRhj" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'5 - Filosofia Contemporânea'">
-          <iframe src="https://www.youtube.com/embed/twzNuKWgYBI?si=O4mTXGjOup-iWbMx" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/twzNuKWgYBI?si=O4mTXGjOup-iWbMx" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-      </h4>
-    </app-expandable-div>
-
-    <app-expandable-div [titulo]="'SOCIOLOGIA'" [imagemSrc]="'../../assets/icon/sociologia.svg'">
+</app-expandable-div>
+    <app-expandable-div [titulo]="'Sociologia'" [imagemSrc]="'assets/icon/sociologia.svg'">
       <!-- Conteúdo da div expansível -->
-      <h4>
-        <app-expandable-div [titulo]="'1 - Estratificação Social e Desigualdade'">
-          <iframe src="https://www.youtube.com/embed/d7BeCopGqP4?si=PjITY-RvJqTD8vhN" title="YouTube video player"
+<app-expandable-div [titulo]="'1 - Estratificação Social e Desigualdade'">
+          <iframe loading="lazy" src="https://www.youtube.com/embed/d7BeCopGqP4?si=PjITY-RvJqTD8vhN" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'2 - Movimentos Sociais no Brasil e no Mundo'">
-          <iframe src="https://www.youtube.com/embed/nu505BvywsU?si=B7chaywX1bBtcHW5" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/nu505BvywsU?si=B7chaywX1bBtcHW5" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'3 - Cultura e Identidade'">
-          <iframe src="https://www.youtube.com/embed/cFwHzS1gPvE?si=t9ibeecUmBSg1hiL" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/cFwHzS1gPvE?si=t9ibeecUmBSg1hiL" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'4 - Globalização e Transformações Sociais'">
-          <iframe src="https://www.youtube.com/embed/5STtrQ7M4Xc?si=Cgq5P5f0qMuuRLKr" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/5STtrQ7M4Xc?si=Cgq5P5f0qMuuRLKr" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'5 - Trabalho e Sociedade'">
-          <iframe src="https://www.youtube.com/embed/LQPffshbEvE?si=ksgpdxixFm4OS7Be" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/LQPffshbEvE?si=ksgpdxixFm4OS7Be" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-      </h4>
-    </app-expandable-div>
-
-    <app-expandable-div [titulo]="'INGLÊS'" [imagemSrc]="'../../assets/icon/ingles.svg'">
+</app-expandable-div>
+    <app-expandable-div [titulo]="'Inglês'" [imagemSrc]="'assets/icon/ingles.svg'">
       <!-- Conteúdo da div expansível -->
-      <h4>
-        <app-expandable-div [titulo]="'1 - Interpretação de texto em inglês'">
-          <iframe src="https://www.youtube.com/embed/0Rxrvt34Rm8?si=xojCSv3txGNjKFjZ" title="YouTube video player"
+<app-expandable-div [titulo]="'1 - Interpretação de texto em inglês'">
+          <iframe loading="lazy" src="https://www.youtube.com/embed/0Rxrvt34Rm8?si=xojCSv3txGNjKFjZ" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'2 - Gramática e Estrutura da Língua'">
-          <iframe src="https://www.youtube.com/embed/v6aSkZNgMKY?si=g2kkYkQRbRPKtKVB" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/v6aSkZNgMKY?si=g2kkYkQRbRPKtKVB" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'3 - Vocabulário'">
-          <iframe src="https://www.youtube.com/embed/v6aSkZNgMKY?si=g2kkYkQRbRPKtKVB" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/v6aSkZNgMKY?si=g2kkYkQRbRPKtKVB" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'4 - Expressões Idiomáticas'">
-          <iframe src="https://www.youtube.com/embed/QzojSfn8bNw?si=IeVd_qxdSd2_l5nJ" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/QzojSfn8bNw?si=IeVd_qxdSd2_l5nJ" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'5 - Cultura e Sociedade de Países de Língua Inglesa'">
-          <iframe src="https://www.youtube.com/embed/MFn30a1vsd4?si=WnCyRc8-N5t2RIBC" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/MFn30a1vsd4?si=WnCyRc8-N5t2RIBC" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-      </h4>
-    </app-expandable-div>
-
-    <app-expandable-div [titulo]="'ESPANHOL'" [imagemSrc]="'../../assets/icon/espanhol.svg'">
+</app-expandable-div>
+    <app-expandable-div [titulo]="'Espanhol'" [imagemSrc]="'assets/icon/espanhol.svg'">
       <!-- Conteúdo da div expansível -->
-      <h4>
-        <app-expandable-div [titulo]="'1 - Interpretação de texto em espanhol'">
-          <iframe src="https://www.youtube.com/embed/sxzZphiJkug?si=Lr3FjWskBxY_GfHF" title="YouTube video player"
+<app-expandable-div [titulo]="'1 - Interpretação de texto em espanhol'">
+          <iframe loading="lazy" src="https://www.youtube.com/embed/sxzZphiJkug?si=Lr3FjWskBxY_GfHF" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'2 - Gramática e Estrutura da Língua Espanhola'">
-          <iframe src="https://www.youtube.com/embed/3fkGbcjBLbA?si=DMdLOca5d3TwAiB1" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/3fkGbcjBLbA?si=DMdLOca5d3TwAiB1" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'3 - Vocabulário'">
-          <iframe src="https://www.youtube.com/embed/d34itHg3TMA?si=nlzOmpT9mhgFKG6c" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/d34itHg3TMA?si=nlzOmpT9mhgFKG6c" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'4 - Cultura e Sociedade de Países de Língua Espanhola'">
-          <iframe src="https://www.youtube.com/embed/2mEXc_bGyNM?si=X27VPZ9-NZXpEXpB" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/2mEXc_bGyNM?si=X27VPZ9-NZXpEXpB" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-
         <app-expandable-div [titulo]="'5 - Expressões Idiomáticas em Espanhol'">
-          <iframe src="https://www.youtube.com/embed/7nVblq0Iv2s?si=R23cmW-Ut1UE55uv" title="YouTube video player"
+          <iframe loading="lazy" src="https://www.youtube.com/embed/7nVblq0Iv2s?si=R23cmW-Ut1UE55uv" title="YouTube video player"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </app-expandable-div>
-      </h4>
-    </app-expandable-div>
-  </div>
-  </body>
+</app-expandable-div>
+  </main>
 </ion-content>

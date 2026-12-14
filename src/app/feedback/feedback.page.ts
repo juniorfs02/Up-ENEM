@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { AngularFirestore } from '@angular/fire/compat/firestore';
 import { AngularFireAuth } from '@angular/fire/compat/auth';
+import { AlertController } from '@ionic/angular';
 
 @Component({
   selector: 'app-feedback',
@@ -10,7 +11,12 @@ import { AngularFireAuth } from '@angular/fire/compat/auth';
 export class FeedbackPage {
   feedbackMessage: string = '';
 
-  constructor(private auth: AngularFireAuth, private firestore: AngularFirestore) {}
+  constructor(private auth: AngularFireAuth, private firestore: AngularFirestore, private alertController: AlertController) {}
+
+  private async avisar(header: string, message: string) {
+    const alerta = await this.alertController.create({ header, message, buttons: ['OK'] });
+    await alerta.present();
+  }
 
   async submitFeedback() {
     if (this.feedbackMessage.trim() !== '') {
@@ -29,16 +35,16 @@ export class FeedbackPage {
           // Limpe o campo de mensagem após o envio
           this.feedbackMessage = '';
           // Exibir uma mensagem de sucesso
-          alert('Feedback enviado com sucesso!');
+          this.avisar('Obrigado!', 'Seu feedback foi enviado.');
         }).catch((error) => {
           console.error('Erro ao enviar feedback:', error);
-          alert('Erro ao enviar feedback. Tente novamente mais tarde.');
+          this.avisar('Não foi possível enviar', 'Tente novamente mais tarde.');
         });
       } else {
-        alert('Usuário não autenticado. Por favor, faça login para enviar feedback.');
+        this.avisar('Faça login', 'Entre na sua conta para enviar feedback.');
       }
     } else {
-      alert('Por favor, digite uma mensagem de feedback antes de enviar.');
+      this.avisar('Mensagem vazia', 'Escreva seu feedback antes de enviar.');
     }
   }
   

@@ -1,73 +1,42 @@
-<head>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;700&display=swap" rel="stylesheet">
-</head>
+<ion-content class="up-auth" [fullscreen]="true">
+  <main class="up-auth__wrap">
+    <img class="up-auth__logo" src="assets/img/logoi.png" alt="UpENEM" />
 
-<ion-content [fullscreen]="true" scroll-y="false">
-  <div class="body">
-    
+    <form class="up-auth__card" [formGroup]="loginForm" (ngSubmit)="login()">
+      <h1 class="up-auth__title">Entrar</h1>
+      <p class="up-auth__subtitle">Bom te ver de novo! Continue de onde parou.</p>
 
-    <div id="logo">
-      <img src="../../assets/img/logoi.png" alt="Logo do app UP Enem">
-    </div> 
+      <label class="up-field">
+        <span class="up-field__label">E-mail</span>
+        <ion-item class="up-input" lines="none">
+          <ion-input formControlName="email" type="email" inputmode="email" autocomplete="email" placeholder="voce@email.com"></ion-input>
+          <ion-icon name="at-outline" slot="end" aria-hidden="true"></ion-icon>
+        </ion-item>
+        <ng-container *ngIf="loginForm.controls?.['email'].touched && loginForm.controls?.['email'].invalid">
+          <span class="up-error" *ngIf="errorControl.email.errors?.required">Informe seu e-mail.</span>
+          <span class="up-error" *ngIf="errorControl.email.errors?.pattern">E-mail inválido.</span>
+        </ng-container>
+      </label>
 
-    <form [formGroup]="loginForm">
-      <div class="ion-padding">
-        <div class="content">
-          <div class="container ion-text-center">
-            <span id="title-form">LOGIN</span>
-          </div>
-          <ion-item>
-              <ion-input formControlName="email" class="inputForm"  placeholder="E-mail"></ion-input>
-              <ion-icon name="at-outline"></ion-icon>
-          </ion-item>
-          <div *ngIf="this.loginForm.controls?.['email'].touched && this.loginForm.controls?.['email'].invalid">
-            <ion-text *ngIf="errorControl.email.errors?.required" class="text-notice">
-              E-mail é obrigatório!
-            </ion-text>
-            <ion-text *ngIf="errorControl.email.errors?.pattern" class="text-notice">
-              E-mail não é valido!
-            </ion-text>
-          </div>
+      <label class="up-field">
+        <span class="up-field__label">Senha</span>
+        <ion-item class="up-input" lines="none">
+          <ion-input formControlName="senha" type="password" autocomplete="current-password" placeholder="Sua senha"></ion-input>
+          <ion-icon name="lock-closed-outline" slot="end" aria-hidden="true"></ion-icon>
+        </ion-item>
+        <ng-container *ngIf="loginForm.controls?.['senha'].touched && loginForm.controls?.['senha'].invalid">
+          <span class="up-error" *ngIf="errorControl.senha.errors?.required">Informe sua senha.</span>
+          <span class="up-error" *ngIf="errorControl.senha.errors?.pattern">
+            A senha precisa de 8 caracteres, com letra maiúscula, número e caractere especial.
+          </span>
+        </ng-container>
+      </label>
 
-          <ion-item>
-            <ion-input formControlName="senha" class="inputForm" placeholder="Senha" type="password"></ion-input>
-            <ion-icon name="lock-closed-outline"></ion-icon>
-          </ion-item>
-          <div *ngIf="this.loginForm.controls?.['senha'].touched && this.loginForm.controls?.['senha'].invalid">
-            <ion-text *ngIf="errorControl.senha.errors?.required" class="text-notice">
-              Senha é obrigatória!
-            </ion-text>
-            <ion-text *ngIf="errorControl.senha.errors?.pattern" class="text-notice">
-              A senha deve ter: <br>
-              Um caracter especial <br>
-              Uma letra maiuscula <br>
-              Um número <br>
-              No minimo 8 dígitos <br>
-            </ion-text>
-          </div>
-          <div class="form-button">
-            <ion-fab>
-              <ion-button (click)="login()">
-                <ion-icon name="play-outline" color="#fff"></ion-icon><ion-text>Entrar</ion-text>
-              </ion-button>
-            </ion-fab>
-          </div>
+      <a class="login__forgot" [routerLink]="['/reset-senha']">Esqueceu a senha?</a>
 
-          <div class="form-options">
-            <div>
-              <a [routerLink]="['/reset-senha']">Esqueceu sua senha?<br><br></a>
-            </div>
-            <div>
-              <a [routerLink]="['/signup']">Cadastre-se aqui</a>
-            </div>
-            
-          </div>
-        </div>
-      </div>
+      <ion-button class="up-btn" type="submit" expand="block">Entrar</ion-button>
     </form>
 
-
-  </div>
+    <p class="up-auth__footer">Ainda não tem conta? <a [routerLink]="['/signup']">Cadastre-se</a></p>
+  </main>
 </ion-content>

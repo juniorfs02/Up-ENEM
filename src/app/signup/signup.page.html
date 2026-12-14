@@ -1,80 +1,54 @@
-<head>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;700&display=swap" rel="stylesheet">
-</head>
+<ion-content class="up-auth" [fullscreen]="true">
+  <main class="up-auth__wrap">
+    <img class="up-auth__logo" src="assets/img/logoi.png" alt="UpENEM" />
 
-<ion-content [fullscreen]="true" scroll-y="false">
-  <div class="body">
-    
+    <form class="up-auth__card" [formGroup]="regForm" (ngSubmit)="signUp()">
+      <h1 class="up-auth__title">Criar conta</h1>
+      <p class="up-auth__subtitle">Leva menos de um minuto e é gratuito.</p>
 
-    <div id="logo">
-      <img src="../../assets/img/logoi.png" alt="Logo do app UP Enem">
-    </div> 
+      <label class="up-field">
+        <span class="up-field__label">Nome</span>
+        <ion-item class="up-input" lines="none">
+          <ion-input formControlName="nomecompleto" autocomplete="name" placeholder="Como quer ser chamado"></ion-input>
+          <ion-icon name="person-outline" slot="end" aria-hidden="true"></ion-icon>
+        </ion-item>
+        <ng-container *ngIf="regForm.controls?.['nomecompleto'].touched && regForm.controls?.['nomecompleto'].invalid">
+          <span class="up-error" *ngIf="errorControl.nomecompleto.errors?.required">Informe seu nome.</span>
+        </ng-container>
+      </label>
 
-    <form [formGroup]="regForm">
-      <div class="ion-padding">
-        <div class="content">
-          <div class="container ion-text-center">
-            <span id="title-form">CADASTRAR</span>
-          </div>
-          <ion-item>
-              <ion-input formControlName="nomecompleto" class="inputForm"  placeholder="Nome"></ion-input>
-              <ion-icon name="person-outline"></ion-icon>
-          </ion-item>
-          <div *ngIf="this.regForm.controls?.['nomecompleto'].touched && this.regForm.controls?.['nomecompleto'].invalid">
-            <ion-text *ngIf="errorControl.nomecompleto.errors?.required">
-              Nome é obrigatório!
-            </ion-text>
-          </div>
+      <label class="up-field">
+        <span class="up-field__label">E-mail</span>
+        <ion-item class="up-input" lines="none">
+          <ion-input formControlName="email" type="email" inputmode="email" autocomplete="email" placeholder="voce@email.com"></ion-input>
+          <ion-icon name="at-outline" slot="end" aria-hidden="true"></ion-icon>
+        </ion-item>
+        <ng-container *ngIf="regForm.controls?.['email'].touched && regForm.controls?.['email'].invalid">
+          <span class="up-error" *ngIf="errorControl.email.errors?.required">Informe seu e-mail.</span>
+          <span class="up-error" *ngIf="errorControl.email.errors?.pattern">E-mail inválido.</span>
+        </ng-container>
+      </label>
 
-          <ion-item>
-            <ion-input formControlName="email" class="inputForm" placeholder="E-mail"></ion-input>
-            <ion-icon name="at-outline"></ion-icon>
-          </ion-item>
-          <div *ngIf="this.regForm.controls?.['email'].touched && this.regForm.controls?.['email'].invalid">
-            <ion-text *ngIf="errorControl.email.errors?.required" class="text-notice">
-              E-mail é obrigatório!
-            </ion-text>
-            <ion-text *ngIf="errorControl.email.errors?.pattern" class="text-notice">
-              E-mail não é valido!
-            </ion-text>
-          </div>
+      <label class="up-field">
+        <span class="up-field__label">Senha</span>
+        <ion-item class="up-input" lines="none">
+          <ion-input formControlName="senha" type="password" autocomplete="new-password" placeholder="Crie uma senha"></ion-input>
+          <ion-icon name="lock-closed-outline" slot="end" aria-hidden="true"></ion-icon>
+        </ion-item>
+        <span class="signup__hint" *ngIf="!(regForm.controls?.['senha'].touched && regForm.controls?.['senha'].invalid)">
+          Mínimo de 8 caracteres, com letra maiúscula, número e caractere especial.
+        </span>
+        <ng-container *ngIf="regForm.controls?.['senha'].touched && regForm.controls?.['senha'].invalid">
+          <span class="up-error" *ngIf="errorControl.senha.errors?.required">Crie uma senha.</span>
+          <span class="up-error" *ngIf="errorControl.senha.errors?.pattern">
+            Use 8 caracteres ou mais, com letra maiúscula, número e caractere especial.
+          </span>
+        </ng-container>
+      </label>
 
-          <ion-item>
-            <ion-input formControlName="senha" class="inputForm" placeholder="Senha" type="password"></ion-input>
-            <ion-icon name="lock-closed-outline"></ion-icon>
-          </ion-item>
-          <div *ngIf="this.regForm.controls?.['senha'].touched && this.regForm.controls?.['senha'].invalid">
-            <ion-text *ngIf="errorControl.senha.errors?.required" class="text-notice">
-              Senha é obrigatória!
-            </ion-text>
-            <ion-text *ngIf="errorControl.senha.errors?.pattern" class="text-notice">
-              A senha deve ter: <br>
-              Um caracter especial <br>
-              Uma letra maiuscula <br>
-              Um número <br>
-              No minimo 8 dígitos <br> 
-            </ion-text>
-          </div>
-
-          <div class="form-button">
-            <ion-fab>
-              <ion-button (click)="signUp()">
-                <ion-icon name="play-outline" color="#fff"></ion-icon><ion-text>Criar</ion-text>
-              </ion-button>
-            </ion-fab>
-          </div>
-
-          <div class="form-options">
-            <p>Já possui conta? <a [routerLink]="['/login']">Faça seu login</a></p>
-          </div>
-        
-
-        
-      </div>
-      </div>
-
+      <ion-button class="up-btn" type="submit" expand="block">Criar conta</ion-button>
     </form>
-  </div>
+
+    <p class="up-auth__footer">Já tem conta? <a [routerLink]="['/login']">Entrar</a></p>
+  </main>
 </ion-content>

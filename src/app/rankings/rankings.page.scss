@@ -1,101 +1,48 @@
-ion-content{
-    --background: #CEECF2;
-  }
-  
-  .body {
-    height: 100%;
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    font-family: 'Rubik', sans-serif;
-  }
-  
-  .back-link{
-    width: 40px;
-  }
-  
-  #header{
-    padding-top: 4%;
-    width: 90%;
-    align-items: center;
-    position: absolute;
-    margin: 0 auto;
-    left: 0;
-    right: 0;
-    display: flex;
-    flex-shrink: 0;
-  }
-  
-  #logo{
-    width: 100px;
-    text-align: center;
-    margin: 0 auto;
-    display: block;
-  }
-  
-  #back{
-    width: 40px;
-  }
-  
-  .ion-padding{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    flex-grow: 1;
-    margin-top: 120px;
-  
-  }
-  
-  .center{
-    width: 33%;
-  }
+.ranking {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 
-  /*  */
+  .up-row {
+    cursor: default;
+  }
+}
 
-  .content{
-    width: 100%;
-  }
+.ranking__pos {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--up-sky);
+  color: var(--up-ink-2);
+  font-size: 14px;
+  font-weight: 700;
+}
 
-  #title-form{
-    padding-top: 10px;
-    color: #3C4359;
-    font-size: 22px;
-    font-weight: bold;
-    letter-spacing: 1px;
-  }
+.ranking__pos--1 {
+  background: #f6d64a;
+  color: #6b5200;
+}
 
-  .rank-gold {
-    --background: #F3D55B; /* Amarelo para o primeiro lugar */
-    
-  }
-  
-  .rank-silver {
-    --background: #BDC3C7; /* Prata para o segundo lugar */
-    
-  }
-  
-  .rank-bronze {
-    --background: #E57E25; /* Laranja (cor bronze) para o terceiro lugar */
-    
-    
-  }
+.ranking__pos--2 {
+  background: #d9dee7;
+  color: #3f4658;
+}
 
-  ion-item{
-    --background: transparent;
-    border: 1px solid #000000;
-    
-  }
+.ranking__pos--3 {
+  background: #e8b07f;
+  color: #6a3a10;
+}
 
-  ion-list{
-    background: transparent;
-  }
-  
-  ion-item ion-label{
-    font-family: 'Rubik', sans-serif;
-    font-weight: 500;    
-  }
+.ranking__pts {
+  font-weight: 700;
+  color: var(--up-navy);
 
-  .ion-padding img{
-    max-width: 40%;
+  small {
+    font-weight: 400;
+    color: var(--up-ink-3);
   }
+}

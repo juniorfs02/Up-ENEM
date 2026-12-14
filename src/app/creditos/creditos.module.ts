@@ -3,6 +3,7 @@ import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 
 import { IonicModule } from '@ionic/angular';
+import { SharedModule } from '../shared/shared.module';
 
 import { CreditosPageRoutingModule } from './creditos-routing.module';
 
@@ -13,6 +14,7 @@ import { CreditosPage } from './creditos.page';
     CommonModule,
     FormsModule,
     IonicModule,
+    SharedModule,
     CreditosPageRoutingModule
   ],
   declarations: [CreditosPage]

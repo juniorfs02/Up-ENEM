@@ -2,6 +2,7 @@ import { Injectable } from '@angular/core';
 import { AngularFireAuth } from '@angular/fire/compat/auth';
 import { AngularFirestore } from '@angular/fire/compat/firestore';
 import { Router } from '@angular/router';
+import { firstValueFrom } from 'rxjs';
 
 @Injectable({
   providedIn: 'root'
@@ -62,7 +63,8 @@ export class AuthenticationService {
     return await this.ngFireAuth.signOut()
   }
   
-  async sessaoUsuario(){
-    return await this.ngFireAuth.currentUser
+  /** Espera o Firebase restaurar a sessão antes de responder (evita "deslogado" ao recarregar a página). */
+  async sessaoUsuario() {
+    return firstValueFrom(this.ngFireAuth.authState);
   }
 }

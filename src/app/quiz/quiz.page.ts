@@ -1,7 +1,6 @@
 import { Component } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { AngularFirestore } from '@angular/fire/compat/firestore';
-import { AlertController } from '@ionic/angular';
 import { QuizService } from '../quiz.service';
 import { AuthenticationService } from '../authentication.service';
 
@@ -21,7 +20,6 @@ export class QuizPage {
     private route: ActivatedRoute,
     private router: Router,
     private firestore: AngularFirestore,
-    private alertController: AlertController,
     private quizService: QuizService,
     private authService: AuthenticationService
   ) {
@@ -64,45 +62,18 @@ export class QuizPage {
   }
 
   submitAnswer() {
-    if (!this.userHasSelectedOption) {
-      const currentQuestion = this.questions[this.currentQuestionIndex];
-      currentQuestion.selectedOption = this.currentQuestion.selectedOption;
-
-      let alertMessage = '';
-
-      if (currentQuestion.selectedOption === currentQuestion.correctIndex) {
-        alertMessage = 'Resposta CORRETA!';
-      } else {
-        alertMessage = 'Resposta ERRADA!';
-      }
-
-      this.presentAlert(alertMessage);
-
-      setTimeout(() => {
-        this.dismissAlert();
-        if (this.currentQuestionIndex < this.questions.length - 1) {
-          this.currentQuestionIndex++;
-          this.currentQuestion = this.questions[this.currentQuestionIndex];
-          this.userHasSelectedOption = false;
-        } else {
-          this.submitQuiz();
-        }
-      }, 2000);
-
-      this.userHasSelectedOption = true;
+    // O acerto/erro já aparece nas alternativas; aqui só avança.
+    if (this.userHasSelectedOption) {
+      return;
     }
-  }
-
-  async presentAlert(message: string) {
-    const alert = await this.alertController.create({
-      message: message,
-    });
-
-    await alert.present();
-  }
-
-  async dismissAlert() {
-    await this.alertController.dismiss();
+    this.userHasSelectedOption = true;
+    if (this.currentQuestionIndex < this.questions.length - 1) {
+      this.currentQuestionIndex++;
+      this.currentQuestion = this.questions[this.currentQuestionIndex];
+      this.userHasSelectedOption = false;
+    } else {
+      this.submitQuiz();
+    }
   }
 
   submitQuiz() {

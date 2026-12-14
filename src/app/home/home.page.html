@@ -1,111 +1,74 @@
-<head>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700&display=swap" rel="stylesheet" />
-</head>
-
 <ion-content [fullscreen]="true">
-  <div class="body">
-    <div id="header">
-      <div class="center">
-        <a [routerLink]="['/menu']">
-          <img id="menu" src="../../assets/icon/menu.svg" alt="Botão de Menu" />
-        </a>
+  <up-header>
+    <a slot="start" class="up-icon-btn" [routerLink]="['/menu']" aria-label="Menu">
+      <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+    </a>
+    <a slot="end" class="up-icon-btn" [routerLink]="['/missoes']" aria-label="Missões">
+      <ion-icon name="trophy-outline" aria-hidden="true"></ion-icon>
+    </a>
+  </up-header>
+
+  <main class="up-page">
+    <h1 class="up-title">Olá{{ username ? ', ' + username : '' }}!</h1>
+    <p class="up-lead">O que vamos estudar hoje?</p>
+
+    <a class="home-hero" [routerLink]="['/select-materia']">
+      <div>
+        <span class="home-hero__eyebrow">Simulado</span>
+        <strong class="home-hero__title">Questões reais do ENEM por matéria</strong>
+        <span class="home-hero__cta">Começar agora <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon></span>
       </div>
-      <div class="center">
-        <img id="logo" src="../../assets/img/logoi.png" alt="Logo do app UP Enem" />
-      </div>
-      <div class="center">
-        <a [routerLink]="['/missoes']">
-          <img id="missao" src="../../assets/icon/missao.svg" alt="Botão de Missões" />
-        </a>
-      </div>
+      <ion-icon class="home-hero__icon" name="school" aria-hidden="true"></ion-icon>
+    </a>
+
+    <div class="home-grid">
+      <a class="home-tile" [routerLink]="['/loja']">
+        <span class="home-tile__icon"><ion-icon name="create-outline" aria-hidden="true"></ion-icon></span>
+        <strong>Redação</strong>
+        <span>Correção pelas 5 competências</span>
+      </a>
+      <a class="home-tile" [routerLink]="['/temas-citacoes']">
+        <span class="home-tile__icon"><ion-icon name="chatbox-ellipses-outline" aria-hidden="true"></ion-icon></span>
+        <strong>Citações</strong>
+        <span>Repertório por tema</span>
+      </a>
     </div>
 
-    <div class="ion-padding">
-      <div class="content">
-        <span id="title-form">NÚMEROS DE {{ username | uppercase }}</span>
-      </div>
-      <div class="list-options">
-        <div class="center">
-          <a [routerLink]="['/rankings']" class="option-link-1">
-            <img id="option-1" src="../../assets/icon/ranking.svg" alt="Botão de Ranking" />
-          </a>
-          <p>Ranking</p>
-        </div>
-        <div class="center">
-          <a [routerLink]="['/stats']" class="option-link-1">
-            <img id="option-1" src="../../assets/icon/estatisticas.svg" alt="Botão de Dados" />
-          </a>
-          <p>Dados</p>
-        </div>
-        <div class="center">
-          <a [routerLink]="['/historico']" class="option-link-1">
-            <img id="option-1" src="../../assets/icon/historico.svg" alt="Botão de Histórico" />
-          </a>
-          <p>Histórico</p>
-        </div>
-      </div>
-
-
-      <div class="content">
-        <span id="title-form">SUGESTÕES DE ESTUDO</span>
-      </div>
-      <div class="list-options">
-        <div class="center">
-          <a [routerLink]="['/select-materia']" class="option-link-2">
-            <img id="option-2" src="../../assets/icon/simulado.svg" alt="Botão de Simulado" />
-          </a>
-        </div>
-        <div class="center">
-          <a [routerLink]="['/loja']" class="option-link-2">
-            <img id="option-2" src="../../assets/icon/redacao.svg" alt="Botão de Redação" />
-          </a>
-        </div>
-        <div class="center">
-          <a [routerLink]="['/temas-citacoes']" class="option-link-2">
-            <img id="option-2" src="../../assets/icon/citacoes.svg" alt="Botão de Citações" />
-          </a>
-        </div>
-      </div>
-
-      <div class="content">
-        <span id="title-form">FRASE DO DIA</span>
-      </div>
-      <div class="frase-dia">
-        <p class="quote-text">{{ dailyQuote.quote }}</p>
-        <p class="author-name">- {{ dailyQuote.author }}</p>
-      </div>
-
-      <div class="content">
-        <span id="title-form">MAIS OPÇÕES</span>
-      </div>
-      <div class="list-option">
-        <div class="center-2">
-          <a [routerLink]="['/faq']" class="option-link-2">
-            <img id="option-2" src="../../assets/icon/duvidas.svg" alt="Botão de Dúvidas Frequentes" />
-          </a>
-        </div>
-        <div class="center-2">
-          <a [routerLink]="['/material']" class="option-link-2">
-            <img id="option-2" src="../../assets/icon/conteudos.svg" alt="Botão de Conteúdos ENEM" />
-          </a>
-        </div>
-      </div>
-      <div class="list-option">
-        <div class="center-2">
-          <a [routerLink]="['/datas-info']" class="option-link-2">
-            <img id="option-2" src="../../assets/icon/cronograma.svg" alt="Botão de Cronograma" />
-          </a>
-        </div>
-        <div class="center-2">
-          <a [routerLink]="['/feedback']" class="option-link-2">
-            <img id="option-2" src="../../assets/icon/feedback.svg" alt="Botão de feedback" />
-          </a>
-        </div>
-      </div>
+    <span class="up-section-label">Seu desempenho</span>
+    <div class="home-stats">
+      <a [routerLink]="['/rankings']"><ion-icon name="podium-outline" aria-hidden="true"></ion-icon>Ranking</a>
+      <a [routerLink]="['/stats']"><ion-icon name="stats-chart-outline" aria-hidden="true"></ion-icon>Dados</a>
+      <a [routerLink]="['/historico']"><ion-icon name="time-outline" aria-hidden="true"></ion-icon>Histórico</a>
     </div>
 
+    <span class="up-section-label">Frase do dia</span>
+    <figure class="up-card home-quote">
+      <blockquote>{{ dailyQuote.quote }}</blockquote>
+      <figcaption>{{ dailyQuote.author }}</figcaption>
+    </figure>
 
-  </div>
+    <span class="up-section-label">Mais opções</span>
+    <nav class="up-list">
+      <a class="up-row" [routerLink]="['/material']">
+        <ion-icon class="home-row-icon" name="play-circle-outline" aria-hidden="true"></ion-icon>
+        <span class="up-row__body"><span class="up-row__title">Conteúdos ENEM</span><span class="up-row__meta">Assuntos e videoaulas por disciplina</span></span>
+        <ion-icon class="up-row__chevron" name="chevron-forward" aria-hidden="true"></ion-icon>
+      </a>
+      <a class="up-row" [routerLink]="['/datas-info']">
+        <ion-icon class="home-row-icon" name="calendar-outline" aria-hidden="true"></ion-icon>
+        <span class="up-row__body"><span class="up-row__title">Cronograma ENEM</span><span class="up-row__meta">Datas importantes do exame</span></span>
+        <ion-icon class="up-row__chevron" name="chevron-forward" aria-hidden="true"></ion-icon>
+      </a>
+      <a class="up-row" [routerLink]="['/faq']">
+        <ion-icon class="home-row-icon" name="help-circle-outline" aria-hidden="true"></ion-icon>
+        <span class="up-row__body"><span class="up-row__title">Dúvidas frequentes</span><span class="up-row__meta">Como o UpENEM funciona</span></span>
+        <ion-icon class="up-row__chevron" name="chevron-forward" aria-hidden="true"></ion-icon>
+      </a>
+      <a class="up-row" [routerLink]="['/feedback']">
+        <ion-icon class="home-row-icon" name="chatbubbles-outline" aria-hidden="true"></ion-icon>
+        <span class="up-row__body"><span class="up-row__title">Enviar feedback</span><span class="up-row__meta">Conte o que achou do app</span></span>
+        <ion-icon class="up-row__chevron" name="chevron-forward" aria-hidden="true"></ion-icon>
+      </a>
+    </nav>
+  </main>
 </ion-content>

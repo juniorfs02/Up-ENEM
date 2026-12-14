@@ -1,18 +1,10 @@
-<div class="expandable-container" [ngClass]="{ 'expanded': Expanded, 'collapsed': !Expanded }">
-  <div class="header" (click)="toggleExpansion()">
-    <div class="icon-left" *ngIf="imagemSrc"> <!-- Adicionando a imagem -->
-      <img [src]="imagemSrc" alt="Imagem" />
-    </div>
-    <div class="title">{{ titulo }}</div>
-    <div class="icon-right">
-      <ion-icon name="chevron-up-outline" *ngIf="Expanded"></ion-icon>
-      <ion-icon name="chevron-down-outline" *ngIf="!Expanded"></ion-icon>
-    </div>
-  </div>
-
-  <div class="conteudo" *ngIf="Expanded">
-    <!-- Conteúdo da div expansível -->
+<div class="up-accordion" [class.up-accordion--open]="Expanded">
+  <button class="up-accordion__head" type="button" (click)="toggleExpansion()" [attr.aria-expanded]="Expanded">
+    <img *ngIf="imagemSrc" class="up-accordion__img" [src]="imagemSrc" alt="" />
+    <span class="up-accordion__title">{{ titulo }}</span>
+    <ion-icon class="up-accordion__chevron" name="chevron-down" aria-hidden="true"></ion-icon>
+  </button>
+  <div class="up-accordion__body" *ngIf="Expanded">
     <ng-content></ng-content>
   </div>
-
 </div>

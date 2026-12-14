@@ -1,100 +1,25 @@
-ion-content{
-    --background: #CEECF2;
-  }
-  
-  .body {
-    height: 100%;
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    font-family: 'Rubik', sans-serif;
-  }
-  
-  .back-link{
-    width: 40px;
-  }
-  
-  #header{
-    padding-top: 4%;
-    width: 90%;
-    align-items: center;
-    position: absolute;
-    margin: 0 auto;
-    left: 0;
-    right: 0;
-    display: flex;
-    flex-shrink: 0;
-  }
-  
-  #logo{
-    width: 100px;
-    text-align: center;
-    margin: 0 auto;
-    display: block;
-  }
-  
-  #back{
-    width: 40px;
-  }
-  
-  .ion-padding{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    flex-grow: 1;
-    margin-top: 120px;
-    
-  }
-  
-  .center{
-    width: 33%;
+.citacoes__eyebrow {
+  margin: 0 0 4px;
+}
+
+.up-title {
+  margin-bottom: 20px;
+}
+
+.citacao {
+  margin: 0 0 12px;
+  border-left: 4px solid var(--up-yellow);
+
+  blockquote {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.55;
   }
 
-  /*  */
-
-  .content{
-    width: 100%;
+  figcaption {
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--up-ink-2);
   }
-
-  #title-form{
-    padding-top: 10px;
-    color: #3C4359;
-    font-size: 22px;
-    font-weight: bold;
-    letter-spacing: 1px;
-  }
-
-  ion-item ion-label{
-    white-space: normal;
-    font-family: 'Rubik', sans-serif;
-    font-weight: 500;
-    text-align: justify;
-    padding-bottom: 10px;
-  }
-
-  ion-item ion-note{
-    font-family: 'Rubik', sans-serif;
-    font-style: italic;
-    font-size: 90%;
-  }
-  
-  .order {
-    margin-top: 20px;
-    margin-bottom: 20px;
-    display: block; // Exibir os itens verticalmente
-    text-align: left; // Alinhar o texto à esquerda
-    margin-bottom: 16px; // Opcional: Adicionar espaço entre as citações
-  }
-  
-  ion-item {
-    margin-bottom: 10px; /* Adicione a margem desejada entre os itens */
-  }
-
-  .stats ion-list{
-    background: transparent;
-  }
-
-  .stats{
-    margin-top: 20px;
-  }
+}

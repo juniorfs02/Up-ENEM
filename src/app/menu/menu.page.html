@@ -1,32 +1,25 @@
-<head>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;700&display=swap" rel="stylesheet" />
-</head>
-
 <ion-content [fullscreen]="true">
-  <div class="body">
-    <div id="header">
-      <div class="center">
-        <a [routerLink]="['/login']" class="back-link">
-          <img id="back" src="../../assets/icon/back.svg" alt="Botão de voltar" />
-        </a>
-      </div>
-      <div class="center">
-        <img id="logo" src="../../assets/img/logoi.png" alt="Logo do app UP Enem" />
-      </div>
+  <up-header voltar="/home"></up-header>
 
-      <div class="center"></div>
-    </div>
-    <div class="ion-padding">
-      <div class="content">
-        <span id="title-form">MENU</span><br><br>
-        <ion-button (click)="exibirAlerta()">UPENEM PREMIUM</ion-button>
-        <a [routerLink]="['/creditos']">
-          <ion-button>CRÉDITOS</ion-button>
-        </a>
-        <ion-button (click)="logout()">SAIR DA CONTA</ion-button>
-      </div>
-    </div>
-  </div>
+  <main class="up-page">
+    <h1 class="up-title">Menu</h1>
+
+    <nav class="up-list">
+      <button class="up-row" type="button" (click)="exibirAlerta()">
+        <ion-icon class="menu-icon" name="star-outline" aria-hidden="true"></ion-icon>
+        <span class="up-row__body"><span class="up-row__title">UpENEM Premium</span><span class="up-row__meta">Em breve</span></span>
+        <ion-icon class="up-row__chevron" name="chevron-forward" aria-hidden="true"></ion-icon>
+      </button>
+      <a class="up-row" [routerLink]="['/creditos']">
+        <ion-icon class="menu-icon" name="people-outline" aria-hidden="true"></ion-icon>
+        <span class="up-row__body"><span class="up-row__title">Créditos</span><span class="up-row__meta">Quem fez o UpENEM</span></span>
+        <ion-icon class="up-row__chevron" name="chevron-forward" aria-hidden="true"></ion-icon>
+      </a>
+    </nav>
+
+    <ion-button class="menu-logout" expand="block" fill="outline" (click)="logout()">
+      <ion-icon name="log-out-outline" slot="start" aria-hidden="true"></ion-icon>
+      Sair da conta
+    </ion-button>
+  </main>
 </ion-content>

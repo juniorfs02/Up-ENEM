@@ -1,115 +1,19 @@
-ion-content{
-    --background: #CEECF2;
+.historico {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  .up-row {
+    cursor: default;
   }
-  
-  .body {
-    height: 100%;
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    font-family: 'Rubik', sans-serif;
-  }
-  
-  .back-link{
-    width: 40px;
-  }
-  
-  #header{
-    padding-top: 4%;
-    width: 90%;
-    align-items: center;
-    position: absolute;
-    margin: 0 auto;
-    left: 0;
-    right: 0;
-    display: flex;
-    flex-shrink: 0;
-  }
-  
-  #logo{
-    width: 100px;
-    text-align: center;
-    margin: 0 auto;
-    display: block;
-  }
-  
-  #back{
-    width: 40px;
-  }
-  
-  .ion-padding{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    flex-grow: 1;
-    margin-top: 120px;
-  
-  }
-  
-  .center{
-    width: 33%;
-  }
-  
-/*  */
-  
-  .itens{
-    width: 100%;
-  }
-  
-  ion-list {
-    
-    display: flex;
-    width: 100%;
-    margin-top: 15px;
-    margin-bottom: 15px;
-    padding: 15px;
-  }
-  
-  ion-item {
-    --min-height: 0;
-    --padding-start: 0;
-    //--inner-padding-start: 0;
-    --inner-padding-end: 0;
-    --inner-padding-top: 0;
-    --inner-padding-bottom: 0;
-    width: 100%;
-  }
-  
-  ion-label{
-    margin-top: 2px;
-    margin-bottom: 7px;
-  }
-  
-  .titulo{
-    font-weight: bolder;
-    font-family: 'Rubik', sans-serif;
-  }
-  
-  .font-stats{
-    font-size: 14px;
-    color: #3C4359;
-  }
-  
-  ion-list img{
-    width: 25%;
-    height: 25%;  
-    padding: 10px 15px 10px 0px;
-    margin: auto;
-    --inner-padding-start: 0;
-  }
-  
-  #title-form{
-    padding-top: 10px;
-    color: #3C4359;
-    font-size: 22px;
-    font-weight: bold;
-    letter-spacing: 1px;
-  }
-  
-  .content{
-    width: 100%;
-  }
-    
-    
-  
+}
+
+.historico__score {
+  flex: none;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--up-green-50);
+  color: var(--up-green);
+  font-size: 13px;
+  font-weight: 700;
+}

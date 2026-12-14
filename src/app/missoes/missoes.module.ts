@@ -3,6 +3,7 @@ import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 
 import { IonicModule } from '@ionic/angular';
+import { SharedModule } from '../shared/shared.module';
 
 import { MissoesPageRoutingModule } from './missoes-routing.module';
 
@@ -13,6 +14,7 @@ import { MissoesPage } from './missoes.page';
     CommonModule,
     FormsModule,
     IonicModule,
+    SharedModule,
     MissoesPageRoutingModule
   ],
   declarations: [MissoesPage]

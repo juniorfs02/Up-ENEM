@@ -12,14 +12,15 @@ export class SelectMateriaPage {
 
   async promptNumberOfQuestions(materia: string) {
     const alert = await this.alertController.create({
-      header: 'Número de Questões',
+      header: 'Quantas questões?',
+      subHeader: materia,
       inputs: [
         {
           name: 'numQuestions',
           type: 'number',
           min: 1,
           max: 30,
-          placeholder: 'Número de questões (1-30)',
+          placeholder: 'De 1 a 30',
         },
       ],
       buttons: [
@@ -28,7 +29,7 @@ export class SelectMateriaPage {
           role: 'cancel',
         },
         {
-          text: 'Ok',
+          text: 'Começar',
           handler: (data) => {
             const numQuestions = parseInt(data.numQuestions, 10);
             if (!isNaN(numQuestions) && numQuestions >= 1 && numQuestions <= 30) {
@@ -36,8 +37,8 @@ export class SelectMateriaPage {
             } else {
               this.alertController
                 .create({
-                  header: 'Erro',
-                  message: 'Por favor, insira um número válido entre 1 e 30.',
+                  header: 'Número inválido',
+                  message: 'Escolha um número de 1 a 30.',
                   buttons: ['Ok'],
                 })
                 .then((alert) => alert.present());
