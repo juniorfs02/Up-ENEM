@@ -1,0 +1,112 @@
+ion-content{
+    --background: #1F438C;
+}
+
+.body {
+
+    height: 100%;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    font-family: 'Rubik', sans-serif;
+}
+
+.back-link{
+    width: 40px;
+}
+
+#header{
+    padding-top: 4%;
+    width: 90%;
+    align-items: center;
+    position: absolute;
+    margin: 0 auto;
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-shrink: 0;
+}
+
+#logo{
+    width: 100px;
+    text-align: center;
+    margin: 0 auto;
+    display: block;
+}
+
+#back{
+    width: 40px;
+}
+
+.ion-padding {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Define a altura da div para 100% da altura da viewport */
+  }
+  
+  .content {
+    text-align: center;
+    background-color: #558ED9; /* Adicione uma cor de fundo se desejar */
+    -webkit-box-shadow: 5px 5px 0px 0px rgba(85,142,217,0.5);
+    -moz-box-shadow: 5px 5px 0px 0px rgba(85,142,217,0.5);
+    box-shadow: 5px 5px 0px 0px rgba(85,142,217,0.5);
+    padding: 20px;
+    
+  }
+  
+  #title-form {
+    font-size: 33px; /* Tamanho do texto do título */
+    font-weight: bold; /* Estilo de fonte em negrito */
+    margin-bottom: 20px; /* Espaço entre o título e os parágrafos */
+  }
+  
+  p {
+    font-size: 18px; /* Tamanho do texto dos parágrafos */
+    margin: 10px 0; /* Espaçamento vertical entre os parágrafos */
+  }
+  
+  ion-button{
+    --background:#3C4359;
+    --color: #F2E63D;
+    --border-radius: 0;
+    width: 90%;
+    min-height: 45px !important; 
+    margin-top: 20px;
+    font-family: 'Rubik', sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+    --padding-top: 5px !important;
+    --padding-bottom: 5px !important;
+    --padding-start: 6px !important;
+    --padding-end: 6px !important;
+ }
+  
+
+.center{
+    width: 33%;
+}
+
+/*  */
+
+.content{
+    width: 100%;
+  }
+
+p{
+    margin: 10px 0;
+    padding-left: 5px;
+    width: 100%;
+    font-weight: 400;
+    color: #3C4359;
+  }
+
+  span{
+    padding-top: 10px;
+    color: #3C4359;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+  }

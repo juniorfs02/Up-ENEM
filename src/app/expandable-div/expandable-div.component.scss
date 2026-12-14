@@ -1,0 +1,81 @@
+.expandable-container {
+  border: 2px solid #3C4359;
+  margin-bottom: 5px;
+  background-color: #CEECF2; /* Cor de fundo da div expansível */
+  text-align: center;
+}
+
+.header {
+  cursor: pointer;
+  padding: 7px;
+  background-color: #558ED9;
+  display: flex;
+  text-align: center;
+  align-items: center;
+}
+
+.expanded .header {
+  background-color: #558ED9;
+}
+
+.icon-left img {
+  max-width: 35px; /* Ajuste o tamanho da imagem conforme necessário */
+  max-height: 35px; /* Ajuste o tamanho da imagem conforme necessário */
+  margin-right: 10px;
+}
+
+.title {
+  flex-grow: 1; /* Ocupa o espaço disponível restante */
+  color: #3C4359; /* Cor do texto do título */
+  font-size: 18px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.icon-right {
+  margin-left: auto; /* Empurra o ícone para a direita */
+  font-size: 30px;
+}
+
+.conteudo {
+  display: none;
+  padding: 2%;
+  margin: 0;
+}
+
+.expanded .conteudo {
+  display: block;
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  height: 0;
+  padding-bottom: 56.25%; /* Proporção de aspecto 16:9 para o vídeo */
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+
+
+@keyframes dropDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.collapsed .conteudo,
+.expanded .conteudo {
+  animation: dropDown 1.2s;
+}

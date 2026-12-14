@@ -1,0 +1,73 @@
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;700&display=swap" rel="stylesheet">
+</head>
+
+<ion-content [fullscreen]="true" scroll-y="false">
+  <div class="body">
+    
+
+    <div id="logo">
+      <img src="../../assets/img/logoi.png" alt="Logo do app UP Enem">
+    </div> 
+
+    <form [formGroup]="loginForm">
+      <div class="ion-padding">
+        <div class="content">
+          <div class="container ion-text-center">
+            <span id="title-form">LOGIN</span>
+          </div>
+          <ion-item>
+              <ion-input formControlName="email" class="inputForm"  placeholder="E-mail"></ion-input>
+              <ion-icon name="at-outline"></ion-icon>
+          </ion-item>
+          <div *ngIf="this.loginForm.controls?.['email'].touched && this.loginForm.controls?.['email'].invalid">
+            <ion-text *ngIf="errorControl.email.errors?.required" class="text-notice">
+              E-mail é obrigatório!
+            </ion-text>
+            <ion-text *ngIf="errorControl.email.errors?.pattern" class="text-notice">
+              E-mail não é valido!
+            </ion-text>
+          </div>
+
+          <ion-item>
+            <ion-input formControlName="senha" class="inputForm" placeholder="Senha" type="password"></ion-input>
+            <ion-icon name="lock-closed-outline"></ion-icon>
+          </ion-item>
+          <div *ngIf="this.loginForm.controls?.['senha'].touched && this.loginForm.controls?.['senha'].invalid">
+            <ion-text *ngIf="errorControl.senha.errors?.required" class="text-notice">
+              Senha é obrigatória!
+            </ion-text>
+            <ion-text *ngIf="errorControl.senha.errors?.pattern" class="text-notice">
+              A senha deve ter: <br>
+              Um caracter especial <br>
+              Uma letra maiuscula <br>
+              Um número <br>
+              No minimo 8 dígitos <br>
+            </ion-text>
+          </div>
+          <div class="form-button">
+            <ion-fab>
+              <ion-button (click)="login()">
+                <ion-icon name="play-outline" color="#fff"></ion-icon><ion-text>Entrar</ion-text>
+              </ion-button>
+            </ion-fab>
+          </div>
+
+          <div class="form-options">
+            <div>
+              <a [routerLink]="['/reset-senha']">Esqueceu sua senha?<br><br></a>
+            </div>
+            <div>
+              <a [routerLink]="['/signup']">Cadastre-se aqui</a>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </form>
+
+
+  </div>
+</ion-content>

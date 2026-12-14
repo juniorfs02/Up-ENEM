@@ -1,0 +1,60 @@
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;500;700&display=swap" rel="stylesheet" />
+</head>
+
+<ion-content [fullscreen]="true">
+  <div class="body">
+    <div id="header">
+      <div class="center">
+        <a [routerLink]="['/home']" class="back-link">
+          <img id="back" src="../../assets/icon/back.svg" alt="Botão de voltar" />
+        </a>
+      </div>
+      <div class="center">
+        <img id="logo" src="../../assets/img/logoi.png" alt="Logo do app UP Enem" />
+      </div>
+      <div class="center"></div>
+    </div>
+
+    <div class="ion-padding">
+      <div class="content">
+        <span id="title-form">REDAÇÃO</span>
+        <div class="selection">
+          <ion-list lines="none">
+            <ion-item *ngFor="let message of messages" [class.user]="!message.isBot">
+              <ion-label [class.bot-label]="message.isBot" class="teste">{{ message.text }}</ion-label>
+            </ion-item>
+          </ion-list>
+
+          <ion-textarea id="balaousuario" [(ngModel)]="userMessage" [disabled]="chatEnded || !showInput" [maxlength]="maxCaracteres" [counter]="true" placeholder="Insira sua redação aqui" *ngIf="!chatEnded && showInput"></ion-textarea>
+          <ion-button expand="full" (click)="sendMessage()" [disabled]="isProcessing" *ngIf="!chatEnded && showInput">ENVIAR</ion-button>
+
+          <div class="correcao" *ngIf="correcao">
+            <div class="correcao-nota">Nota final: <strong>{{ correcao.notaFinal }}</strong> / 1000</div>
+            <div class="correcao-card" *ngFor="let c of correcao.competencias">
+              <div class="correcao-titulo">Competência {{ c.numero }}: {{ c.titulo }} <span>{{ c.nota }}/200</span></div>
+              <p>{{ c.comentario }}</p>
+            </div>
+            <div class="correcao-card" *ngIf="correcao.resumo">
+              <div class="correcao-titulo">Resumo</div>
+              <p>{{ correcao.resumo }}</p>
+            </div>
+            <div class="correcao-card" *ngIf="correcao.pontosFortes.length">
+              <div class="correcao-titulo">Pontos fortes</div>
+              <ul><li *ngFor="let p of correcao.pontosFortes">{{ p }}</li></ul>
+            </div>
+            <div class="correcao-card" *ngIf="correcao.sugestoes.length">
+              <div class="correcao-titulo">Sugestões</div>
+              <ul><li *ngFor="let s of correcao.sugestoes">{{ s }}</li></ul>
+            </div>
+            <ion-button expand="full" (click)="novaCorrecao()">NOVA CORREÇÃO</ion-button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    </div>
+
+</ion-content>

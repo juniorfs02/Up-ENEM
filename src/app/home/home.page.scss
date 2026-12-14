@@ -1,0 +1,127 @@
+ion-content{
+  --background: #CEECF2;
+}
+
+.body {
+  height: 100%;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  font-family: 'Rubik', sans-serif;
+}
+
+
+
+#header{
+  padding-top: 4%;
+  width: 90%;
+  align-items: center;
+  position: absolute;
+  margin: 0 auto;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-shrink: 0;
+}
+
+#logo{
+  width: 100px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+}
+
+#menu{
+  width: 40px;
+}
+
+#missao{
+  width: 40px;
+}
+
+.ion-padding{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-grow: 1;
+  margin-top: 120px;
+  margin-right: 1%;
+  margin-left: 1%;
+}
+
+.center{
+  width: 33%;
+  display: flex;
+
+}
+
+/*  */
+
+.center:nth-child(3) {
+  justify-content: flex-end;
+}
+
+.center-2{
+  width: 50%;
+  display: flex;
+
+}
+span{
+  padding-top: 10px;
+  color: #3C4359;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.list-options{
+  display: flex;
+  margin-top: 13px;
+  margin-bottom: 20px;
+  width: 100%;
+
+}
+
+.list-option{
+  display: flex;
+  margin-top: 13px;
+  margin-bottom: 0px;
+  width: 100%;
+
+}
+
+p{
+  margin: 10px 0;
+  padding-left: 5px;
+  width: 100%;
+  font-weight: 400;
+  color: #3C4359;
+}
+
+#option-1{
+  width: 40px;
+}
+
+.option-link-1{
+  width: 60px;
+}
+
+ #option-2{
+  width: 90%;  
+}
+
+.frase-dia{
+  margin-top: 20px;
+  margin-bottom: 20px;
+  background-color: white;
+  border-radius: 12px;
+  padding: 13px;
+  color: #3C4359;
+}
+
+.author-name{
+  text-align: left;
+  font-style: italic;
+  font-size: 90%;
+}

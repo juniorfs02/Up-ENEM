@@ -1,0 +1,122 @@
+rules_version = '2';
+
+// Regras de segurança do UpENEM.
+// Publique com:  firebase deploy --only firestore:rules
+// (ou cole este conteúdo em Firebase Console > Firestore Database > Regras).
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function materias() {
+      return ['Matemática', 'Português', 'Biologia', 'Química', 'Física', 'História',
+              'Geografia', 'Filosofia', 'Sociologia', 'Inglês', 'Espanhol'];
+    }
+
+    // Recompensa de cada missão (deve bater com src/app/missoes/missoes.page.ts).
+    function recompensaMissao() {
+      return { 'Filosofia': 5, 'Geografia': 5, 'Matemática': 10,
+               'Português': 10, 'Física': 10, 'Inglês': 10 };
+    }
+
+    function nomeValido(n) {
+      return n == null || (n is string && n.size() <= 100);
+    }
+
+    // Resultados dos quizzes: o ranking lê todos; cada um só cria os próprios.
+    match /results/{resultId} {
+      allow read: if signedIn();
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['userId', 'materia', 'correctAnswers',
+             'incorrectAnswers', 'timestamp', 'displayName'])
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.materia in materias()
+        && request.resource.data.correctAnswers is int
+        && request.resource.data.incorrectAnswers is int
+        && request.resource.data.correctAnswers >= 0
+        && request.resource.data.incorrectAnswers >= 0
+        && request.resource.data.correctAnswers + request.resource.data.incorrectAnswers >= 1
+        && request.resource.data.correctAnswers + request.resource.data.incorrectAnswers <= 30
+        && request.resource.data.timestamp is timestamp
+        && nomeValido(request.resource.data.get('displayName', null));
+      allow update, delete: if false;
+    }
+
+    // UPCoins: cada usuário só vê e cria os próprios registros, sem editar nem apagar.
+    // ID fixo por missão ({uid}_{materia}) impede resgatar a mesma missão duas vezes.
+    match /recompensas/{recompensaId} {
+      // resource == null: permite checar se o próprio documento existe (ex.: {uid}_redacao).
+      allow read: if signedIn() && (resource == null || resource.data.userId == request.auth.uid);
+
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['userId', 'materia', 'amount', 'timestamp'])
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.timestamp is timestamp
+        && (
+          // Resgate de missão
+          (request.resource.data.materia in recompensaMissao().keys()
+            && recompensaId == request.auth.uid + '_' + request.resource.data.materia
+            && request.resource.data.amount == recompensaMissao()[request.resource.data.materia])
+          ||
+          // Compra do acesso à redação (custa 20 UPCoins)
+          (request.resource.data.materia == 'redacao'
+            && recompensaId == request.auth.uid + '_redacao'
+            && request.resource.data.amount == -20)
+        );
+      allow update, delete: if false;
+    }
+
+    // Feedback: só escrita, por usuário logado e com tamanho limitado.
+    match /feedback/{feedbackId} {
+      allow read, update, delete: if false;
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['userId', 'message', 'timestamp', 'displayName'])
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.message is string
+        && request.resource.data.message.size() > 0
+        && request.resource.data.message.size() <= 2000
+        && request.resource.data.timestamp is timestamp
+        && nomeValido(request.resource.data.get('displayName', null));
+    }
+
+    // Limite de correções com IA por usuário (deve bater com src/app/redacao-ia.service.ts):
+    // até 5 por dia (UTC) e uma a cada 60 segundos. O app grava aqui antes de chamar o Gemini.
+    match /usoCorrecao/{userId} {
+      function hoje() {
+        return math.floor(request.time.toMillis() / 86400000);
+      }
+      function valido(d) {
+        return d.keys().hasOnly(['dia', 'total', 'ultima'])
+          && d.dia == hoje()
+          && d.ultima == request.time
+          && d.total is int && d.total >= 1 && d.total <= 5;
+      }
+
+      allow read: if signedIn() && request.auth.uid == userId;
+      allow create: if signedIn() && request.auth.uid == userId
+        && valido(request.resource.data)
+        && request.resource.data.total == 1;
+      allow update: if signedIn() && request.auth.uid == userId
+        && valido(request.resource.data)
+        && request.time > resource.data.ultima + duration.value(60, 's')
+        && (
+          (resource.data.dia == hoje() && request.resource.data.total == resource.data.total + 1)
+          || (resource.data.dia != hoje() && request.resource.data.total == 1)
+        );
+      allow delete: if false;
+    }
+
+    // Configuração das missões: somente leitura.
+    match /missoes/{materia} {
+      allow read: if signedIn();
+      allow write: if false;
+    }
+
+    // Qualquer outra coleção fica fechada.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

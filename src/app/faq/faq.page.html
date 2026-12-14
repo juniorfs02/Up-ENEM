@@ -1,0 +1,54 @@
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;700&display=swap" rel="stylesheet">
+
+<ion-content [fullscreen]="true">
+
+  <body>
+    <header>
+      <div class="center">
+        <a [routerLink]="['/login']" class="back-link">
+          <img id="back" src="../../assets/icon/back.svg" alt="Botão de voltar" />
+        </a>
+      </div>
+
+      <div class="center">
+        <img id="logo" src="../../assets/img/logoi.png" alt="Logo do app UP Enem">
+      </div>
+
+      <div class="center">
+      </div>
+    </header>
+
+    <div class="ion-padding">
+      <h1>DÚVIDAS FREQUENTES</h1>
+      <!-- <h3>Confira as datas e informações mais importantes que um vestibulando deve saber.</h3> -->
+
+      <app-expandable-div [titulo]="'O QUE É O UP ENEM?'">
+        <p>O Up Enem é um aplicativo gamificado criado com a intenção de auxiliar alunos a estudar para prestar o Exame Nacional do Ensino Médio.</p>
+      </app-expandable-div>
+
+      <app-expandable-div [titulo]="'O QUE ENCONTRO NO APLICATIVO?'">
+        <p>No Up Enem você pode encontrar os principais conteúdos para as matérias do ENEM e fazer simulados com questões retiradas do vestibular. A interface gamificada torna o jeito de aprender mais atrativo para o aluno que através de missões e recompensas pode se sentir desafiado e motivado a aumentar seus conhecimentos.</p>
+      </app-expandable-div>
+
+      <app-expandable-div [titulo]="'O UP ENEM É DE GRAÇA?'">
+        <p>Sim. O Up Enem é disponibilizado de forma gratuita, as únicas compras envolvidas no aplicativo são as que usam as moedas ganhadas no próprio aplicativo através de missões.</p>
+      </app-expandable-div>
+
+      <app-expandable-div [titulo]="'QUEM CORRIGE AS REDAÇÕES?'">
+        <p>O Up Enem conta com diversos recursos para o estudante usar, um deles é o espaço da redação. <br>Ao enviar seu texto para correção o aluno recebe a resposta que vem de uma Inteligência Artificial, ela avalia o texto considerando as 5 competências que o ENEM estipula.</p>
+      </app-expandable-div>
+
+      <app-expandable-div [titulo]="'O APLICATIVO FORNECE FEEDBACK SOBRE O DESEMPENHO DO ALUNO?'">
+        <p>Sim. O Up Enem conta com recursos para o aluno acompanhar seu desempenho através de gráficos e histórico de resultados.</p>
+      </app-expandable-div>
+
+      <app-expandable-div [titulo]="'O APLICATIVO OFERECE SUPORTE PARA MÚLTIPLOS IDIOMAS?'">
+        <p>Não. O Up Enem está disponível apenas em português.</p>
+      </app-expandable-div>
+
+
+
+
+    </div>
+  </body>
+</ion-content>

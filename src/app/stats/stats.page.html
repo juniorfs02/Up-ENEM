@@ -1,0 +1,53 @@
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;700&display=swap" rel="stylesheet" />
+</head>
+
+<ion-content [fullscreen]="true">
+  <div class="body">
+    <div id="header">
+      <div class="center">
+        <a [routerLink]="['/login']" class="back-link">
+          <img id="back" src="../../assets/icon/back.svg" alt="Botão de voltar" />
+        </a>
+      </div>
+      <div class="center">
+        <img id="logo" src="../../assets/img/logoi.png" alt="Logo do app UP Enem" />
+      </div>
+      <div class="center"></div>
+    </div>
+
+    <div class="ion-padding">
+      <div class="content">
+        <span id="title-form">DADOS ESTATÍSTICOS</span>
+        <div class="stats">
+          <ion-list *ngFor="let stat of statistics">
+            <img [src]="getMateriaImage(stat.materia)" alt="{{ stat.materia }}" class="materia-image">
+            <div class="itens">
+              <ion-item lines="none">
+                <ion-label class="titulo">{{ stat.materia }}</ion-label>
+              </ion-item>
+              <ion-item lines="none">
+                <ion-label class="font-stats"><strong>Acertos:</strong> {{ stat.correctAnswers }}</ion-label>
+              </ion-item>
+              <ion-item lines="none">
+                <ion-label class="font-stats"><strong>Erros:</strong> {{ stat.incorrectAnswers }}</ion-label>
+              </ion-item>
+              <ion-item lines="none">
+                <ion-label class="font-stats"><strong>Porcentagem de Acertos:</strong> {{ getPercentage(stat) | number: '1.2-2'}}%</ion-label>
+              </ion-item>
+              <ion-item lines="none">
+                <div class="progress-bar">
+                  <div class="progress-bar-green" [style.width]="getGreenBarWidth(stat)"></div>
+                  <div class="progress-bar-red" [style.width]="getRedBarWidth(stat)"></div>
+                </div>
+              </ion-item>
+            </div>
+          </ion-list>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</ion-content>

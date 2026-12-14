@@ -1,0 +1,7 @@
+{
+  "name": "upenem",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

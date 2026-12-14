@@ -1,0 +1,101 @@
+ion-content{
+    --background: #CEECF2;
+  }
+  
+  .body {
+    height: 100%;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    font-family: 'Rubik', sans-serif;
+  }
+  
+  .back-link{
+    width: 40px;
+  }
+  
+  #header{
+    padding-top: 4%;
+    width: 90%;
+    align-items: center;
+    position: absolute;
+    margin: 0 auto;
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-shrink: 0;
+  }
+  
+  #logo{
+    width: 100px;
+    text-align: center;
+    margin: 0 auto;
+    display: block;
+  }
+  
+  #back{
+    width: 40px;
+  }
+  
+  .ion-padding{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-grow: 1;
+    margin-top: 120px;
+  
+  }
+  
+  .center{
+    width: 33%;
+  }
+
+  /*  */
+
+  .content{
+    width: 100%;
+  }
+
+  #title-form{
+    padding-top: 10px;
+    color: #3C4359;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+
+  .rank-gold {
+    --background: #F3D55B; /* Amarelo para o primeiro lugar */
+    
+  }
+  
+  .rank-silver {
+    --background: #BDC3C7; /* Prata para o segundo lugar */
+    
+  }
+  
+  .rank-bronze {
+    --background: #E57E25; /* Laranja (cor bronze) para o terceiro lugar */
+    
+    
+  }
+
+  ion-item{
+    --background: transparent;
+    border: 1px solid #000000;
+    
+  }
+
+  ion-list{
+    background: transparent;
+  }
+  
+  ion-item ion-label{
+    font-family: 'Rubik', sans-serif;
+    font-weight: 500;    
+  }
+
+  .ion-padding img{
+    max-width: 40%;
+  }

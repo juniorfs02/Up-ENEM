@@ -1,0 +1,45 @@
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;700&display=swap" rel="stylesheet" />
+</head>
+
+<ion-content [fullscreen]="true">
+  <div class="body">
+    <div id="header">
+      <div class="center">
+        <a [routerLink]="['/select-materia']" class="back-link">
+          <img id="back" src="../../assets/icon/back.svg" alt="Botão de voltar" />
+        </a>
+      </div>
+      <div class="center">
+        <img id="logo" src="../../assets/img/logoi.png" alt="Logo do app UP Enem" />
+      </div>
+
+      <div class="center"></div>
+    </div>
+    <div class="ion-padding">
+      <div class="content">
+        <div class="questions">
+          <ion-label>{{ currentQuestion.question }}</ion-label>
+        </div>
+
+        <ion-radio-group [(ngModel)]="currentQuestion.selectedOption">
+          <ion-card *ngFor="let option of currentQuestion.options; let j = index">
+            <ion-card-content [class.correct]="j === currentQuestion.correctIndex && currentQuestion.selectedOption !== null" [class.incorrect]="j === currentQuestion.selectedOption && j !== currentQuestion.correctIndex && currentQuestion.selectedOption !== null">
+              <ion-item>
+                <ion-label [class.selected]="j === currentQuestion.selectedOption">{{ option }}</ion-label>
+                <ion-radio [value]="j" [disabled]="currentQuestion.selectedOption !== null"></ion-radio>
+                <div class="overlay" *ngIf="j === currentQuestion.selectedOption"></div>
+              </ion-item>
+            </ion-card-content>
+          </ion-card>
+        </ion-radio-group>
+        
+        
+
+        <ion-button (click)="submitAnswer()" *ngIf="currentQuestion.selectedOption !== null">AVANÇAR</ion-button>
+      </div>
+    </div>
+  </div>
+</ion-content>

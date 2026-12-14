@@ -1,0 +1,54 @@
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;500;700&display=swap" rel="stylesheet">
+
+<ion-content [fullscreen]="true">
+
+  <body>
+    <header>
+      <div class="center">
+        <a [routerLink]="['/login']" class="back-link">
+          <img id="back" src="../../assets/icon/back.svg" alt="Botão de voltar" />
+        </a>
+      </div>
+
+      <div class="center">
+        <img id="logo" src="../../assets/img/logoi.png" alt="Logo do app UP Enem">
+      </div>
+
+      <div class="center">
+      </div>
+    </header>
+
+    <div class="ion-padding">
+      <h1>CRONOGRAMA ENEM</h1>
+      <!-- <h3>Confira as datas e informações mais importantes que um vestibulando deve saber.</h3> -->
+
+      <app-expandable-div [titulo]="'PUBLICAÇÃO DO EDITAL OFICIAL'">
+        <p>8 DE MAIO DE 2023.</p>
+      </app-expandable-div>
+
+      <app-expandable-div [titulo]="'INSCRIÇÕES'">
+        <p>5 A 16 DE JUNHO DE 2023.</p>
+      </app-expandable-div>
+
+      <app-expandable-div [titulo]="'PRAZO PARA PAGAMENTO DA TAXA DE INSCRIÇÃO'">
+        <p>5 A 21 DE JUNHO DE 2023.</p>
+      </app-expandable-div>
+
+      <app-expandable-div [titulo]="'DIVULGAÇÃO DOS LOCAIS DA PROVA'">
+        <p>24 DE OUTUBRO DE 2023.</p>
+      </app-expandable-div>
+
+      <app-expandable-div [titulo]="'APLICAÇÃO DA PROVA'">
+        <p>05 E 12 DE NOVEMBRO DE 2023.</p>
+      </app-expandable-div>
+
+      <app-expandable-div [titulo]="'DIVULGAÇÃO DO GABARITO'">
+        <p>24 DE NOVEMBRO DE 2023.</p>
+      </app-expandable-div>
+
+      <app-expandable-div [titulo]="'DIVULGAÇÃO DO RESULTADO'">
+        <p>16 DE JANEIRO DE 2024.</p>
+      </app-expandable-div>
+    </div>
+  </body>
+</ion-content>
