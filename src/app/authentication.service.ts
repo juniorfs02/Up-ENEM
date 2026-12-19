@@ -3,18 +3,20 @@ import { AngularFireAuth } from '@angular/fire/compat/auth';
 import { AngularFirestore } from '@angular/fire/compat/firestore';
 import { Router } from '@angular/router';
 import { firstValueFrom } from 'rxjs';
+import { DemoService } from './demo/demo.service';
 
 @Injectable({
   providedIn: 'root'
 })
 export class AuthenticationService {
 
-  constructor(public ngFireAuth: AngularFireAuth, private firestore: AngularFirestore, private router: Router) { }
+  constructor(public ngFireAuth: AngularFireAuth, private firestore: AngularFirestore, private router: Router, private demo: DemoService) { }
 
   async criarConta(email: string, senha: string, nomecompleto: string) {
     try {
       const userCredential = await this.ngFireAuth.createUserWithEmailAndPassword(email, senha);
       const user = userCredential.user;
+      this.demo.desativar();
 
       if (nomecompleto) {
         await user?.updateProfile({
@@ -52,7 +54,9 @@ export class AuthenticationService {
   }
 
   async logarConta(email:string,senha:string){
-    return await this.ngFireAuth.signInWithEmailAndPassword(email,senha)
+    const credencial = await this.ngFireAuth.signInWithEmailAndPassword(email,senha);
+    this.demo.desativar();
+    return credencial;
   }
 
   async resetSenha(email:string){
@@ -65,6 +69,9 @@ export class AuthenticationService {
   
   /** Espera o Firebase restaurar a sessão antes de responder (evita "deslogado" ao recarregar a página). */
   async sessaoUsuario() {
+    if (this.demo.ativo) {
+      return null; // na demonstração nenhuma tela usa uma conta real
+    }
     return firstValueFrom(this.ngFireAuth.authState);
   }
 }

@@ -5,6 +5,11 @@
     <h1 class="up-title">Correção de redação</h1>
     <p class="up-lead">Cole sua redação completa. Você recebe nota e comentários em cada uma das 5 competências do ENEM.</p>
 
+    <p class="demo-aviso" *ngIf="demo.ativo">
+      <ion-icon name="information-circle-outline" aria-hidden="true"></ion-icon>
+      <span>Na demonstração, o resultado é um exemplo pronto. Seu texto não é enviado nem avaliado.</span>
+    </p>
+
     <div class="up-card" *ngIf="!chatEnded">
       <label class="up-field">
         <span class="up-field__label">Sua redação</span>

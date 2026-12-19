@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { AuthenticationService } from '../authentication.service';
 import { Router } from '@angular/router';
+import { DemoService } from '../demo/demo.service';
 
 @Component({
   selector: 'app-home',
@@ -15,18 +16,26 @@ export class HomePage implements OnInit {
     author: string
   };
 
-  constructor(public authService: AuthenticationService, public route: Router) {
+  constructor(public authService: AuthenticationService, public route: Router, private demo: DemoService) {
     this.user = authService.sessaoUsuario();
     this.dailyQuote = this.getRandomQuote();
   }
 
   async ngOnInit() {
+    if (this.demo.ativo) {
+      this.username = this.demo.nome;
+      return;
+    }
     this.authService.getUserInfo().then((user) => {
       this.username = user ? user.displayName : null;
     });
   }
 
   async logout() {
+    if (this.demo.ativo) {
+      this.demo.sair();
+      return;
+    }
     this.authService.sairConta().then(() => {
       this.route.navigate(['/landing']);
     }).catch((error) => {

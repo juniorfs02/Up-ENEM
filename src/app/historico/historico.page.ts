@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { AngularFirestore } from '@angular/fire/compat/firestore';
 import { AuthenticationService } from '../authentication.service';
+import { DemoService } from '../demo/demo.service';
 
 @Component({
   selector: 'app-historico',
@@ -10,11 +11,16 @@ import { AuthenticationService } from '../authentication.service';
 export class HistoricoPage {
   quizHistory: any[] = [];
 
-  constructor(private firestore: AngularFirestore, private authService: AuthenticationService) {
+  constructor(private firestore: AngularFirestore, private authService: AuthenticationService, private demo: DemoService) {
     this.loadQuizHistory();
   }
 
   loadQuizHistory() {
+    if (this.demo.ativo) {
+      // Mesmo formato do Firestore, em que a data vem como Timestamp.
+      this.quizHistory = this.demo.listarSimulados().map((s) => ({ ...s, timestamp: { toDate: () => s.data } }));
+      return;
+    }
     this.authService.sessaoUsuario().then((user) => {
       if (user) {
         const userId = user.uid;

@@ -7,6 +7,7 @@ import {
   serverTimestamp, Timestamp,
 } from 'firebase/firestore';
 import { environment } from 'src/environments/environment';
+import { DemoService } from './demo/demo.service';
 
 export interface CompetenciaAvaliada {
   numero: number;
@@ -94,7 +95,7 @@ export class RedacaoIaService {
   private model: GenerativeModel;
   private db: Firestore;
 
-  constructor(firebaseApp: FirebaseApp, private auth: Auth) {
+  constructor(firebaseApp: FirebaseApp, private auth: Auth, private demo: DemoService) {
     this.db = getFirestore(firebaseApp);
     const ai = getAI(firebaseApp, {
       backend: new GoogleAIBackend(),
@@ -125,6 +126,9 @@ export class RedacaoIaService {
   }
 
   async corrigir(texto: string): Promise<CorrecaoRedacao> {
+    if (this.demo.ativo) {
+      return this.demo.corrigir(this.limpar(texto));
+    }
     if (!this.auth.currentUser) {
       throw new Error('Faça login para corrigir sua redação.');
     }
@@ -144,6 +148,9 @@ export class RedacaoIaService {
 
   /** Lista as redações do usuário logado, da mais recente para a mais antiga. */
   async listarHistorico(max = 50): Promise<RedacaoSalva[]> {
+    if (this.demo.ativo) {
+      return this.demo.listarRedacoes();
+    }
     await this.auth.authStateReady(); // ao recarregar a página, espera a sessão voltar
     const uid = this.auth.currentUser?.uid;
     if (!uid) {
@@ -165,6 +172,10 @@ export class RedacaoIaService {
   }
 
   async excluirDoHistorico(id: string): Promise<void> {
+    if (this.demo.ativo) {
+      this.demo.excluirRedacao(id);
+      return;
+    }
     const uid = this.auth.currentUser?.uid;
     if (uid) {
       await deleteDoc(doc(this.db, 'redacoes', uid, 'itens', id));

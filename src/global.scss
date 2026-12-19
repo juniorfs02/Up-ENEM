@@ -484,3 +484,58 @@ ion-alert {
     font-size: 13px;
   }
 }
+
+/* ---------- Modo demonstração ---------- */
+.demo-barra {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: calc(env(safe-area-inset-top) + 44px);
+  padding: env(safe-area-inset-top) 12px 0;
+  background: var(--up-yellow);
+  color: var(--up-navy-900);
+  font-size: 13px;
+
+  span {
+    flex: 1;
+    min-width: 0;
+  }
+
+  button {
+    flex: none;
+    min-height: 32px;
+    padding: 0 10px;
+    border: 1px solid var(--up-navy-900);
+    border-radius: 8px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+}
+
+.com-demo ion-router-outlet {
+  top: calc(env(safe-area-inset-top) + 44px);
+}
+
+.demo-aviso {
+  display: flex;
+  gap: 8px;
+  margin: 0 0 16px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--up-blue-50);
+  color: var(--up-navy);
+  font-size: 14px;
+  line-height: 1.4;
+
+  ion-icon {
+    flex: none;
+    margin-top: 1px;
+    font-size: 18px;
+  }
+}

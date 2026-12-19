@@ -1,3 +1,8 @@
-<ion-app>
+<ion-app [class.com-demo]="demo.ativo">
+  <aside class="demo-barra" *ngIf="demo.ativo" aria-label="Modo demonstração">
+    <span><strong>Demonstração</strong> com dados fictícios</span>
+    <button type="button" (click)="demo.sair('/signup')">Criar conta</button>
+    <button type="button" (click)="demo.sair()">Sair</button>
+  </aside>
   <ion-router-outlet></ion-router-outlet>
 </ion-app>

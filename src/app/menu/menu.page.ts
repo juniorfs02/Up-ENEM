@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { AuthenticationService } from '../authentication.service';
 import { Router } from '@angular/router';
 import { AlertController } from '@ionic/angular';
+import { DemoService } from '../demo/demo.service';
 
 
 @Component({
@@ -11,12 +12,16 @@ import { AlertController } from '@ionic/angular';
 })
 export class MenuPage implements OnInit {
 
-  constructor(public authService: AuthenticationService, public route: Router, private alertController: AlertController) { }
+  constructor(public authService: AuthenticationService, public route: Router, private alertController: AlertController, public demo: DemoService) { }
 
   ngOnInit() {
   }
 
   async logout() {
+    if (this.demo.ativo) {
+      this.demo.sair();
+      return;
+    }
     this.authService.sairConta().then(() => {
       this.route.navigate(['/landing']);
     }).catch((error) => {

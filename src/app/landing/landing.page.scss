@@ -46,3 +46,16 @@
 .landing__actions ion-button + ion-button {
   margin-top: 10px;
 }
+
+.landing__demo {
+  --background: transparent;
+  --background-hover: rgba(255, 255, 255, 0.12);
+  --color: #fff;
+}
+
+.landing__hint {
+  margin: 2px 0 0;
+  text-align: center;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.78);
+}

@@ -19,7 +19,7 @@
 
     <ion-button class="menu-logout" expand="block" fill="outline" (click)="logout()">
       <ion-icon name="log-out-outline" slot="start" aria-hidden="true"></ion-icon>
-      Sair da conta
+      {{ demo.ativo ? 'Sair da demonstração' : 'Sair da conta' }}
     </ion-button>
   </main>
 </ion-content>

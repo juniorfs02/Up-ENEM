@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { AngularFirestore } from '@angular/fire/compat/firestore';
 import { AuthenticationService } from '../authentication.service';
+import { DemoService } from '../demo/demo.service';
 
 @Component({
   selector: 'app-missoes',
@@ -19,9 +20,17 @@ export class MissoesPage implements OnInit {
   userId: string;
   upcoinBalance: number = 0;
 
-  constructor(private firestore: AngularFirestore, private authService: AuthenticationService) {}
+  constructor(private firestore: AngularFirestore, private authService: AuthenticationService, private demo: DemoService) {}
 
   ngOnInit() {
+    if (this.demo.ativo) {
+      this.missions.forEach((mission) => {
+        mission.progress = this.demo.totais(mission.materia).acertos;
+        mission.resgatada = this.demo.foiResgatada(mission.materia);
+      });
+      this.upcoinBalance = this.demo.saldo;
+      return;
+    }
     this.loadMissionProgress();
     this.loadUpcoinBalance();
   }
@@ -82,6 +91,12 @@ export class MissoesPage implements OnInit {
 
   resgatarRecompensa(mission: any) {
     if (mission.progress >= mission.target && !mission.resgatada) {
+      if (this.demo.ativo) {
+        this.demo.resgatar(mission.materia, mission.reward);
+        mission.resgatada = true;
+        this.upcoinBalance = this.demo.saldo;
+        return;
+      }
       this.firestore
         .collection('recompensas', (ref) => ref.where('userId', '==', this.userId).where('materia', '==', mission.materia))
         .get()

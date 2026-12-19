@@ -1,15 +1,18 @@
-import { Component, OnInit } from '@angular/core';
+import { Component } from '@angular/core';
+import { DemoService } from '../demo/demo.service';
 
 @Component({
   selector: 'app-landing',
   templateUrl: './landing.page.html',
   styleUrls: ['./landing.page.scss'],
 })
-export class LandingPage implements OnInit {
+export class LandingPage {
+  constructor(public demo: DemoService) {}
 
-  constructor() { }
-
-  ngOnInit() {
+  /** Voltar à tela inicial encerra a demonstração. */
+  ionViewWillEnter() {
+    if (this.demo.ativo) {
+      this.demo.sair();
+    }
   }
-
 }

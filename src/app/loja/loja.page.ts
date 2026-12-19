@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { AngularFirestore } from '@angular/fire/compat/firestore';
 import { AuthenticationService } from '../authentication.service';
 import { AlertController } from '@ionic/angular';
+import { DemoService } from '../demo/demo.service';
 
 interface FirebaseDocument {
   amount?: number;
@@ -20,9 +21,14 @@ export class LojaPage implements OnInit {
   upcoinBalance: number = 0;
   jaTemAcesso = false;
 
-  constructor(private firestore: AngularFirestore, private authService: AuthenticationService, private alertController: AlertController) {}
+  constructor(private firestore: AngularFirestore, private authService: AuthenticationService, private alertController: AlertController, private demo: DemoService) {}
 
   ngOnInit() {
+    if (this.demo.ativo) {
+      this.upcoinBalance = this.demo.saldo;
+      this.jaTemAcesso = true;
+      return;
+    }
     this.loadUpcoinBalance();
   }
 

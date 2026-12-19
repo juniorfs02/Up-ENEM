@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { AngularFirestore } from '@angular/fire/compat/firestore';
+import { DemoService } from '../demo/demo.service';
 
 @Component({
   selector: 'app-rankings',
@@ -9,9 +10,13 @@ import { AngularFirestore } from '@angular/fire/compat/firestore';
 export class RankingsPage implements OnInit {
   usersData: any[] = [];
 
-  constructor(private firestore: AngularFirestore) {}
+  constructor(private firestore: AngularFirestore, private demo: DemoService) {}
 
   ngOnInit() {
+    if (this.demo.ativo) {
+      this.usersData = this.demo.ranking();
+      return;
+    }
     this.firestore
       .collection('results')
       .get()

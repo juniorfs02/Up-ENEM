@@ -16,6 +16,11 @@
     <div class="landing__actions">
       <ion-button class="up-btn up-btn--accent" expand="block" [routerLink]="['/signup']">Criar conta grátis</ion-button>
       <ion-button class="up-btn up-btn--ghost" expand="block" fill="outline" [routerLink]="['/login']">Já tenho conta</ion-button>
+      <ion-button class="up-btn landing__demo" expand="block" fill="clear" (click)="demo.entrar()">
+        <ion-icon name="eye-outline" slot="start" aria-hidden="true"></ion-icon>
+        Ver demonstração
+      </ion-button>
+      <p class="landing__hint">Sem cadastro, com dados fictícios.</p>
     </div>
   </main>
 </ion-content>

@@ -3,6 +3,7 @@ import { ActivatedRoute, Router } from '@angular/router';
 import { AngularFirestore } from '@angular/fire/compat/firestore';
 import { QuestaoRespondida, QuizService } from '../quiz.service';
 import { AuthenticationService } from '../authentication.service';
+import { DemoService } from '../demo/demo.service';
 
 @Component({
   selector: 'app-quiz',
@@ -23,7 +24,8 @@ export class QuizPage {
     private router: Router,
     private firestore: AngularFirestore,
     private quizService: QuizService,
-    private authService: AuthenticationService
+    private authService: AuthenticationService,
+    private demo: DemoService
   ) {}
 
   ionViewWillEnter() {
@@ -85,6 +87,10 @@ export class QuizPage {
   }
 
   async recordStatistics(correctAnswers: number, incorrectAnswers: number) {
+    if (this.demo.ativo) {
+      this.demo.registrarSimulado(this.materiaSelecionada, correctAnswers, incorrectAnswers);
+      return;
+    }
     const user = await this.authService.sessaoUsuario();
     if (!user) {
       return;

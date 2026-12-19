@@ -2,7 +2,7 @@ import { ActivatedRoute } from '@angular/router';
 import { Component, OnInit } from '@angular/core';
 import { AngularFirestore } from '@angular/fire/compat/firestore';
 import { AuthenticationService } from '../authentication.service';
-import { map } from 'rxjs/operators';
+import { DemoService } from '../demo/demo.service';
 
 @Component({
   selector: 'app-stats',
@@ -14,7 +14,7 @@ export class StatsPage implements OnInit {
   materias: string[] = ['Matemática', 'Português', 'Biologia', 'Química', 'Física', 'História', 'Geografia', 'Filosofia', 'Sociologia', 'Inglês', 'Espanhol'];
   loaded: boolean = false;
 
-  constructor(private firestore: AngularFirestore, private authService: AuthenticationService) {}
+  constructor(private firestore: AngularFirestore, private authService: AuthenticationService, private demo: DemoService) {}
 
   ngOnInit() {
     
@@ -29,6 +29,13 @@ export class StatsPage implements OnInit {
   }
 
   loadStatistics() {
+    if (this.demo.ativo) {
+      this.statistics = this.materias.map((materia) => {
+        const { acertos, erros } = this.demo.totais(materia);
+        return { materia, correctAnswers: acertos, incorrectAnswers: erros };
+      });
+      return;
+    }
     this.statistics = [];
     this.authService.sessaoUsuario().then((user) => {
       if (user) {

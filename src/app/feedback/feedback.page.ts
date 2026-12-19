@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import { AngularFirestore } from '@angular/fire/compat/firestore';
 import { AngularFireAuth } from '@angular/fire/compat/auth';
 import { AlertController } from '@ionic/angular';
+import { DemoService } from '../demo/demo.service';
 
 @Component({
   selector: 'app-feedback',
@@ -11,7 +12,7 @@ import { AlertController } from '@ionic/angular';
 export class FeedbackPage {
   feedbackMessage: string = '';
 
-  constructor(private auth: AngularFireAuth, private firestore: AngularFirestore, private alertController: AlertController) {}
+  constructor(private auth: AngularFireAuth, private firestore: AngularFirestore, private alertController: AlertController, private demo: DemoService) {}
 
   private async avisar(header: string, message: string) {
     const alerta = await this.alertController.create({ header, message, buttons: ['OK'] });
@@ -19,6 +20,10 @@ export class FeedbackPage {
   }
 
   async submitFeedback() {
+    if (this.demo.ativo) {
+      this.avisar('Modo demonstração', 'Crie uma conta para enviar feedback.');
+      return;
+    }
     if (this.feedbackMessage.trim() !== '') {
       const user = await this.auth.currentUser;
       if (user) {

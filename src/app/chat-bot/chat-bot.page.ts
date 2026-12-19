@@ -1,4 +1,6 @@
 import { Component, OnInit } from '@angular/core';
+import { DEMO_REDACAO } from '../demo/demo-dados';
+import { DemoService } from '../demo/demo.service';
 import { CorrecaoRedacao, LimiteUsoError, MAX_CARACTERES, RedacaoIaService } from '../redacao-ia.service';
 
 @Component({
@@ -15,7 +17,7 @@ export class ChatBotPage implements OnInit {
   showInput = true;
   readonly maxCaracteres = MAX_CARACTERES;
 
-  constructor(private redacaoIa: RedacaoIaService) {}
+  constructor(private redacaoIa: RedacaoIaService, public demo: DemoService) {}
 
   /** Última mensagem de aviso (validação ou erro) para mostrar acima do botão. */
   get aviso(): string | null {
@@ -27,6 +29,9 @@ export class ChatBotPage implements OnInit {
   }
 
   ngOnInit() {
+    if (this.demo.ativo) {
+      this.userMessage = DEMO_REDACAO;
+    }
     this.messages.push({ text: 'Olá aluno! Digite sua redação ENEM completa que irei avaliar', isBot: true });
   }
 

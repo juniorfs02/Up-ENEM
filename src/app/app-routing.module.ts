@@ -1,16 +1,16 @@
 import { NgModule } from '@angular/core';
 import { PreloadAllModules, RouterModule, Routes } from '@angular/router';
-import { redirectUnauthorizedTo, redirectLoggedInTo, canActivate, } from '@angular/fire/auth-guard' ;
+import { redirectLoggedInTo, canActivate, } from '@angular/fire/auth-guard' ;
 import { RedacaoGuard } from './redacao.guard';
+import { loginOuDemo } from './demo/login-ou-demo.guard';
 
-const redirectUnauthorizedToLogin = () => redirectUnauthorizedTo(['landing']);
 const redirectLoggedInToHome = () => redirectLoggedInTo (['home']);
 
 const routes: Routes = [
   {
     path: 'home',
     loadChildren: () => import('./home/home.module').then( m => m.HomePageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'login',
@@ -25,12 +25,12 @@ const routes: Routes = [
   {
     path: 'quiz',
     loadChildren: () => import('./quiz/quiz.module').then( m => m.QuizPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'result',
     loadChildren: () => import('./result/result.module').then( m => m.ResultPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'signup',
@@ -49,12 +49,12 @@ const routes: Routes = [
   {
     path: 'material',
     loadChildren: () => import('./material/material.module').then( m => m.MaterialPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'select-materia',
     loadChildren: () => import('./select-materia/select-materia.module').then( m => m.SelectMateriaPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'redacao',
@@ -64,78 +64,78 @@ const routes: Routes = [
   {
     path: 'stats',
     loadChildren: () => import('./stats/stats.module').then( m => m.StatsPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'historico',
     loadChildren: () => import('./historico/historico.module').then( m => m.HistoricoPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'missoes',
     loadChildren: () => import('./missoes/missoes.module').then( m => m.MissoesPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
 
   },
   {
     path: 'datas-info',
     loadChildren: () => import('./datas-info/datas-info.module').then( m => m.DatasInfoPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'citacoes/:theme',
     loadChildren: () => import('./citacoes/citacoes.module').then( m => m.CitacoesPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'temas-citacoes',
     loadChildren: () => import('./temas-citacoes/temas-citacoes.module').then( m => m.TemasCitacoesPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'chat-bot',
     loadChildren: () => import('./chat-bot/chat-bot.module').then( m => m.ChatBotPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'faq',
     loadChildren: () => import('./faq/faq.module').then( m => m.FaqPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'rankings',
     loadChildren: () => import('./rankings/rankings.module').then( m => m.RankingsPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'menu',
     loadChildren: () => import('./menu/menu.module').then( m => m.MenuPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'feedback',
     loadChildren: () => import('./feedback/feedback.module').then( m => m.FeedbackPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'loja',
     loadChildren: () => import('./loja/loja.module').then( m => m.LojaPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'creditos',
     loadChildren: () => import('./creditos/creditos.module').then( m => m.CreditosPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'ajuda-redacao',
     loadChildren: () => import('./ajuda-redacao/ajuda-redacao.module').then( m => m.AjudaRedacaoPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: 'redacoes',
     loadChildren: () => import('./redacoes/redacoes.module').then( m => m.RedacoesPageModule),
-    ...canActivate(redirectUnauthorizedToLogin)
+    canActivate: [loginOuDemo]
   },
   {
     path: '**',
